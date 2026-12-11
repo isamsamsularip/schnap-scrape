@@ -1,0 +1,197 @@
+{{define "pages/get-all-product"}} {{template "layouts/base.start" .}}
+
+<div id="app" class="container-lg content" style="width: 90%; margin: auto;padding: 30px;overflow: hidden;">
+    <div v-for="product in products" :key="product.id">
+        <h3 class="mt-5">IMAGES</h3>
+        <hr/>
+        <div class="d-flex" style="display: flex;">
+            <div v-for="image in product?.images" :key="image">
+                <img height="100" :src="(image)" alt="">
+            </div>
+        </div>
+        <h3 class="mt-5">META</h3>
+        <hr>
+        <div class="container">
+            <div class="full-width">
+            <p><strong>meta description:</strong> << product?.cgpt_response.meta_description >></p>
+            <p><strong>meta title:</strong> << product?.cgpt_response.meta_title >></p>
+            <p><strong>meta og-image:</strong> << product?.images[0] >></p>
+            </div>
+        </div>
+        <h3 class="mt-5">HTML DESCRIPTION</h3>
+        <hr/>
+        <div class="container">
+            <div class="full-width">
+                <p class="product-info"><strong>Product Name/Title:</strong> << product?.title >></p>
+                <p class="product-info"><strong>Brand:</strong> << product?.brand >></p>
+                <p class="product-info"><strong>SKU:</strong> << product?.cgpt_response.SKU || 'N/A' >></p>
+                <p class="product-info"><strong>Alternatively Known As:</strong> << product?.cgpt_response.alternatively_known_as || 'N/A' >></p>
+            </div>
+
+            <div class="column">
+                <div v-if="product?.cgpt_response.technical_specifications">
+                    <div class="section-title">Technical Specifications</div>
+                    <ul>
+                        <li v-for="spec in product?.cgpt_response.technical_specifications"><< spec >></li>
+                    </ul>
+                </div>
+
+                <div class="section-title">Key Features</div>
+                <ul>
+                    <li v-for="feature in product?.cgpt_response.key_features"><< feature >></li>
+                </ul>
+
+
+                <div v-if="product?.cgpt_response.environmental_benefits">
+                    <div class="section-title">Environmental Benefits</div>
+                    <ul>
+                        <li v-for="benefit in product?.cgpt_response.environmental_benefits"><< benefit >></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <div class="section-title">Shipping Information</div>
+                    <ul>
+                        <li><strong>Dimensions (H x L x W):</strong> << product?.cgpt_response.dimensions_mm.height >>mm x << product?.cgpt_response.dimensions_mm.length >>mm x << product?.cgpt_response.dimensions_mm.width >>mm</li>
+                        <li><strong>Weight:</strong> << product?.cgpt_response.weight_kg >> kg</li>
+                    </ul> 
+                </div>
+            </div>
+
+            <div class="column">
+                <div v-if="product?.cgpt_response.professional_installation_requirements">
+                    <div class="section-title">Professional Installation Requirements</div>
+                    <ul>
+                        <li><< product?.cgpt_response.professional_installation_requirements >></li>
+                    </ul>     
+                </div>
+                <div v-if="product?.cgpt_response.applications">
+                    <div class="section-title">Applications</div>
+                    <ul>
+                        <li v-for="app in product?.cgpt_response.applications"><< app >></li>
+                    </ul>
+                </div>
+                <div v-if="product?.cgpt_response.warranty_information">
+                    <ul>
+                        <li><< product?.cgpt_response.warranty_information >></li>
+                    </ul>
+                </div>
+                <div v-if="product?.cgpt_response.australian_compliance">
+                    <div class="section-title">Australian Compliance</div>
+                    <ul>
+                        <li v-for="comp in product?.cgpt_response.australian_compliance"><< comp >></li>
+                    </ul>
+                </div>
+                <div v-if="product?.cgpt_response.warranty_information">
+                    <div class="section-title">Warranty Information</div>
+                    <ul>
+                        <li><< product?.cgpt_response.warranty_information >></li>
+                    </ul>
+                </div>
+                <div v-if="product?.cgpt_response.available_colors">
+                    <div class="section-title">Available Colors</div>
+                    <ul>
+                        <li v-for="color in product?.cgpt_response.available_colors"><< color >></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/vue/dist/vue.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+
+<script>
+    new Vue({
+        el: "#app",
+        delimiters: ["<<", ">>"],
+        data: {
+            products:null,
+        },
+        mounted() {
+            this.getCurations();
+        },
+        updated() {
+            // if (this.transactions?.data) {
+            //     this.isTransactionVisible = true;
+            // }
+        },
+        methods: {
+            getCurations() {
+                axios
+                    .get("/api/products?per_page=200")
+                    .then((resp) => {
+                        resp.data.data.forEach((item) => {
+                            if (item.images) {
+                                // Split the images string and trim the URLs
+                                item.images = item.images.split(',').map((url) => url.trim());
+                            }
+                        });
+                        this.products = resp.data.data;
+                       console.log(resp.data.data)
+                    })
+                    .catch((error) => {
+                        console.log(error);
+                    });
+            }
+        },
+        filters: {
+        },
+    });
+</script>
+
+<!-- CSS for Green Box Layout -->
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        line-height: 1.8;
+    }
+    .container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 20px;
+    }
+    .column {
+        width: 48%;
+        padding: 15px;
+        box-sizing: border-box;
+    }
+    .full-width {
+        width: 100%;
+        padding: 15px;
+        box-sizing: border-box;
+    }
+    .section-title {
+        display: inline-block;
+        background-color: #d9fdd3;
+        padding: 12px 20px;
+        border-radius: 25px;
+        font-size: 1.1em;
+        font-weight: bold;
+        margin: 20px 0 10px;
+    }
+    .product-info {
+        font-size: 1.1em;
+        margin-bottom: 12px;
+    }
+    p, li {
+        font-size: 1.1em;
+    }
+    ul {
+        margin: 0;
+        padding-left: 18px;
+    }
+    @media (max-width: 768px) {
+        .column {
+            width: 100%;
+        }
+        .section-title {
+            font-size: 1em;
+        }
+    }
+</style>
+{{template "layouts/base.mid" .}} {{template "layouts/base.end" .}} {{end}}

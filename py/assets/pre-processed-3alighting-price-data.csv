@@ -1,0 +1,905 @@
+﻿product code,DESCRIPTION,List price,Price,Tier3
+DL1270/WH/TC,10w Fixed White 70 Holecut Tri Color,28.1,21.5,20.8
+DL1270/SCH/TC,10w Fixed Satin Chrome 70 Holecut Tri Color,30.1,23.1,22.3
+DL1270/BK,10w Fixed Recessed Black 70 Holecut,34.3,26.3,25.4
+DL1275/WH/TC,10w Recessed White 70 Cut Tri Color,28.1,21.5,20.8
+DL1275/SCH/TC,10w Recessed Satin Chrome 70 Cut Tri Color,30.1,23.1,22.3
+DL1275/BK,10w Recessed Black 70 Cut Tri Color,34.3,26.3,25.4
+DL1262/12W/WH/TC,12w White Tri Color-Flat,29.3,22.5,21.7
+DL1262/12W/SCH/TC,12w Satin Chrome Tri Color-Flat,31.4,24.1,23.3
+DL1262/12W/BK/TC,12w Black Tri Color-Flat,36.4,27.9,27
+DL1262/12W/GD/TC,12w Gold Tri Color-Flat,36.4,27.9,27
+DL1362/12W/WH/TC,13w White Tri Color-Recessed,29.3,22.5,21.7
+DL1362/12W/SCH/TC,13w Satin Chrome Tri Color-Recessed,31.4,24.1,23.3
+DL1362/12W/BK/TC,13w Black Tri Color-Recessed,36.4,27.9,27
+DL1362/12W/GD/TC,13w Gold Tri Color-Recessed,36.4,27.9,27
+DL1131/TC,10w Smart Downlight Tri Color,36.4,27.9,26.9
+DL1132,10w RGB Smart Downlight Tri Color,34.3,26.3,25.4
+DL8695/WH/TC,15w Gimble White Tri Color,31.2,23.9,23.1
+DL8695/SCH/TC,15w Gimble Satin Chrome Tri Color,33.3,25.5,24.6
+DL8695/BK/TC,15w Gimble Black Tri Color,45.1,34.6,33.4
+DL9411/WH/3000K,DL White 3000K,38.8,29.8,28.8
+DL9411/WH/4000K,DL White 4000K,38.8,29.8,28.8
+DL9411/BK,DL9411 Black 3000K Or 4000K,46,35.3,34.1
+DL9530/WH/3000K,DL9530 White Warm White,55.9,42.9,41.4
+DL9530/WH/4000K,DL9530 White Neutral White,55.9,42.9,41.4
+DL9530/BK,DL9530 Black 3000K Or 4000K,62.9,48.2,46.6
+DL1250/WH/CCT-FROM DL1260,Switchable CCT Color Flat Face,24.3,18.7,18
+DL1250/SCH/CCT,CCT Color Change Flat Satin Chrome,26.4,20.3,19.6
+DL1250/BK/CCT,Switchable CCT Color Flat Face,30.6,23.4,22.6
+DL1260/WH/CCT,CCT Color Change Recessed White,24.3,18.7,18
+DL1260/SCH/CCT,CCT Color Change Recessed Satin Chrome,26.4,20.3,19.6
+DL1560/WH/CCT,White/CCT Tri Colour Flat Face,14.6,11.2,10.8
+DL1560/SCH/CCT,Satin Chrome/CCT Tri Colour Flat Face,17.7,13.6,13.1
+DL1560/BK/CCT,Black/CCT Tri Colour Flat Face,18.7,14.4,13.9
+DL1570/WH/CCT,White/CCT/Recessed/3-5000K,14.6,11.2,10.8
+DL1570/SCH/CCT,Satin Chrome/CCT/Recessed/3-5000K,16.6,12.8,12.3
+DL1570/BK/CCT,Black/CCT/Recessed/3-5000K,20.2,15.5,15
+DL1641/WH/CCT,13w Flat CCT 3000-4000-6000K,14.6,11.2,10.8
+DL1642/WH/CCT,13w Recessed CCT 3000/4000/6000K,14.6,11.2,10.8
+DL191,Built In Driver 90-95 Cutout Dimmable Flat,10.1,7.8,7.5
+DL192,Built In Driver 90-95 Cutout Dimmable Recess,10.1,7.8,7.5
+DL1193/WH/TC,Built In Driver 90 Cutout Dimmable,10.1,7.8,7.5
+DL1194/WH/TC,Built In Driver 90 Cutout Step Dimming,14.6,11.2,10.8
+DL1196/WH/TC,Built In Driver 90 Cutout Non Dimmable,10.1,7.8,7.5
+DL1198-PRO/WH/TC,LED 10w Built In 90 Cutout,9.4,7.2,6.9
+DL10W-SMART(RGB),RGB Smart Downlight RGB WIFI,38.2,29.3,28.3
+AL5006-WHTC7S02-TS,7w PIR Sensor Downlight Not Dimmable,39.9,30.6,29.6
+AL5007-10W-TS,10w PIR Sensor Downlight Non Dimmable,40.5,31.1,30
+AL5008-WHTC12S02-TS,12w PIR Sensor Downlight Non Dimmable,79,60.6,58.5
+AL5009-WHTC15S02-TS,15w PIR Sensor Downlight Non Dimmable,89.4,68.6,66.2
+AL5010-WHTC18S02-TS,18w PIR Sensor Downlight Non Dimmable,99.8,76.6,73.9
+AL5011-WHTC24S02-TS,24w PIR Sensor Downlight Non Dimmable,120.6,92.5,89.3
+DL1195/WH/TC,Built In Driver 70 Cutout White Tri Color,10.4,8,7.7
+DL1197/WH/TC,15w SMD LED Tri Color Cutout 110-130,27,20.7,20
+DL2050/WH/TC,20w SMD LED Tri Color,31.2,23.9,23.1
+DL3050/WH/TC,30w SMD LED Tri Color,43.7,33.5,32.3
+DL1583/WH/TC,15w Cutout 90-120 White Tri Color,37,28.4,27.4
+DL1583/SCH/TC,15w Cutout 90-120 Satin Chrome Tri Color,43.8,33.6,32.4
+DL1583/BK/TC,15w Cutout 90-120 Black Tri Color,43.8,33.6,32.4
+DL1584/WH/TC,15w Cutout 90-120 White 5 Color,51.2,39.3,37.9
+DL1584/SCH/TC,15w Cutout 90-120 Satin Chrome 5 Color,57.9,44.4,42.9
+DL1584/BK/TC,15w Cutout 90-120 Black 5 Color,57.9,44.4,42.9
+DL1755/WH/TC,13w COB White Tri Color,31.4,24.1,23.3
+DL1755/WH/3000K,13w COB White Warm White,26,19.9,19.3
+DL1755/BK/TC,13w COB Black Tri Color,38.8,29.8,28.8
+DL1756-WHTC12C01,Flat COB 10w White 3&4&5000K TC,19.8,15.2,14.6
+DL1756-BKTC12C02,Flat COB 10w Black 3&4&5000K TC,21.8,16.7,16.2
+DL1757-WHTC12C01,Recessed COB 10w White 3&4&5000K TC,19.8,15.2,14.6
+DL1757-BKTC12C02,Recessed COB 10w Black 3&4&5000K TC,21.8,16.7,16.2
+DL108-WHTC7S03,7w LED Downlight Antiglare White,37.4,28.7,27.7
+DL108-BKHTC7S03,7w LED Downlight Antiglare Black,43.7,33.5,32.3
+DL2008-WHTC20S04,20w LED Downlight Antiglare White,100.8,77.4,74.7
+DL2008-BKHTC20S04,20w LED Downlight Antiglare Black,121.6,93.3,90.1
+DL3008-WHTC30S05,30w LED Downlight Antiglare White,135.1,103.7,100.1
+DL3008-BKTC30S05,30w LED Downlight Antiglare Black,155.9,119.6,115.5
+DL2005/20W/3000K,20w COB Downlight Non-Dimmable Warm White,70.3,53.9,52.1
+DL2005/20W/4000K,20w COB Downlight Non-Dimmable Neutral White,70.3,53.9,52.1
+DL2005/WH/TC,20w COB Tri Color White Tri Color,82.3,63.2,61
+DL2005/BK/TC,30w COB Downlight Black Tri Color,103.1,79.1,76.4
+DL3005/30W/4000K,30w COB Downlight Non-Dimmable Neutral White,82.4,63.2,61
+DL3005/WH/TC,30w COB Tri Color White,94.3,72.3,69.9
+DL3005/BK/TC,30w COB Tri Color Tri Color,119,91.3,88.1
+DL2018/WH/TC,LED 18w Dimmable Tri,58.4,44.8,43.2
+DL2018/BK/TC,LED 18w Dimmable Tri Cutout 117-120,67.8,52,50.2
+DL2001/WH/TC,20w Dimmable TC Cutout 160 White Tri Color,77.8,59.7,57.6
+DL2001/BK/TC,20w Dimmable TC Cutout 160 Black Tri Color,92.1,70.7,68.2
+DL4001/WH/CCT,30w And 40w Switchable Tri Tri Color White Cutout 210,79,60.6,58.5
+DL4001BK/CCT,30w And 40w Switchable Tri Tri Color Black,124.7,95.7,92.4
+DL5001/WH/CCT,40w And 50w Switchable Tri Tri Color White,145.9,112,108.1
+DL1061/WH/DL,DL 5700K,15.7,12.1,11.6
+DL1061/WH/NW,DL 4000K,15.7,12.1,11.6
+DL1061/WH/WW,DL 3000K,15.7,12.1,11.6
+DL1071/WH/TC,DL Tri Color,15.6,12,11.6
+DL1349/WH/TC,13w LED Downlight Tri Color,20.7,15.8,15.3
+DL1365/WH/TC,Square Flat Downlight 10w White,20.8,16,15.4
+DL1365/SCH/TC,Square Flat Downlight 10w Satin Chrome,29.3,22.5,21.7
+DL1365/BK/TC,Square Flat Downlight 10w Black,33.9,26,25.1
+DL1367/WH/TC,Square Recessed Downlight 10w White,26.8,20.6,19.9
+DL1367/SCH/TC,Square Recessed Downlight 10w Satin Chrome,29.3,22.5,21.7
+DL1367/BK/TC,Square Recessed Downlight 10w Black,33.9,26,25.1
+MD02-10-5C,Module 10w 5 Colors,39.3,30.1,29.1
+BI02/3000K-60 DEGREE,6w 6000K Module 60 Degree Lens,29.3,22.5,21.7
+DL1016-WH4C8S03,10w SMD LED 4 Colors White,17.7,13.6,13.1
+DL1016-BK4C8S03,10w SMD LED 4 Colors Black,23.9,18.3,17.7
+DL1017-WHTC10S03,10w SMD Gimble Tri Color White,22.5,17.2,16.6
+DL1017-BKTC10S03,10w SMD Gimble Tri Color White,24.5,18.8,18.2
+DL1018/WH/TC,10w SMD LED Downlight White,19.8,15.2,14.6
+DL1018/BK/TC,10w SMD LED Downlight Black,26,19.9,19.3
+DL9412 WH TC (1-52),DL9412 White Tri,29.3,22.5,21.7
+DL9412 WH TC (1-67),DL9412 White Tri,29.3,22.5,21.7
+DL9412 BK TC (1-67),DL9412 Black Tri,36.4,27.9,27
+DL9413 WH,DL9413 White Tri Color,36.4,27.9,27
+DL9413 BK,DL9413 Black Tri Color,42.6,32.7,31.6
+DL9415 WH,10w Downlight White Tri Color,37,28.4,27.4
+DL9415 BK,10w Downlight Black Tri Color,43.8,33.6,32.4
+DL9416 WH,10w Downlight White Tri Color,37,28.4,27.4
+DL9416 BK,10w Downlight Black Tri Color,43.8,33.6,32.4
+DL9417-WHTC10S03,10w SMD Deep Recessed White Tri Color,34.3,26.3,25.4
+DL9417-BKTC10S03,10w SMD Deep Recessed Black Tri Color,34.3,26.3,25.4
+DL9418-WHTC9C03-90,10w COB Deep Recessed Gimble White Tri Color,41.2,31.6,30.5
+DL9418-BKTC9C03-91,10w COB Deep Recessed Gimble Black Tri Color,47.4,36.4,35.1
+DL9453/WH/3000K,DL 3000K,36.4,27.9,26.9
+DL9453/WH/4000K,DL 4000K,36.4,27.9,27
+DL9453/BK,"DL9453 3000K Or 4000K, Black",43.6,33.4,32.3
+DL9454/WH,10w Dimmable Downlight Tri Color,30.3,23.3,22.5
+DL9455/WH,10w Dimmable Downlight Tri Color,39.3,30.1,29.1
+DL9420/WH/5C,10w LED Downlight White 5 Colors,60.1,46.1,44.5
+DL9420/BK/5C,10w LED Downlight Black 5 Colors,66.8,51.3,49.5
+DLV325-WHTC012C02,12w Stretchable Downlight White Tri Color,83.2,63.8,61.6
+DLV325-BKTC012C02,12w Stretchable Downlight Black Tri Color,83.2,63.8,61.6
+DL05-03-10W/WH,10w Gimble 60 Degree Downlight COB White,53.4,41,39.6
+DL05-03-10W/BK,10w Gimble 60 Degree Downlight COB Black,60.6,46.5,44.9
+DL13-BK3K3S03,3w Downlight Ø38 3000K,34.3,26.3,25.4
+DL13-BK4K3S03,3w Downlight Ø38 4000K,34.3,26.3,25.4
+DL23-WH3K3S03,3w Downlight Ø40 3000K,34.3,26.3,25.4
+DL23-WH4K3S03,3w Downlight Ø40 4000K,34.3,26.3,25.4
+DL51TC/WH,5w Downlight 45 Cutout White,49.4,37.9,36.6
+DL51TC/SCH,5w Downlight 45 Cutout Satin Chrome,49.4,37.9,36.6
+DL51TC/BK,5w Downlight 45 Cutout Black,49.4,37.9,36.6
+J103/3000K,10w Fixed Downlight 75mm Cutout,36.4,27.9,26.9
+DL9660/WH/3000K,13w COB CREE Downlight White Warm White,60.6,46.5,44.9
+DL9660/WH/TC,13w COB CREE White Tri Color,60.6,46.5,44.9
+DL9660/SCH/3000K,13w COB CREE Downlight Satin Chrome Warm White,65.6,50.3,48.6
+DL9660/SCH/5000K,13w COB CREE Downlight Satin Chrome Daylight,65.6,50.3,48.6
+DL9660/BK/3000K,13w COB CREE Downlight Black Warm White,70.3,53.9,52.1
+LED/38W/TC/RECT/WH,38 Shoplighter Rect. 3-5000K White,121.2,93,89.8
+LED/38W/TC/RECT/BK,38 Shoplighter Rect. 3-5000K Black,162.8,124.9,120.6
+DL2503,20w Shoplighter Round 3-5000K White,92.5,71,68.5
+DL3503,30w Shoplighter Round 3-5000K White,112.3,86.1,83.2
+LED/38W/TC/WH,38w Shoplighter Round 3-5000K White,121.2,93,89.8
+LED/38W/TC/BK,38w Shoplighter Round 3-5000K Black,162.8,124.9,120.6
+LUX-DD1010M-C10W,LED Grille Light 1 Head 1x10w Tri Color,75.9,58.2,56.2
+LUX-DD1018M-C20W,LED Grille Light 2 Heads 2x10w Tri Color,117.9,90.4,87.3
+LUX-DD2810M-C30W,LED Grille Light 3 Heads 3x10w Tri Color,144.1,110.6,106.8
+DL103/3W/WH/TC,Cabinet Light 3w White Tri Color Cutout 57mm,20.7,15.8,15.3
+DL103/3W/SCH/TC,Cabinet Light 3w Satin Chrome Tri Color Cutout 57mm,23.1,17.7,17.1
+DL103/3W/BK/TC,Cabinet Light 3w Black Tri Color Cutout 57mm,25.4,19.5,18.8
+DL106/10W/TC,DL106/10w Tri Color,26.7,20.5,19.8
+DL1019/15W/TC,DL1019/15w Tri Color,53.4,41,39.6
+DL2009/20W/TC,DL2009 20w Tri Color,70.3,53.9,52.1
+DL3009/30W/TC,DL3009 30w Tri Color,77.5,59.4,57.4
+DL4009/40W/TC,DL4009/40w/Tri Color,109.1,83.7,80.8
+DL5000/50W/TC,DL5000 50w Tri Color,157.6,120.9,116.8
+DL1066/10W/TC,Surface Mount 10w Tri Color,60.6,46.5,44.9
+DL10196/15W/TC,Surface Mount 15w Tri Color,70.1,53.7,51.9
+DL20096/20W/TC,Surface Mount 20w Tri Color,84.9,65.1,62.9
+DL30096/30W/TC,Surface Mount 30w Tri Color,109.1,83.7,80.8
+STRIP/RF-SMD05 RFCCT 5M DC24V,Strip/RF-SMD05 RF CCT 5m DC24V (Remote),52,39.9,38.5
+STRIP/TY-SMD01 CCT 5M DC24V,Strip/TY-SMD01 Tricolor 5m DC24V (Smart),72.8,55.8,53.9
+STRIP/TY-SMD02 CCT 10M DC24V,Strip/TY-SMD02 Tricolor 10m DC24V (Smart),124.7,95.7,92.4
+STRIP/TY-SMD03 RGB 5M DC24V,Strip/TY-SMD03 RGB 5m DC24V (Smart),62.4,47.9,46.2
+STRIP/TY-SMD06 CCT ,Strip/TY-SMD06 CCT 5m WIFI+Remote,83.2,63.8,61.6
+STRIP/TY-SMD07 RGB 5M DC24V,Strip/TY-SMD07 RGB 5m WIFI+Remote,93.6,71.8,69.3
+STRIP/TY-SMD08 CCT 10M DC24V,Strip/TY-SMD08 CCT 10m WIFI+Remote,145.5,111.7,107.8
+STRIP/TY-SMD09 RGB 10M DC24V,Strip/TY-SMD10 RGB 10m WIFI+Remote,166.3,127.6,123.2
+STRIP-160D COB 12V IP65 DW,COB LED Strip 5m DC 12V Cool White IP65 No Driver,78.6,60.3,58.2
+STRIP-160D COB 12V IP65 PW,COB LED Strip 5m DC 12V Daylight IP65 No Driver,78.6,60.3,58.2
+STRIP-160D COB 12V IP65 WW,COB LED Strip 5m DC 12V Warm White No Driver,78.6,60.3,58.2
+STRIP-160D COB 24V IP65 PW,COB LED Strip 10m DC 24V Daylight No Driver,168.4,129.2,124.7
+STRIP-160D COB 12V IP65 WW,COB LED Strip 10m DC 24V Warm White No Driver,168.4,129.2,124.7
+STP-COB/24V/320D/PO8/DW/5M,COB 320D LED Strip 5m DC 24V 4-4500K No Driver,31.2,23.9,23.1
+STP-COB/24V/320D/PO8/CW/5M,COB 320D LED Strip 5m DC 24V 6-4500K No Driver,31.2,23.9,23.1
+STRIP-COB/24V/320D/PO8/WW/5M,COB 320D LED Strip 5m DC 24V 3-3200K No Driver,31.2,23.9,23.1
+STP-COB/24V/320D/PO8/DW/10M,COB 320D LED Strip 10m DC 24V 4-4500K No Driver,62.4,47.9,46.2
+STRIP-COB/24V/320D/PO8/CW/10M,COB 320D LED Strip 10m DC 24V 6-6500K No Driver,62.4,47.9,46.2
+STP-COB/24V/320D/PO8/WW/10M,COB 320D LED Strip 10m DC 24V 3-3200K No Driver,62.4,47.9,46.2
+STP-COB/24V/320D/PO8/NW/50M,COB 320D LED Strip 10m DC 24V 4-4500K No Driver,311.9,239.3,231
+STP-COB/24V/320D/PO8/CW/50M,COB 320D LED Strip 10m DC 24V 6-4500K No Driver,311.9,239.3,231
+STP-COB/24V/320D/PO8/WW/50M,COB 320D LED Strip 10m DC 24V 3-3200K No Driver,311.9,239.3,231
+STP-COB-6W-24V-320D-3K-3MIP20,6w COB 320D LED Strip DC 24V 3000K 3m IP20 With Driver,40.5,31.1,30
+STP-COB-6W-24V-320D-3K-5MIP20,6w COB 320D LED Strip DC 24V 3000K 5m IP20 With Driver,59.3,45.5,43.9
+STP-COB-6W-24V-320D-3K-10MIP20,6w COB 320D LED Strip DC 24V 3000K 10m IP20 With Driver,100.8,77.4,74.7
+STP-COB-6W-24V-320D-4K-3MIP20,6w COB 320D LED Strip DC 24V 4000K 3m IP20 With Driver,40.5,31.1,30
+STP-COB-6W-24V-320D-4K-5MIP20,6w COB 320D LED Strip DC 24V 4000K 5m IP20 With Driver,59.3,45.5,43.9
+STP-COB-6W-24V-320D-4K-10MIP20,6w COB 320D LED Strip DC 24V 4000K 10m IP20 With Driver,100.8,77.4,74.7
+STP-COB-6W-24V-320D-6K-3MIP20,6w COB 320D LED Strip DC 24V 6000K 3m IP20 With Driver,40.5,31.1,30
+STP-COB-6W-24V-320D-6K-5MIP20,6w COB 320D LED Strip DC 24V 6000K 5m IP20 With Driver,59.3,45.5,43.9
+STP-COB-6W-24V-320D-6K-10MIP20,6w COB 320D LED Strip DC 24V 6000K 10m IP20 With Driver,100.8,77.4,74.7
+STP-COB-24V-1920D-P15-3K 10M,20w COB 320D LED Strip DC 24V 3000K 10m IP20 No Driver,415.8,319,308
+STP-COB-24V-1920D-P15-4K 10M,20w COB 320D LED Strip DC 24V 4000K 10m IP20 No Driver,415.8,319,308
+STP-COB-24V-1920D-P15-6K 10M,20w COB 320D LED Strip DC 24V 6000K 10m IP20 No Driver,415.8,319,308
+STRIP-COB/24V/480D/NW/5M-IP65,Strip-COB/24V/480D/NW/5m-IP65 With Driver,114.3,87.7,84.7
+STRIP-COB/24V/480D/WW/5M-IP65,Strip-COB/24V/480D/WW/5m-IP65 With Driver,114.3,87.7,84.7
+STRIP-COB/24V/480D/NW/10M-IP65,Strip-COB/24V/480D/NW/10m-IP65 With Driver,218.3,167.5,161.7
+STRIP-COB/24V/480D/WW/10M-IP65,Strip-COB/24V/480D/WW/10m-IP65 With Driver,218.3,167.5,161.7
+STRIP-COB/24V/480D/NW/50M-IP20,Strip-COB/24V/480D/NW/50m-IP20 No Driver,935.6,717.8,693
+STRIP-COB/24V/480D/PW/50M-IP20,Strip-COB/24V/480D/PW/50m-IP20 No Driver,935.6,717.8,693
+STRIP-COB/24V/480D/WW/50M-IP20,Strip-COB/24V/480D/WW/50m-IP20 No Driver,935.6,717.8,693
+N1615D-3K5MIP67DC24V,3000K 5m IP67 24V Neon Strip,363.8,279.1,269.5
+N1615D-4K5MIP67DC24V,3000K 5m IP67 24V Neon Strip,363.8,279.1,269.5
+N1615D-3K10MIP67DC24V,3000K 10m IP67 24V Neon Strip,727.7,558.3,539
+N1615D-4K10MIP67DC24V,4000K 10m IP67 24V Neon Strip,727.7,558.3,539
+N1615D-CEC,Silicone Closed Endcap,1,0.8,0.8
+N1615D-EECBC,Bottom Endcap+ 30cm PVC Cable,4.2,3.2,3.1
+N1615D-EECFC,Front Endcap+ 30cm PVC Cable,4.2,3.2,3.1
+N1615D-EECSC,Side Endcap+ 30cm PVC Cable,4.2,3.2,3.1
+N1615D-GLUE,Silicone Glue For Neon Strip,6.2,4.8,4.6
+N1615D-MC,Aluminium Mounting Clips,0.8,0.6,0.6
+DL1562-GDTC15C02,15w LED Surface Mounted Light Gold Tri Color,135.1,103.7,100.1
+DL2081/WH/4000K,LED Surface Mounted Light White 4K,70.3,53.9,52.1
+DL2082/BK/TC,LED Surface Mounted Light Black,84.9,65.1,62.9
+DL2082/WH/TC,LED Surface Mounted Light White,84.9,65.1,62.9
+DL2092/BK/TC,LED Surface Mounted Light Black,101.9,78.2,75.5
+DL2092/WH/TC,LED Surface Mounted Light White,101.9,78.2,75.5
+DL3082/BK/TC,LED Surface Mounted Light-Black,119,91.3,88.1
+DL3082/WH/TC,LED Surface Mounted Light-White,119,91.3,88.1
+DL2034/SA WH/3000K,12w Gimble Sand White-3000K,70.3,53.9,52.1
+DL2034/SA WH/4000K,12w Gimble Sand White-4000K,70.3,53.9,52.1
+DL2034/SA BK/3000K,12w Gimble Sand Black-3000K,70.3,53.9,52.1
+DL2034/SA BK/4000K,12w Gimble Sand Black-4000K,70.3,53.9,52.1
+DL2035-WHTC18C02,18w Gimble Sand White Tri Color,112.3,86.1,83.2
+DL2035-BKTC18C02,18w Gimble Sand Black Tri Color,112.3,86.1,83.2
+TH21LED/WH/WW,LED Recessed DL White 3000K 10w,92.1,70.6,68.2
+TH21LED/BK/WW,LED Recessed DL Black 3000K 10w,92.1,70.6,68.2
+DL21-WH5C10C02,LED Recessed DL White 5 Color 10w,92.1,70.6,68.2
+DL21-BK5C10C02,LED Recessed DL Black 5 Color 10w,92.1,70.6,68.2
+TH22LED/WH/3000K,LED Surface Mount DL White 3000K 10w,87.6,67.2,64.9
+TH22LED/BK/3000K,LED Surface Mount DL Black 3000K 10w,87.6,67.2,64.9
+DL22-WH5C10C02,LED Surface Mount DL White 5 Color 10w,87.6,67.2,64.9
+DL22-BK5C10C02,LED Surface Mount DL Black 5 Color 10w,87.6,67.2,64.9
+TH24LED/WH,LED Surface Mount White 5 Color 15w,110,84.4,81.5
+TH24LED/BK,LED Surface Mount Black 5 Color 15w,110,84.4,81.5
+DL24-WH5C10C02,LED Surface Mount White 5 Color 15w,110,84.4,81.5
+DL24-BK5C10C02,LED Surface Mount Black 5 Color 15w,110,84.4,81.5
+DD1541-WHTC10C02,Surface Mount Square DL White Tri Color 10w,72.8,55.8,53.9
+DD1541-BKTC10C02,Surface Mount Square DL Black Tri Color 10w,72.8,55.8,53.9
+DD1542-WHTC10C02,Round Surface Mount DL White Tri Color 10w,60.3,46.3,44.7
+DD1542-BKTC10C02,Round Surface Mount DL Black Tri Color 10w,60.3,46.3,44.7
+DL3017-WHTC12C02,Round Surface Mount DL White Tri Color 12w,97.7,75,72.4
+DL3017-BKTC12C02,Round Surface Mount DL Black Tri Color 12w,97.7,75,72.4
+DL3017-WHTC12C02G,Round Surface Mount White+Gold Tri Color 12w,108.1,82.9,80.1
+DL3017-BKTC12C02G,Round Surface Mount Black+Gold Tri Color 12w,108.1,82.9,80.1
+FL-LG155C-20W/TC,Flood Light LG155C 20w Tri Color Black,43.6,33.4,32.3
+FL-LG155C-30W/TC,Flood Light LG155C 30w Tri Color Black,53.4,41,39.6
+FL-LG155C-50W/TC,Flood Light LG155C 50w Tri Color Black,78.5,60.2,58.2
+FL-LG155C-100W/TC,Flood Light LG155C 100w Tri Color Black,169.7,130.2,125.7
+FL-LG198-150W,150w LED Flood Light Black 5700K,303.1,232.6,224.5
+FL-LG198-200W,200w LED Flood Light Black 5700K,363.7,279.1,269.4
+FL-LG198-300W,300w LED Flood Light Black 5700K,853.2,654.6,632
+FL-LG158S-30W/ PIR/BK,30w Flood Light 5000K Black With Sensor,84.9,65.1,62.9
+FL-LG158S-50W/ PIR/BK,50w Flood Light 5000K Black With Sensor,109.1,83.7,80.8
+FL03-C-200W  TP-TC,200w-150w-100w Switchable Flood Light Tri Color,218.3,167.5,161.7
+FLS-C-500W,300w-400w-500w Switchable Flood Light Tri Color,997.9,765.6,739.2
+SL-A-100W,Power Selectable Street Light 100w-75w-50w,374.2,287.1,277.2
+KD007-BK6K100L120,100w UFO Highbay 6000K - Black,197.5,151.5,146.3
+KD007-BK6K150L120,150w UFO Highbay 6000K - Black,197.5,151.5,146.3
+KD007-BK6K200L120,200w UFO Highbay 6000K - Black,270.3,207.4,200.2
+KD007-200W-150W-100W TC,UFO Highbay Tri Color Tri Power - Black 200w-150w-100w,291.1,223.3,215.6
+SL-HB12-C-150W-PWR 150-120-80W,UFO Highbay Tri Color Tri Power - Black 150w-120w-80w,197.5,151.5,146.3
+OBS-HB13-A-150W,Economy Highbay 150w,114.3,87.7,84.7
+HB100W COVER,100w Highbay Cover Only,56.1,43.1,41.6
+HB150W COVER,150w Highbay Cover Only,56.1,43.1,41.6
+BRACKET HB - 200W,Bracket For 200w High Bay,36.4,27.9,26.9
+BRACKET HB- 150W,Bracket For 150w High Bay,36.4,27.9,26.9
+AC1011-LED-15W,PC Cover LED 15w Tri Color,31.6,24.2,23.4
+AC1011-LED-18W,PC Cover LED 18w Tri-Color,33.9,26,25.1
+AC1011-LED-30W,PC Cover LED 30w Tri-Color,47.3,36.3,35
+AC1014/LED/15W,"Dimmable, CCT 15w",46,35.3,34.1
+AC1014/LED/18W,"Dimmable, CCT 18w",51,39.1,37.8
+AC1014/LED/30W,"Dimmable, CCT 30w",60.6,46.5,44.9
+AC1015/LED/15W,"Dimmable, CCT 15w LED Module Only",38.8,29.8,28.8
+AC1015/LED/18W,"Dimmable, CCT 18w LED Module Only",43.8,33.6,32.4
+AC1015/LED/30W,"Dimmable, CCT 30w LED Module Only",53.4,41,39.6
+AC1020/15W/SCH/TC,AC1020/15w/Satin Chrome/Tri Color,53.4,41,39.6
+AC1020/15W/WH/TC,AC1020/15w/White Tri Color,46,35.3,34.1
+AC1020/20W/SCH/TC,AC1020/20w/Satin Chrome/Tri Color,62.9,48.2,46.6
+AC1020/20W/WH/TC,AC1020/20w/White/Tri Color,55.7,42.7,41.2
+AC1020/30W/SCH/TC,AC1020/30w/Satin Chrome/Tri Color,77.5,59.4,57.4
+AC1020/30W/WH/TC,AC1020/30w/White/Tri Color,70.3,53.9,52.1
+AC9001/15W/TC,LED 15w Dimmable Round Tri Color White,53.4,41,39.6
+AC9001/18W/TC,LED Oyster 18w Tri Color Round White,70.3,53.9,52.1
+AC9001/20W/TC,LED Oyster 30w Warm White Round White,94.5,72.5,70
+AC9001/30W/TC,LED Oyster 30w Tri Color Round White,94.5,72.5,70
+AC9002/PRE/15W/TC,LED Square Dimmable 18w Tri,55.7,42.7,41.2
+AC9002/PRE/18W/TC,LED Square Dimmable 18w Tri,79.9,61.3,59.2
+AC9002/PRE/30W/TC,LED 30w Dimmable Square-Tri,104.2,79.9,77.2
+AC9004//15W/WH/TC,LED 15w Dimmable IP54,60.6,46.5,44.9
+AC9004//25W/WH/TC,LED 25w Dimmable IP54,77.7,59.6,57.5
+AC9004/30W/WH/TC,LED 30w Dimmable IP54,101.9,78.2,75.5
+AC1001/30/SCH ,Alabaster (Oyster),16,12.3,11.9
+AC1001/40/SCH ,Alabaster (Oyster),24.5,18.8,18.2
+AC1001/50 ,Alabaster 50cm,70.3,53.9,52.1
+AC1001/WB/SCH,Alabaster Wall Light,18.5,14.2,13.7
+AC1002/30/SCH ,Spike (Oyster),19.8,15.2,14.6
+AC1002/40/SCH ,Spike (Oyster),25.8,19.8,19.1
+AC1002/WB/SCH,Spike Wall Light,19.8,15.2,14.6
+FL35150,RGB Floor Lamp,140.6,107.8,104.1
+PD1562-GDTC15C02,15w LED Pendant Light Gold,135.1,103.7,100.1
+DL2082/WH/TC-P,15w White Tri Color Ceiling Pendant,101.9,78.2,75.5
+DL2082/BK/TC-P,15w Black Tri Color Ceiling Pendant,101.9,78.2,75.5
+DL2092/WH/TC-P,20w White Tri Color Ceiling Pendant,122.7,94.1,90.9
+DL2092/BK/TC-P,20w Black Tri Color Ceiling Pendant,122.7,94.1,90.9
+DL3082/WH/TC-P,30w White Tri Color Ceiling Pendant,143.5,110.1,106.3
+DL3082/BK/TC-P,30w Black Tri Color Ceiling Pendant,143.5,110.1,106.3
+LLR550M-WHTC18S,Linear 550mm White Tri Color 18w,197.5,151.5,146.3
+LLR550M-BKTC18S,Linear 550mm Black Tri Color 18w,197.5,151.5,146.3
+LL1200M-WHTC40S,Linear 1200mm White Tri Color 40w,259.9,199.4,192.5
+LL1200M-BKTC40S,Linear 1200mm White Tri Color 40w,259.9,199.4,192.5
+LL1800M-WHTC50S,Linear 1800mm White Tri Color 50w,363.8,279.1,269.5
+LL1800M-BKTC50S,Linear 1800mm White Tri Color 50w,363.8,279.1,269.5
+LED/ARC/25W/WH/TC,LED Slim Arc 25w White Tri Color 600mm,60.6,46.5,44.9
+LED/ARC/40W/WH/TC,LED Slim Arc 40w White Tri Color 1200mm,78.6,60.3,58.2
+LS-18W/TC,LED Slim Batten 18w Tri Color,53.4,41,39.6
+LS-36W/TC,LED Slim Batten 36w 3/4/5500K,56.1,43.1,41.6
+LB-36W/5500K,LED Batten 36w 5500K,53.4,41,39.6
+LED/BT-20W/TC,LED Batten - 20w Tri Color,52,39.9,38.5
+LED/BT-40W/TC,LED Batten - 40w Tri Color,65.6,50.3,48.6
+LED/BT-21/TC,LED Batten Linkable- 20w Tri Color,60.6,46.5,44.9
+LED/BT-41/TC,LED Batten Linkable - 40w Tri Color,65.6,50.3,48.6
+LED/DPA110,Narrow Body 1x10w 0.6m With Tube,48.5,37.2,35.9
+LED/DPB110,Diffused 1x10w 0.6m With Tubes,60.6,46.5,44.9
+LED/DPB118WP,LED WP 118w 0.6m Fluro No Tube,60.6,46.5,44.9
+LED/DPB120,1x20w 1.2m With Tube Prismatic,72.7,55.8,53.9
+SP120WG,Wire Guard 1x20w 1.2m With Tube,77.7,59.6,57.5
+LED/DPB118WP,WP 1x18w 1.2m Fluro No Tube,60.6,46.5,44.9
+LED/DPB210,Diffused 2x10w 0.6m With Tubes,72.7,55.8,53.9
+LED/DPB210WG,LED Wire Guard 2x10w 0.6m Fluro,77.7,59.6,57.5
+LED/DPB218WP,WP 2x18w 0.6m Fluro No Tube,73,56,54.1
+LED/DPB220,Diffused 2x20w 1.2m With Tubes,84.9,65.1,62.9
+LED/DPB220WG,Wire Guard 2x20w 1.2m With Tubes,84.9,65.1,62.9
+LED/DPB236WP  NB,WP 1.2m Narrow Body With Tube,66.5,51,49.3
+LED/DPB236WP WB,WP 1.2m Wide Body With Tube,72.8,55.8,53.9
+SP216PS,2x16 4 Foot Batten Prismatic,62.9,48.2,46.6
+SP216WG,2x16 4 Foot Batten Wire Guard,62.9,48.2,46.6
+SP210WPTC,2 x 10 Built In LED WP Tri Color,71.9,55.1,53.2
+SP220WPTC,LED Batten 2 x 20 WP Tri Color,78.6,60.3,58.2
+SP220WG/SEN,LED Normal Wire Guard Batten Sensor,101.5,77.9,75.2
+2032/TC,Vandal Proof Batten,70.1,53.7,51.9
+LED/9W/TUBE/6000K,LED/10w/Tube/6000K 0.6m,11.2,8.6,8.3
+LED/18W/TUBE,18w LED Tube,12.1,9.3,9
+LPB  NEW-18W/TC(300*600),LED Panel/18w/6000K 300600mm,60.6,46.5,44.9
+LPA NEW-40W/TC(600*600),LED Panel/40w/4000K 600600mm,65.1,50,48.2
+LPB - 72W/CW (600*1200),LED Panel/72w/4000K 6001200mm,172.9,132.6,128.1
+LPB - 72W/DL(600*1200),LED Panel/72w/6000K 6001200mm,172.9,132.6,128.1
+LPB NEW-40W/TC (300*1200),LED Panel/40w/Tri Color 3001200,49.9,38.3,37
+FRAME,Surface Mounted Frame,53.4,41,39.6
+FRAME- RECESS 300*1200 OLD,Panel Recess Frame 3001200,53.4,41,39.6
+FRAME- RECESS -600*600 OLD,Panel Recess Frame 600600,53.4,41,39.6
+FRAME-PANEL SUR-MOUNT 300*1200,Surface Mounted Frame 3001200,53.4,41,39.6
+FRAME-PANEL SUR-MOUNT 600*1200,Surface Mounted Frame 6001200,80.4,61.7,59.5
+FRAME-PANEL SUR-MOUNT 600*300,Surface Mounted Frame 600300,53.4,41,39.6
+FRAME-PANEL SUR-MOUNT 600*600,Surface Mounted Frame 600600,53.4,41,39.6
+2114,Fixed Down Solid Copper IP65,145.5,111.6,107.8
+2116,Up Down Solid Copper IP65,194,148.8,143.7
+2121B,Single Fixed Down Black,55.7,42.7,41.2
+2121T,Single Fixed Down Titanium,55.7,42.7,41.2
+2121W,Single Fixed Down White,55.7,42.7,41.2
+2122B,Up Down Black IP65,60.7,46.6,45
+2122T,Up Down Titanium IP65,52,39.9,38.5
+2122W,Up Down White IP65,52,39.9,38.5
+2123B,Single Adjustable Black,55.7,42.7,41.2
+2123T,Single Adjustable Titanium,55.7,42.7,41.2
+2123W,Single Adjustable White,55.7,42.7,41.2
+2124B,Double Adjustable Spot Black,84.9,65.1,62.9
+2124W,Double Adjustable Spot White,94.3,72.3,69.9
+2124T,Double Adjustable Spot Titanium,94.3,72.3,69.9
+2131,Fixed Down SS316 IP65,133.4,102.3,98.8
+2132,Up Down SS316 IP65 H:210mm,145.5,111.6,107.8
+2133,Single Adjustable SS316 IP65,133.4,102.3,98.8
+2134-SS,Double Adjustable 2 Lights Polar Wall Spot SS316 IP65,218.3,167.5,161.7
+2142B,2 Lights On The Bar Black,84.9,65.1,62.9
+2142W,3 Lights On The Bar White,84.9,65.1,62.9
+2142T,2 Lights On The Bar Titanium,94.3,72.3,69.9
+2143B,3 Lights On The Bar Black,109.1,83.7,80.8
+2143W,2 Lights On The Bar White,109.1,83.7,80.8
+2143T,3 Lights On The Bar Titanium,119,91.3,88.1
+2144B,4 Lights On The Bar Black,133.4,102.3,98.8
+2144W,4 Lights On The Bar White,133.4,102.3,98.8
+2144T,4 Lights On The Bar Titanium,143.7,110.2,106.4
+2150B,4 Lights On The Square Plate Black,180.9,138.8,134
+2150W,4 Lights On The Square Plate White,180.9,138.8,134
+2150T,4 Lights On The Square Plate Titanium,201.7,154.7,149.4
+2153BK,3 Lights On The Round Plate Black,176.7,135.6,130.9
+2153WH,3 Lights On The Round Plate White,176.7,135.6,130.9
+2324 BK,Wall Wedge Lights Black,43.6,33.4,32.3
+2324 SS316,Wall Wedge Lights Stainless Steel,48.5,37.2,35.9
+2324 WH,Wall Wedge Lights White,43.6,33.4,32.3
+3601 BK,Wall Wedge Lights Black,70.3,53.9,52.1
+3601 WH,Wall Wedge Lights White,70.3,53.9,52.1
+ST6050/BK/12V,Aluminium Wall Light Tri Color 10w Black 12V,77.7,59.6,57.5
+ST6050/BK/240V,Aluminium Wall Light Tri Color 10w Black 240V,77.7,59.6,57.5
+ST6050/SIL/12V,Aluminium Wall Light Tri Color 10w Silver 12V,77.7,59.6,57.5
+ST6050/SIL/240V,Aluminium Wall Light Tri Color 10w Silver 240V,77.7,59.6,57.5
+ST6050/WH/12V,Aluminium Wall Light Tri Color 10w White 12V,77.7,59.6,57.5
+ST6050/WH/240V,Aluminium Wall Light Tri Color 10w White 240V,77.7,59.6,57.5
+ST19307/BK,2x3w Up Down Wall Light Black Tri Color,77.7,59.6,57.5
+ST19307/WH,2x3w Up Down Wall Light White Tri Color,77.7,59.6,57.5
+ST18209/BK,2x3w Up Down Wall Light Black Tri Color,77.7,59.6,57.5
+ST18209/WH,2x3w Up Down Wall Light White Tri Color,77.7,59.6,57.5
+2360/BK/DL,LED Surface Mounted Step Light,62.9,48.2,46.6
+2360/BK/WW,LED Surface Mounted Step Light,62.9,48.2,46.6
+2361/BK/3000K,LED Step Light 12w 3000K,62.9,48.2,46.6
+STEP-511WH/TC,3w LED Step Light White Tri Color,60.6,46.5,44.9
+STEP-511BK/TC,3w LED Step Light Black Tri Color,60.6,46.5,44.9
+STEP-512WH/TC,3w LED Step Light White Tri Color,53.4,41,39.6
+STEP-512BK/TC,3w LED Step Light Black Tri Color,53.4,41,39.6
+STEP-512SCH/TC,3w LED Step Light Satin Chrome Tri Color,53.4,41,39.6
+STEP-513WH/TC,3w LED Step Light White Tri Color,53.4,41,39.6
+STEP-513BK/TC,3w LED Step Light Black Tri Color,53.4,41,39.6
+STEP-513SCH/TC,3w LED Step Light Satin Chrome Tri Color,53.4,41,39.6
+STEP-514WH/TC,3w LED Step Light White Tri Color,53.4,41,39.6
+STEP-514BK/TC,3w LED Step Light Black Tri Color,53.4,41,39.6
+STEP-514SCH/TC,3w LED Step Light Satin Chrome Tri Color,53.4,41,39.6
+STEP-515WH/TC,3w LED Step Light White Tri Color,53.4,41,39.6
+STEP-515BK/TC,3w LED Step Light Black Tri Color,53.4,41,39.6
+STEP-515SCH/TC,3w LED Step Light Satin Chrome Tri Color,53.4,41,39.6
+STEP-516WH/TC,3w LED Step Light White Tri Color,53.4,41,39.6
+STEP-516BK/TC,3w LED Step Light Black Tri Color,53.4,41,39.6
+STEP-516SCH/TC,3w LED Step Light Satin Chrome Tri Color,53.4,41,39.6
+STEP-517WH/TC,3w LED Step Light White Tri Color,53.4,41,39.6
+STEP-517BK/TC,3w LED Step Light Black Tri Color,53.4,41,39.6
+STEP-517SCH/TC,3w LED Step Light Satin Chrome Tri Color,53.4,41,39.6
+STEP-518WH/TC,3w LED Step Light White Tri Color,53.4,41,39.6
+STEP-518BK/TC,3w LED Step Light Black Tri Color,53.4,41,39.6
+STEP-518SCH/TC,3w LED Step Light Satin Chrome Tri Color,53.4,41,39.6
+STEP-519WH/TC,3w LED Step Light White Tri Color,53.4,41,39.6
+STEP-519BK/TC,3w LED Step Light Black Tri Color,53.4,41,39.6
+STEP-519SCH/TC,3w LED Step Light Satin Chrome Tri Color,53.4,41,39.6
+831/WH,LED Deck Lights Round White,133.4,102.3,98.8
+831A/BLUE,LED Deck Lights Square Blue,133.4,102.3,98.8
+831A/WH,LED Deck Lights Square White,133.4,102.3,98.8
+3121-BK,Garden Spike Black Powder Coated,53.4,41,39.6
+3121-TITANIUM,Garden Spike Titanium,53.4,41,39.6
+3222,Garden Spike Solid Copper 12V,145.5,111.6,107.8
+3311,Garden Spike SS316 With 1m Cable,94.3,72.3,69.9
+3131L,Long Garden Spike 1m Black One Head,84.9,65.1,62.9
+3132,Long Garden Spike 1m Black Two Heads,109.1,83.7,80.8
+3312L,Long Garden Spike 1m 316 Stainless Steel One Head,109.1,83.7,80.8
+3313,Long Garden Spike 1m 316 Stainless Steel Two Heads,143.7,110.2,106.4
+3A-341 BK,341 Black,84.9,65.1,62.9
+3A-421,In-Ground Light 120mm/12V,70.3,53.9,52.1
+411-2,2 Way In Ground Light,77.5,59.4,57.4
+3A-5111,Mini Deck Light- 3000K 316 Stainless Steel,53.4,41,39.6
+CD75C02C-BK3K3C01,3w Garden Spike/Black/3000K,30.1,23.1,22.3
+CD75C02C-BK5K6C01,6w Garden Spike/Black/5500K,41.3,31.7,30.6
+CD75C02C-BK3K7C01,7w Garden Spike/Black/3000K,41.3,31.7,30.6
+CD75C02C-BK3K12C01,12w Garden Spike/Black/3000K,66.5,51,49.3
+CD75C02C-BK3K25C01,6w Garden Spike/Black/3000K,87.3,67,64.7
+3A-713,Underwater Light 50w Stainless Steel,119,91.3,88.1
+146 A+C EX,Up Or Down Extended Stainless Steel,55.7,42.7,41.2
+146 B+C,Down Fixed,53.4,41,39.6
+146 B+C EX,Single Fixed Extended,55.7,42.7,41.2
+146 C+C EX,Up & Down With Extended Tube,65.6,50.3,48.6
+146 B+C SEN-WH,Down With Sensor White,82.1,63,60.8
+147 B+C SEN-BK,Down With Sensor Black,82.1,63,60.8
+148 B+C SEN-SS,Down With Sensor Stainless Steel,82.1,63,60.8
+146 C+C SEN WH,Up And Down With Sensor White,94.6,72.6,70.1
+147 C+C SEN-BK,Up And Down With Sensor Black,94.6,72.6,70.1
+148 C+C SEN-SS,Up And Down With Sensor Stainless Steel,94.6,72.6,70.1
+251 BK,Single Adjustable No Sensor Black Square Base White,88,67.5,65.2
+251 WH,Single Adjustable No Sensor Black Square Base White,88,67.5,65.2
+252 BK,Double Adjustable No Sensor Black Square Base White,134.7,103.4,99.8
+252 WH,Double Adjustable No Sensor Black Square Base Black,134.7,103.4,99.8
+253 BK,Double Adjustable With Sensor Black Square Base Black,145.9,112,108.1
+253 WH,Double Adjustable With Sensor Square Base White,145.9,112,108.1
+ST151-BK,Single Adjustable GU10 Spot Black,61.3,47.1,45.4
+ST151-WH,Single Adjustable GU10 Spot White,61.3,47.1,45.4
+ST151-TT,Single Adjustable GU10 Spot Titanium,61.3,47.1,45.4
+ST151-AB,Single Adjustable GU10 Spot Antique Brass,179.8,138,133.2
+ST152-BK,Double Adjustable GU10 Spot Black,80,61.4,59.3
+ST152-WH,Double Adjustable GU10 Spot White,80,61.4,59.3
+ST152-TT,Double Adjustable GU10 Spot Titanium,80,61.4,59.3
+ST152-AB,Double Adjustable GU10 Spot Antique Brass,280.7,215.3,207.9
+ST153-BK,Double Adjustable GU10 Spot PIR Black,100.8,77.4,74.7
+ST153-WH,Double Adjustable GU10 Spot PIR White,100.8,77.4,74.7
+ST153-TT,Double Adjustable GU10 Spot PIR Titanium,100.8,77.4,74.7
+ST153-AB,Adjustable GU10 Spot PIR Antique Brass,328.5,252,243.3
+21191-BK,2 Light Fixed Pillar Wall Spot Black,159,122,117.8
+21192-BK,4 Light Fixed Pillar Wall Spot Black,218.3,167.5,161.7
+256,Downlight With Curve Stainless Steel,56.1,43.1,41.6
+256-2,Up Downlight Curve Stainless Steel,78.6,60.3,58.2
+256AL/BK,Down Fixed Round Black,56.1,43.1,41.6
+256AL-2/BK,Up And Down Round Black,78.6,60.3,58.2
+256AL-2/SIL,Up And Down Round Silver,78.6,60.3,58.2
+257-1,Down Square Stainless Steel,56.1,43.1,41.6
+257-2,Up And Down Square Stainless Steel,78.6,60.3,58.2
+257AL/BK,Down Fixed Square Black,56.1,43.1,41.6
+257AL-2/BK,Up Down Fixed Square Black,78.6,60.3,58.2
+257AL-2/SIL,Up Down Fixed Square Silver,78.6,60.3,58.2
+WX4011/BK,Bunker Black,40,30.7,29.6
+WX4011/SILVER,Bunker Silver,40,30.7,29.6
+WX4012/WH,Bunker White,40,30.7,29.6
+WX4017/BK,Wall Mounted Black,36.4,27.9,26.9
+WX4018/BK,WX 4018 Black,36.4,27.9,26.9
+WX4019/BK,Bunker Black,36.4,27.9,26.9
+WX4019/SILVER,Bunker Silver,36.4,27.9,26.9
+WX4026/BK,Bunker Black,29.2,22.4,21.6
+WX4026/SILVER,Bunker Silver,29.2,22.4,21.6
+WX4026/WH,Bunker White,29.2,22.4,21.6
+WX4027/SILVER,Bunker Silver,29.2,22.4,21.6
+WX4028/BK,Bunker Black,29.2,22.4,21.6
+WX4028/SILVER,Bunker Silver,29.2,22.4,21.6
+WX6016-TC/BK,Oval Bunker Tri Color Black,34.3,26.3,25.4
+WX6016-TC/WH,Oval Bunker Tri Color White,34.3,26.3,25.4
+WX6015-TC/BK,Round Bunker Tri Color Black,34.3,26.3,25.4
+WX6015-TC/WH,Round Bunker Tri Color White,34.3,26.3,25.4
+WX6015WH/TC-SEN,Round Bunker Tri Color White With Sensor,50.9,39.1,37.7
+BL142,LED Round Bunker Tri Colour Plain,77.7,59.6,57.5
+BL145,LED Round Bunker Tri Colour Eyelid,77.7,59.6,57.5
+ST13305WH,LED 13w Brick Light White Tri Color,85.3,65.5,63.2
+ST13305SIL,LED 13w Brick Light Silver Tri Color,85.3,65.5,63.2
+ST13305BK,LED 13w Brick Light Black Tri Color,85.3,65.5,63.2
+ST13306WH,LED 13w Brick Light White Tri Color,85.3,65.5,63.2
+ST13306SIL,LED 13w Brick Light Silver Tri Color,85.3,65.5,63.2
+ST13306BK,LED 13w Brick Light Black Tri Color,85.3,65.5,63.2
+ST13307WH,LED 13w Brick Light White Tri Color,85.3,65.5,63.2
+ST13307SIL,LED 13w Brick Light Silver Tri Color,85.3,65.5,63.2
+ST13307BK,LED 13w Brick Light Black Tri Color,85.3,65.5,63.2
+ST136-BKTC3W240V,Wall Light 3w Round Tri Color 240V Black,34.3,26.3,25.4
+ST136-WHTC3W240V,Wall Light 3w Round Tri Color 240V White,34.3,26.3,25.4
+ST137-BKTC3W240V,Wall Light 3w Square Tri Color 240V Black,34.3,26.3,25.4
+ST137-WHTC3W240V,Wall Light 3w Square Tri Color 240V White,34.3,26.3,25.4
+ST712-BK,Wall Light,77.7,59.6,57.5
+ST712-SCH,Wall Light,77.7,59.6,57.5
+ST714-1000,1000mm Stainless Steel,94.3,72.3,69.9
+ST714-1000 BK,1000mm Black,94.3,72.3,69.9
+ST714-450,450mm Stainless Steel,87.6,67.2,64.9
+ST714-450 BK,450mm Black,87.6,67.2,64.9
+ST5021/BK,Wall Light Aluminum Matte Black,43.6,33.4,32.3
+ST5022/SIL,Wall Light Aluminum Matte Silver,29.2,22.4,21.6
+ST5023/BK,Wall Light Aluminum Matte Black,36.4,27.9,26.9
+ST5023/SIL,Wall Light Aluminum Matte Silver,36.4,27.9,26.9
+ST5024/BK,Wall Light Aluminum Matte Black,29.2,22.4,21.6
+ST5024/SIL,Wall Light Aluminum Matte Silver,29.2,22.4,21.6
+ST5025/BK,Wall Light Aluminum Matte Black,36.4,27.9,26.9
+ST5025/SIL,Wall Light Aluminum Matte Silver,36.4,27.9,26.9
+ST5089/BK,Up Down Aluminum Matte Black,84.9,65.1,62.9
+ST5089/TTM,Up Down Titanium,84.9,65.1,62.9
+ST5090/BK,Garden Spike Black,70.3,53.9,52.1
+ST5090/TTM,Garden Spike Titanium,70.3,53.9,52.1
+ST5161/BK,Bollard Light Black,109.1,83.7,80.8
+ST5161/TTM,Bollard Light Titanium,109.1,83.7,80.8
+ST5163/BK,High Light Bollard Black,38.8,29.8,28.8
+ST5163/TTM,High Light Bollard Titanium,38.8,29.8,28.8
+ST5608-S/STEEL,Stainless Steel Wall Light,73,56,54.1
+AL5608/BK,Aluminium Black Wall Light,73,56,54.1
+W13531-CCT S,Wall Lamp Round,70.5,54.1,52.2
+W13531-CCT R,Wall Lamp Square,70.5,54.1,52.2
+W13141DIM-BK=LF-372534S-BK,6w LED Wall Light Round Small Black,60.3,46.3,44.7
+W13141DIM-WH=LF-372534S-WH,6w LED Wall Light Round Small White,60.3,46.3,44.7
+W13142DIM-BK=LF-372534L-BK,9w LED Wall Light Round Small Black,72.8,55.8,53.9
+W13142DIM-WH=LF-372534L-WH,9w LED Wall Light Round Small White,72.8,55.8,53.9
+W13143DIM-BK,16w LED Wall Light Round Small Black,108.1,82.9,80.1
+W13143DIM-WH,16w LED Wall Light Round Small White,108.1,82.9,80.1
+LF-372205 BK,6w LED Wall Light Black,71.9,55.1,53.2
+LF-372205 WH,6w LED Wall Light White,71.9,55.1,53.2
+ST372512 BK,6w LED Wall Light Black,71.9,55.1,53.2
+ST372512 WH,6w LED Wall Light White,71.9,55.1,53.2
+ST363/BK,LED Wall Lamp-7w,60.6,46.5,44.9
+ST363/WH,LED Wall Lamp -7w,60.6,46.5,44.9
+ST354/BK=LF-372033-4W,4w Up/Down Wall-Mounted Lamp,60.6,46.5,44.9
+ST354/WH=LF-372033-4W,4w Up/Down Wall-Mounted Lamp,60.6,46.5,44.9
+ST365/BK/TC,2 x 5w LED Up/Down Wall Lamp,70.3,53.9,52.1
+ST365/WH/TC,2 x 5w LED Up/Down Wall Lamp,70.3,53.9,52.1
+ST367/BK/TC,2 x 5w LED Up/Down Wall Lamp,70.3,53.9,52.1
+ST367/WH/TC,2 x 5w LED Up/Down Wall Lamp,70.3,53.9,52.1
+ST368/BK/TC,2 x 12w LED Up/Down Wall Lamp,116.4,89.3,86.2
+ST368/WH/TC,2 x 12w LED Up/Down Wall Lamp,116.4,89.3,86.2
+258/WH/TC,Round Up/Down Wall Light Black,70.3,53.9,52.1
+258/BK/TC,Round Up/Down Wall Light Black,70.3,53.9,52.1
+259/WH/TC,Square Up/Down Wall Light Black,70.3,53.9,52.1
+259/BK/TC,Square Up/Down Wall Light Black,70.3,53.9,52.1
+W13101-7 SMART/WH,Square Up/Down Wall Light Smart RGB,120.6,92.5,89.3
+W13101-7 SMART/BK,Square Up/Down Wall Light Smart RGB,120.6,92.5,89.3
+ST254-BKTC4X5,Wall Light Black 4x5w Tri Color 240V,100.8,77.4,74.7
+ST254-WHTC4X6,Wall Light White 4x5w Tri Color 240V,100.8,77.4,74.7
+WL13301-WHTC12PC,12w Wall Light Black Tri Color IP65,79,60.6,58.5
+WL13301-BKTC12PC,12w Wall Light White Tri Color IP66,79,60.6,58.5
+WL31001-WHE27,Wall Light E27 White IP44,54.1,41.5,40
+WL31001-BKE27,Wall Light E27 Black IP44,54.1,41.5,40
+WL31004-WHE27,Wall Light E27 White IP44,66.5,51,49.3
+WL31004-BKE27,Wall Light E27 Black IP44,66.5,51,49.3
+WL31031-WHE27,Wall Light E27 White IP44,60.3,46.3,44.7
+WL31031-BKE27,Wall Light E27 Black IP44,60.3,46.3,44.7
+SE-W1128-6/WH,Wall Light 15w/Tri Color Rectangular White,109.1,83.7,80.8
+SE-W1128-6/BK,Wall Light 15w/Tri Color Rectangular Black,109.1,83.7,80.8
+3A-79B001BC,Cement/Aluminum Column/Black Concrete,109.1,83.7,80.8
+3A-79B001NC,Cement/Aluminum Column/Neutral Concrete,109.1,83.7,80.8
+3A-79B001WC,Cement/Aluminum Column/White,109.1,83.7,80.8
+3A-79B053BC,Cement/Aluminum Column/Black Concrete,109.1,83.7,80.8
+3A-79B053NC,Cement/Aluminum Column/Neutral Concrete,109.1,83.7,80.8
+3A-79B053WC,Cement/Aluminum Column/White,109.1,83.7,80.8
+ES-B06B,Double Spot With Sensor Par30,53.4,41,39.6
+ES-B06BW,Double Spot No Sensor Par30,43.6,33.4,32.3
+AC4202/BC/TC,Double With Sensor Bayonet Cap Tri Color,130.2,99.9,96.5
+AC4202/BK/TC,LED Double Sensor Black Tri Color,107.8,82.7,79.8
+AC4202/SIL/TC,LED Double Sensor Silver Tri Color,107.8,82.7,79.8
+AC4202/WH/TC,LED Double Sensor White Tri Color,107.8,82.7,79.8
+AC4203/BC/TC,Single With Sensor Bayonet Cap Tri Color,119,91.3,88.1
+AC4203/BK/TC,LED Single Sensor Black Tri Color,96.5,74.1,71.5
+AC4203/SIL/TC,Single With Sensor Silver Tri Color,96.5,74.1,71.5
+AC4203/WH/TC,Single With Sensor White Tri Color,96.5,74.1,71.5
+AC4205/BC/TC,LED Double Without Sensor Bayonet Cap Tri Color,119,91.3,88.1
+AC4205/BK/TC,LED Double Without Sensor Black Tri Color,96.5,74.1,71.5
+AC4205/SL/TC,LED Double No Sensor Silver Tri Color,96.5,74.1,71.5
+AC4205/WH/TC,LED Double Without Sensor White Tri Color,96.5,74.1,71.5
+AC4206/BC/TC,Single Without Sensor Bayonet Cap Tri Color,80.8,62,59.9
+AC4206/BK/TC,Single No Sensor Black Tri Color,78.6,60.3,58.2
+AC4206/SIL/TC,Single No Sensor Silver Tri Color,78.6,60.3,58.2
+AC4206/WH/TC,Single No Sensor White Tri Color,78.6,60.3,58.2
+AC4262 WH,Zip LED Double Sensor White,89.4,68.6,66.2
+AC4262/BK,Zip LED Double Sensor Black,89.4,68.6,66.2
+AC4263 WH,Zip LED Single Sensor White,79,60.6,58.5
+AC4263/BK,Zip LED Single Sensor Black,79,60.6,58.5
+AC4265 WH,Zip Double Spot Without Sensor White,79,60.6,58.5
+AC4265/BK,Zip Double Spot Without Sensor Black,79,60.6,58.5
+AC4266 WH,Zip Single Spot Without Sensor White,60.3,46.3,44.7
+AC4266/BK,Zip Single Spot Without Sensor Black,60.3,46.3,44.7
+ST05C,Infrared Motion Sensor-Surface,29.2,22.4,21.6
+ST09 BK,Infrared Motion Sensor-180 Degree,21.8,16.7,16.1
+ST09 WH,Infrared Motion Sensor-180 Degree,21.8,16.7,16.1
+ST19 WH,Infrared Motion Sensor-Sur Square White,33.9,26,25.1
+ST19 BK,Infrared Motion Sensor-Sur Square Black,36.4,27.9,26.9
+ST41C,Infrared Motion Sensor-Recessed,29.2,22.4,21.6
+ST765,Infrared Motion Sensor-IP65,36.4,27.9,26.9
+SP-2001 BK,Normal Surface Mount Exit Sign,93.6,71.8,69.3
+SP-2001 WH,Normal Surface Mount Exit Sign,114.3,87.7,84.7
+SP-2002 WH,Slim Recessed Emergency Sign,93.6,71.8,69.3
+SP-2002 BK,Slim Recessed Emergency Sign Black,114.3,87.7,84.7
+SP-2003 WH,Slim Surface Mount Exit Sign,93.6,71.8,69.3
+SP-2003 BK,Slim Surface Mount Exit Sign Black,114.3,87.7,84.7
+SP-3001 BK,Spit Fire 3w Black,76.9,59,57
+SP-3001 WH,3w LED Spit Fire,56.1,43.1,41.6
+SP-3002 WH,Surface Mount On Spit Fire,72.8,55.8,53.9
+SP-FLOOD-FE-WH/D63,Wall Mounted Emergency Twin Spot,155.9,119.6,115.5
+SP-2001WPROOF,Weather Proof Enclosure For SP-2001,168.4,129.2,124.7
+SP-1001,Emergency Oyster,157.2,120.6,116.4
+AC1013/LED/30W/EMG,AC1013/ Ceiling Light-Emergency Sensor,181.9,139.5,134.7
+SP120PSEM,Emergency Oyster,169.7,130.2,125.7
+SP120WGEM,Emergency Oyster Wire Guide,169.7,130.2,125.7
+SP210PSEM,2 x 10 Emergency With Cover,169.7,130.2,125.7
+SP210WGEM,2 x 10 Emergency Batten Wire Guide,169.7,130.2,125.7
+SP210WPEM,Emergency Batten 2 x 10 WP,181.9,139.5,134.7
+SP220PSEM,2 x 20 Emergency With Cover,181.9,139.5,134.7
+SP220WG/SEN,LED Normal Wire Guide Batten Sensor,101.7,78,75.3
+SP220WGEM,2 x 20 Emergency Wire Guide,181.9,139.5,134.7
+SP220WP/EMGFIRE,SP220WP Emergency Fire,194,148.8,143.7
+SP220WPTC-EMG,LED Emergency Batten 2 x 20 WP Tri Color,194,148.8,143.7
+LBMR16-5W/6500K,MR16 Globes 5w 65000K,7.2,5.5,5.3
+LBMR16-5W/3000K,MR16 Globes 5w 3000K,7.2,5.5,5.3
+MR16-5W-TC,MR16 Globes 5w Tri Color,7.3,5.6,5.4
+LED/3A/8W/3000K,3A Short Body COB 8w 3000K GU10,7.2,5.5,5.3
+LED/3A/8W/5500K,3A Short Body COB 8w 5500K GU10,7.2,5.5,5.3
+LED/3A/6W/TC,3A Short Body COB 6w Tri Color GU10,7.3,5.6,5.4
+LED/A60/B22/DL,LED Bulb A60 11w B22 6000K,5.4,4.1,4
+LED/A60/B22/NW,LED Bulb A60 11w B22 4000K,5.4,4.1,4
+LED/A60/B22/WW,LED Bulb A60 11w B22 3000K,5.4,4.1,4
+LED/A60/E27/DL,LED Bulb A60 11w E27 6000K,5.4,4.1,4
+LED/A60/E27/NW,LED Bulb A60 11w E27 4000K,5.4,4.1,4
+LED/A60/E27/WW,LED Bulb A60 11w E27 3000K,5.4,4.1,4
+LED/A60/B22/TC,LED Bulb A60 B22 Tri Color,5,3.8,3.7
+LED/A60/E27/TC,LED Bulb A60 E27 Tri Color,5,3.8,3.7
+LED/T40/9W/B22/3000K,LED Bulb T40 9w B22 Warm White,5.4,4.1,4
+LED/T40/9W/B22/4000K,LED Bulb T40 9w B22 4000K,5.4,4.1,4
+LED/T40/9W/E27/4000K,LED Bulb T40 9w 4000K,5.4,4.1,4
+LED/T40/9W/E27/6500K,LED Bulb T40 9w E27 Daylight,5.4,4.1,4
+LED/T40/9W/E27/TC,LED Bulb T40 9w B22 Tri Color,7.3,5.6,5.4
+LED/T40/9W/B22/TC,LED Bulb T40 9w B22 Tri Color,6.7,5.1,4.9
+GU10 35W,GU10 35w,2,1.6,1.5
+GLOBE/ SMART 5W GU10 RGB CCT,Smart RGB CCT 5w GU10,19.1,14.7,14.2
+GLOBE/ SMART A60/9W/BC,Smart RGB CCT A60 9w B22 Globe,19.1,14.7,14.2
+GLOBE/ SMART A60/9W/ES,Smart RGB CCT A60 9w E27 Globe,19.1,14.7,14.2
+C35  E14 4W220-240V 27K  DIM,E14 4w 2700K Dimmable Globe Fancy Round,5.2,4,3.9
+G45  E14 4W220-240V 27K  DIM,E14 4w 2700K Dimmable Globe Candle,5.2,4,3.9
+G45  E27 4W220-240V 27K  DIM,E14 4w 4000K Dimmable Globe Candle,5.2,4,3.9
+G95  E27 6W220-240V 2700K  DIM,E27 6w 2700K Dimmable Globe,8.9,6.9,6.6
+G95  E27 8W220-240V 2700K  DIM,E27 8w 2700K Dimmable Globe,8.9,6.9,6.6
+G125  E27 6W220-240V 2700K  DIM,E27 6w 2700K Dimmable Globe,12.9,9.9,9.5
+G125  E27 8W220-240V 2700K  DIM,E27 8w 2700K Dimmable Globe,12.9,9.9,9.5
+PAR20 7W 3000K,Globes,9.4,7.2,7
+PAR20 7W 5500K,Globes,9.4,7.2,7
+PAR30 9W 3000K,Globes,11.9,9.1,8.8
+PAR30 9W 5500K,Globes,11.9,9.1,8.8
+PAR38 15W 3000K,Globes,18.2,14,13.5
+PAR38 15W 5500K,Globes,18.2,14,13.5
+HEAT LAMP 275W ,SB-Infrared Lamps 275w,8.7,6.7,6.5
+GU10 LP,GU10 Lamp Holder,2.5,1.9,1.8
+socket,Surface Socket For Downlight,2.1,1.6,1.5
+QUICK SOCKET,Connector-Quick Screw,3.4,2.6,2.5
+SOCKET MINI-3APB01S,Mini Socket,1.8,1.4,1.3
+SOCKET-FJTP02,Double Surface Socket,2.7,2.1,2
+DIM-400,LED Dimmer 400w Leading Edge,40.4,31,29.9
+DIM-TOUCH(350VA),Touch Dimmer-350VA,53.4,41,39.6
+SW-0809B AL-3M,LED Profile 89 3m Aluminum,52.8,40.5,39.1
+SW-A1506-L-2000-S (SET),Channel 2m For LED Strip Surface,24.2,18.6,18
+SW-A1506-L-3000-S (SET),Channel 3m For LED Strip White Surface,36.4,27.9,26.9
+SW-A1506BK-3000,Channel 3m For LED Strip Black Surface,43,33,31.9
+SW-A1707-3M ,Channel 3m Recessed 17x7,24.9,19.1,18.5
+SW-A1707-3M BK,Channel 3m Recessed 17x7 Black,32.6,25,24.2
+SW-A1708-3M ,Channel 3m Recessed 17x8,36.4,27.9,26.9
+SW-A1708-3M BK,Channel 3m Recessed 17x8 Black,43,33,31.9
+SW-A1616-3M ,Corner Of Channel 3m,36.4,27.9,26.9
+SW-3512AL-3M,Channel 3m 35.311.5mm,44.7,34.3,33.1
+SW-5213AL 3M,Channel 3m For Plaster Board Narrow,62.4,47.9,46.2
+2020C-3M,Channel 3m For Plaster Board Wide,66.5,51,49.3
+6060 BLK AL ,Channel 3m For LED Strip 6060,149.7,114.8,110.9
+150mm ADAPTOR,150mm Adaptor Plate,12.1,9.3,9
+3ad01-90 BLACK,Downlight Fitting 90 Cutout Black,12.1,9.3,9
+3ad01-90 WHITE,Downlight Fitting 90 Cutout White,12.1,9.3,9
+S9913,Concrete Can For Downlight,17.5,13.4,13
+DR-20W 12V Q4,LED Driver 12V 20w,21.8,16.7,16.2
+DR-40W 12V Q8H,LED Driver 24V 40w,36.4,27.9,27
+DR-40W 24V Q8H,LED Driver 24V 40w,36.4,27.9,26.9
+DR-75W Q8H 12V,Driver QBH 12V 75w,53.4,41,39.6
+DR-75W Q8H 24V,Driver QBH 24V 75w,53.4,41,39.6
+DR-OSRAM DALI DIM,Osram IT DALI12/220-240 300CS 15w,72.8,55.8,53.9
+DR-OSRAM DALI DIM-42,Osram IT DALI12/220-240 1020CS 40w,93.6,71.8,69.3
+DR-36W DALI DIM PANEL,Boke DALI Dim Driver-36w Panel,79,60.6,58.5
+DR-CV-100-24,100w 24V IP67 Dimmable,249.5,191.4,184.8
+DR-CV-150-24,150w 24V IP67 Dimmable,322.2,247.2,238.7
+DR-CV-200-24,200w 24V IP67 Dimmable,384.6,295.1,284.9
+DR-CV-30-24,30w 24V IP20 Dimmable,52,39.9,38.5
+DR-CV-60-24,60w 24V IP20 Dimmable,93.6,71.8,69.3
+DR-CV-80-24,80w 24V IP20 Dimmable,162.2,124.4,120.1
+DR-CV-20-24 (NO DIMMABLE),DR-CV-20-24V (No Dimmable),21.8,16.7,16.2
+DR-CV-80-24 (NO DIMMABLE),DR-CV-80-24V IP20 (No Dimmable),52,39.9,38.5
+DR-OTM-SS40-12 NO DIM,IP20 12V 40w Non Dim Driver,36.4,27.9,27
+DR-OTM-SS40-24 NO DIM,IP20 24V 40w Non Dim Driver,36.4,27.9,27
+DR-OTM-W100-12V:100W,IP67 12V 100w Driver,83.2,63.8,61.6
+DR-OTM-W100-24V:100W,IP67 24V 100w Driver,83.2,63.8,61.6
+DR-OTM-W150-12V:150W,IP67 12V 150w Driver,99.8,76.6,73.9
+DR-OTM-W150-24V:150W,IP67 24V 150w Driver,99.8,76.6,73.9
+DR-OTM-W200-12V:200W,IP67 12V 200w Driver,114.3,87.7,84.7
+DR-OTM-W200-24V:200W,IP67 24V 150w Driver,114.3,87.7,84.7
+DR-OTM-W300-24V,IP67 24V 300w Driver,187.1,143.6,138.6
+DR-VHF-030-012A1,IP67 12V 30w Driver,52,39.9,38.5
+DR-VHF-030-024A1,IP67 24V 30w Driver,52,39.9,38.5
+DR-VHF-060-012A2,IP67 12V 60w Driver,72.8,55.8,53.9
+DR-VHF-060-024A2,IP67 24V 60w Driver,72.8,55.8,53.9
+DR-VHF-100-012A03,IP67 12V 100w Driver,83.2,63.8,61.6
+DR-VHF-100-024A03,IP67 24V 100w Driver,83.2,63.8,61.6
+DR-VHF-150-012E6,IP67 12V 150w Driver,99.8,76.6,73.9
+DR-VHF-150-024E6,IP67 24V 150w Driver,99.8,76.6,73.9
+DR-VHF-200-012E6,IP67 12V 200w Driver,114.3,87.7,84.7
+DR-VHF-200-024E6,IP67 24V 200w Driver,114.3,87.7,84.7
+DR-XLG-75-12-A,75w 24V 12V Meanwell Driver IP67,93.6,71.8,69.3
+DR-XLG-100-12-A,100w 24V 12V Meanwell Driver IP67,114.3,87.7,84.7
+DR-XLG-150-12-A,150w 24V 12V Meanwell Driver IP67,135.1,103.7,100.1
+DR-XLG-320-VA,300w 24V 12V Meanwell Driver IP67,197.5,151.5,146.3
+DR-HLG-600H-24A,Meanwell Driver 600w 24V 0-10V Dim,405.4,311,300.3
+KS100DU-2400150 24V 1.5A 60W,36w 24V No Dimmable LED Strip Use,24.9,19.1,18.5
+KS100DU-2400250 24V 2.5A,60w 24V No Dimmable LED Strip Use,31.2,23.9,23.1
+KS100DU-2400400 24V 4A,96w 24V No Dimmable LED Strip Use,39.5,30.3,29.3
+KS150DU-2400500 24V 5A,120w 24V No Dimmable LED Strip Use,45.7,35.1,33.9
+DR-40W TRIAC DIM-EAGLERISE,DR-40w TRIAC Dim- Panel Use,37.4,28.7,27.7
+DR-PANEL 1200/300 TC,DR 40w LED Panel Use Non Dim,24.9,19.1,18.5
+DR-100W-V6-11,IP67 V6 200w 12V,114.3,87.7,84.7
+DR-200W-V6-12,IP67 V6 200w 12V,155.9,119.6,115.5
+6A/LED/POWER SUPPLY,6A LED Power Supply 72w,45.7,35.1,33.9
+3A/LED/POWER SUPPLY,3A LED Power Supply 36w,39.5,30.3,29.3
+RGB REMOTE & RECEIVER,Connector-RGB Remote & Receiver,24.2,18.6,18
+GATE WAY- LED STRIP LIGHT,Gateway-SMB5050/5m/RGB IP65,24.2,18.6,18
+LED STRIP WIRE 15CM,Wire For LED Strip 15cm,2.1,1.6,1.5
+FEED R2 WH,Connector-FEED R2 White,13.5,10.3,10
+L FEED L WH L,Connector-L Feed L White L,13.5,10.3,10
+T FEED BK,Connector-T Feed Black,13.5,10.3,10
+T FEED LGE BK,Connector-T Feed Large Black,13.5,10.3,10
+T FEED WH,Connector-T Feed White,13.5,10.3,10
+CTR FEED LGE WH,Connector-Center Feed Large White,15.7,12.1,11.6
+MINI JOINER,Mini Joiner,8.5,6.5,6.3
+X FEED BK,Connector-X Feed Black,13.5,10.3,10
+X FEED WH,Connector-X Feed White,13.5,10.3,10
+TRACK/2M/BLACK,Track Black 2 Metres,52.8,40.5,39.1
+TRACK/2M/WHITE,Track White 2 Meters,52.8,40.5,39.1
+TRACK/3M/BLACK,Track Black - 3 Metres,79.5,61,58.9
+TRACK/3M/WHITE,Track White 3 Meters,79.5,61,58.9
+TRACK/BK/1M,Track Black 1 Meter,26.3,20.2,19.5
+TRACK/WH/1M,White Track 1 Meter,26.3,20.2,19.5
+TRACK/3 PHASE/1M,3 Phase Track 1 Meter White/Black,60.6,46.5,44.9
+TRACK/3 PHASE/2M,3 Phase Track 1 Meter White/Black,121.2,93,89.8
+TRACK/3 PHASE/3M,3 Phase Track 1 Meter White/Black,181.9,139.5,134.7
+ACCESSORIES 3 PHASE,3 Phase Accessories,20.7,15.8,15.3
+SUSPENDED KIT,Suspended Kit For LED Track / 3pcs Per Bag,26.9,20.7,20
+601010-1M,Magnetic Track 1 Meter Black 12V,112.3,86.1,83.2
+601010-2M,Magnetic Track 2 Meter Black 12V,220,168.8,163
+601901,Magnetic Track L Shape Joiner Black,26.9,20.7,20
+MAGNETIC RAIL DC24V BLK 1M,24V Ultrathin Magnetic Track 1m Black,19.8,15.2,14.6
+MAGNETIC RAIL DC24V BLK 2M,24V Ultrathin Magnetic Track 2m Black,39.5,30.3,29.3
+LL90-WHTC50S,90 Degree Linear Connector White,135.1,103.7,100.1
+LL90-BKTC50S,90 Degree Linear Connector Black,135.1,103.7,100.1
+LLT-WHTC50S,T Linear Connector White,135.1,103.7,100.1
+LLT-BKTC50S,T Linear Connector Black,135.1,103.7,100.1
+TH13-BKTC15C021P,15w Track Light Tri Color Single Phase Black,66.5,51,49.3
+TH13-WHTC15C021P,15w Track Light Tri Color Single Phase White,66.5,51,49.3
+TH14 5C BK,15w Track Light 5 CCT Changeable Black,109.1,83.7,80.8
+TH14 5C WH,15w Track Light 5 CCT Changeable White,109.1,83.7,80.8
+TH 1562-GDTC15C023P,15w Track Light 5 CCT Changeable Gold,135.1,103.7,100.1
+TH15LED/BK/3000K,GD 026-0637 Track Head Black Warm White,74.8,57.4,55.4
+TH15LED/WH/DL,LED Track Light White 5000K,74.8,57.4,55.4
+TH15LED/WH/WW,LED Track Head White 3000K,74.8,57.4,55.4
+TH11-BKGU10,"GU10 Track Light Black, No Globe",36.4,27.9,26.9
+TH11-WHGU10,"GU10 Track Light White, No Globe",36.4,27.9,26.9
+TH11-GDGU10,"GU10 Track Light Gold, No Globe",42.6,32.7,31.6
+TH11-DRGU10,"GU10 Track Light Dark Red, No Globe",42.6,32.7,31.6
+TH17/SA BK/3000K,TH17 Sand Black-3000K,77.7,59.6,57.5
+TH17/SA BK/4000K,TH17 Sand Black-4000K,77.7,59.6,57.5
+TH17/SA WH/3000K,TH17 Sand White 3000K,77.7,59.6,57.5
+TH17/SA WH/4000K,TH17 Sand White 4000K,77.7,59.6,57.5
+TH18LED//BK/3000K,TH18LED//Black/3000K,84.9,65.1,62.9
+TH18LED//BK/NW,TH18LED//Black/Neutral White,84.9,65.1,62.9
+TH18LED//WH/3000K,TH18LED//White/3000K,84.9,65.1,62.9
+TH18LED//WH/NW,TH18LED//White/Neutral White,84.9,65.1,62.9
+TH18 5C BK,12w Track Light 5 CCT Changeable Black,97,74.4,71.9
+TH18 5C WH,12w Track Light 5 CCT Changeable White,97,74.4,71.9
+TH19LED/BK/TC,LED Track Head Light Black Tri,97,74.4,71.9
+TH19LED/WH/TC,LED Track Head Light White Tri,97,74.4,71.9
+TH2035-BKTC18C02,LED Track Head White 5C 15w,110,84.4,81.5
+TH2035-WHTC18C02,LED Track Head Black 5C 15w,110,84.4,81.5
+TH25/WH/TC,30w CRI90 Three Circuit White Tri Color,157.6,120.9,116.8
+TH25/BK/TC,30w CRI90 Three Circuit Black Tri Color,157.6,120.9,116.8
+TH26LED/BK/NW,20w Track Head Black 4000K,109.1,83.7,80.8
+TH26LED/BK/WW,20w Track Head Black 3000K,109.1,83.7,80.8
+TH26LED/WH/NW,20w Track Head White 4000K,109.1,83.7,80.8
+TH26LED/WH/WW,20w Track Head White 3000K,109.1,83.7,80.8
+TH30LED/BK/TC,LED Track Head Light 30w Black Tri Single Phase,118.8,91.1,88
+TH30LED/WH/TC,LED Track Head Light 30w White Tri Single Phase,118.8,91.1,88
+TH3017-WHTC12C02,LED Track Head 12w Tri Color White 3 Wire,101.9,78.2,75.5
+TH3017-BKTC12C02,LED Track Head 12w Tri Color Black 3 Wire,101.9,78.2,75.5
+TH40-WHTC40C023P,40w Single Phase Track Head White,139.3,106.9,103.2
+TH40-BKTC40C023P,40w Single Phase Track Head Black,139.3,106.9,103.2
+TH41-WHTC40C023P,40w Three Phase Track Head White,160.1,122.8,118.6
+TH41-BKTC40C023P,40w Three Phase Track Head Black,160.1,122.8,118.6
+BJ20-BKTC20C02,LED Zoom Track Light 20w 3 Wire,101.9,78.2,75.5
+BJ20-WHTC20C03,LED Zoom Track Light 20w 3 Wire,101.9,78.2,75.5
+BJ21-BKTC20C023P,LED Zoom Track Light 20w 4 Wire,122.7,94.1,90.9
+BJ21-WHTC20C023P,LED Zoom Track Light 20w 4 Wire,122.7,94.1,90.9
+BJ30-BKTC30C02,LED Zoom Track Light 30w 3 Wire,122.7,94.1,90.9
+BJ30-WHTC30C03,LED Zoom Track Light 30w 3 Wire,122.7,94.1,90.9
+BJ31-BKTC30C023P,LED Zoom Track Light 30w 4 Wire,143.5,110.1,106.3
+BJ31-WHTC30C023P,LED Zoom Track Light 30w 4 Wire,143.5,110.1,106.3
+BJ35-BKTC35C03,LED Zoom Track Light 35w 3 Wire,135.1,103.7,100.1
+BJ35-WHTC35C04,LED Zoom Track Light 35w 3 Wire,135.1,103.7,100.1
+BJ-TR60A-20W/BK/3000K,LED Track Light 20w Black-3000K,93.6,71.8,69.3
+BJ-TR60A-20W/BK/4000K,LED Track Light 20w Black-4000K,93.6,71.8,69.3
+BJ-TR60A-20W/WH/3000K,LED Track Light 20w White-3000K,93.6,71.8,69.3
+BJ-TR60A-20W/WH/4000K,LED Track Light 20w White-4000K,93.6,71.8,69.3
+601201-1 BK 3000K,LED Magnetic Track Light Black 10w 3K,110,84.4,81.5
+601201-1 BK 4000K,LED Magnetic Track Light Black 10w 4K,110,84.4,81.5
+601211-3000K,LED Magnetic Track Light Black 12w 3K,107.8,82.7,79.8
+601211-4000K,LED Magnetic Track Light Black 12w 4K,107.8,82.7,79.8
+601241-3000K,LED Magnetic Track Light Black 10w 3K,125.7,96.5,93.1
+601241-4000K,LED Magnetic Track Light Black 10w 4K,125.7,96.5,93.1
+601251 BK 3000K,LED Magnetic Track Light Black 10w 3K,110,84.4,81.5
+601251 BK 4000K,LED Magnetic Track Light Black 10w 4K,110,84.4,81.5
+WL16-BK6W24V,24V Magnetic Thins Track Wall Light 6w Black,74.8,57.4,55.4
+WL16-BK12W24V,24V Magnetic Thins Track Wall Light 12w Black,94.8,72.7,70.2
+THD16-BK2X12W24V,24V Magnetic Thins Track Wall Light 2x12w Black,113.3,86.9,83.9
+THS16-BK12W24V,24V Magnetic Thins Track Wall Light 12w Black,94.8,72.7,70.2
+THG16WW-BK12W24V,24V Magnetic Thins Track Wall Light 12w Black,80,61.4,59.3
+THF16WW-BK18W24V,24V Magnetic Thins Track Wall Light 18w Black,100.8,77.4,74.7
+FGB16-BK6W24V,24V Magnetic Thins Track Frosted Glass Ball 6w,90,69.1,66.7
+3A1HB10EBP,Instant Radiant Heater And Light One Heat,60.3,46.3,44.7
+SBH2,Two Heat Bathroom Heater,94.2,72.3,69.8
+SBH4,Four Heat Bathroom Heater,97.7,75,72.4
+3AH2E125D10,Two Heat Bathroom Heater With 10w Downlight 4000K,157.2,120.6,116.4
+3AH4E125D10,Four Heat Bathroom Heater With 10w Downlight 4000K,181.9,139.5,134.7
+H200-7,Exhaust Fan Round No Light,56.1,43.1,41.6
+H200-7L,Exhaust Fan Round With Light,97,74.4,71.9
+H200-9,Exhaust Fan Square No Light,56.1,43.1,41.6
+H200-9L,Exhaust Fan Square With Light,92.5,71,68.5
+H250-7,Exhaust Fan Round No Light,82.4,63.2,61
+H250-9,Exhaust Fan Square No Light,82.4,63.2,61
+H250-7L,Exhaust Fan Round With Light,107.4,82.4,79.6
+H250-9L,Exhaust Fan Square With Light,107.4,82.4,79.6
+H200-16,Exhaust Fan Round No Light 240 Cutout,76.9,59,57
+H200-17,Exhaust Fan Square No Light 240 Cutout,76.9,59,57
+H250-16,Exhaust Fan Round No Light 290 Cutout,98.8,75.8,73.2
+H250-17,Exhaust Fan Square No Light 290 Cutout,98.8,75.8,73.2
+MP1248/WH,Ceiling Fan No Light White,191.3,146.7,141.7
+MP1248/SILVER,Ceiling Fan No Light Silver,201.7,154.7,149.4
+MP1248/BK,Ceiling Fan No Light Black,212.1,162.7,157.1
+MP1248-4-E27/WH,Ceiling Fan With Light E27 White,214.1,164.3,158.6
+MP1248-4-E27/SILVER,Ceiling Fan With Light E27 Silver,224.5,172.3,166.3
+MP1248-4-E27/BK,Ceiling Fan With Light E27 Black,234.9,180.2,174
+MP1248-4-LED/WH,Ceiling Fan LED Built In Light White,280.7,215.3,207.9
+MP1248-4-LED/SILVER,Ceiling Fan LED Built In Light Silver,291.1,223.3,215.6
+MP1248-4-LED/BK,Ceiling Fan LED Built In Light Black,301.5,231.3,223.3
+CEILING FAN-REMOTE CONTROL,Ceiling Fan Remote Control MP1248,44.9,34.5,33.3
+FDC2248-WH-3,DC 3 Blades 48 Inch White Ceiling Fan,249.5,191.4,184.8
+FDC2248-BK-3,DC 3 Blades 48 Inch Black Ceiling Fan,259.9,199.4,192.5
+FDC2352-WH-3,DC 3 Blades 52 Inch White Ceiling Fan,249.5,191.4,184.8
+FDC2352-BK-3,DC 3 Blades 52 Inch Black Ceiling Fan,259.9,199.4,192.5
+FDC2356-WH-3,DC 3 Blades 56 Inch White Ceiling Fan,291.1,223.3,215.6
+FDC2356-BK-3,DC 3 Blades 56 Inch Black Ceiling Fan,301.5,231.3,223.3
+FDCL18W-24DC,18w LED Light For FDC Fans Optional,41.6,31.9,30.8

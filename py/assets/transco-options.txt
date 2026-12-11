@@ -1,0 +1,81 @@
+Electrical > Accessories > Adaptable Boxes > Accessories id is 3952.
+Electrical > Accessories > Adaptable Boxes > Adaptable Boxes id is 3953.
+Electrical > Accessories > Batteries > Non Rechargeable id is 3910.
+Electrical > Accessories > BP Connectors id is 3908.
+Electrical > Accessories > Brackets id is 3936.
+Electrical > Accessories > Ceiling Roses id is 3943.
+Electrical > Accessories > Din Rails id is 3961.
+Electrical > Accessories > Fuse Wire id is 3911.
+Electrical > Accessories > Glands id is 3956.
+Electrical > Accessories > Grommets id is 3960.
+Electrical > Accessories > Junction Boxes id is 3900.
+Electrical > Accessories > Leads & Powerboards > Extension Leads id is 3945.
+Electrical > Accessories > Leads & Powerboards > Flex & Plugs id is 3947.
+Electrical > Accessories > Leads & Powerboards > Powerboards id is 3946.
+Electrical > Accessories > Line Taps id is 3948.
+Electrical > Accessories > Locknuts id is 3954.
+Electrical > Accessories > Log Books > Appliance Test Log Book id is 3935.
+Electrical > Accessories > Lugs & Associated Equipment > Aluminium Lugs id is 3917.
+Electrical > Accessories > Lugs & Associated Equipment > Bi-Metal Lugs id is 3932.
+Electrical > Accessories > Lugs & Associated Equipment > Bootlace Pins id is 3914.
+Electrical > Accessories > Lugs & Associated Equipment > Bootlace Terminals id is 3915.
+Electrical > Accessories > Lugs & Associated Equipment > Bullet Terminals id is 3920.
+Electrical > Accessories > Lugs & Associated Equipment > C Connectors id is 3931.
+Electrical > Accessories > Lugs & Associated Equipment > Circuit Breaker Lugs id is 3913.
+Electrical > Accessories > Lugs & Associated Equipment > Forked Terminal id is 3921.
+Electrical > Accessories > Lugs & Associated Equipment > In Line Splices id is 3918.
+Electrical > Accessories > Lugs & Associated Equipment > Insulated Pins id is 3927.
+Electrical > Accessories > Lugs & Associated Equipment > Lug Terminals id is 3928.
+Electrical > Accessories > Lugs & Associated Equipment > Non Insulated Tabs id is 3925.
+Electrical > Accessories > Lugs & Associated Equipment > Piggy Back Terminals id is 3926.
+Electrical > Accessories > Lugs & Associated Equipment > Quick Disconnects id is 3922.
+Electrical > Accessories > Lugs & Associated Equipment > Stud Rings id is 3919.
+Electrical > Accessories > Lugs & Associated Equipment > Terminal Lip Blades id is 3923.
+Electrical > Accessories > Lugs & Associated Equipment > Waterproof Crimp Links id is 3930.
+Electrical > Accessories > Misc Accessories id is 3957.
+Electrical > Accessories > Mounting Blocks id is 3938.
+Electrical > Accessories > Pens id is  Pencils & Markers id is 3955.
+Electrical > Accessories > Purlin Clips id is 3958.
+Electrical > Accessories > Saddles id is 3937.
+Electrical > Accessories > Scotchloks id is 3959.
+Electrical > Accessories > Shrouds > Powerpoint Shrouds id is 3942.
+Electrical > Accessories > Shrouds > Switch Shrouds id is 3941.
+Electrical > Accessories > Solder id is 3950.
+Electrical > Accessories > Tape > Construction Tape id is 3905.
+Electrical > Accessories > Tape > Double Sided Tape id is 3907.
+Electrical > Accessories > Tape > Duct Tape id is 3906.
+Electrical > Accessories > Tape > Electrical Insulation Tape id is 3903.
+Electrical > Accessories > Tape > Self Amalgamating Tape id is 3904.
+Electrical > Accessories > Tape > Warning Tape id is 3902.
+Electrical > Accessories > Wall Boxes id is 3939.
+Electrical > Cabling > Cable Ties Clips & Strap id is 3834.
+Electrical > Conduit > Conduit Fittings id is 3862.
+Electrical > Conduit > Corrugated Conduit id is 3860.
+Electrical > Exit & Emergency > Emergency Lighting > Emergency Battens > LED Emergency Battens id is 3890.
+Electrical > Exit & Emergency > Emergency Lighting > Emergency Battens > Weatherproof Emergency Battens id is 3889.
+Electrical > Industrial > Industrial Outlets id is 4038.
+Electrical > Industrial > Plugs And Sockets > Industrial Plugs id is 4050.
+Electrical > Industrial > Plugs And Sockets > Industrial Sockets id is 4051.
+Electrical > Lighting > Light Fittings > Batten Holders id is 3740.
+Electrical > Powerpoints > Internal Powerpoints id is 3999.
+Electrical > Powerpoints > Plug Bases id is 4005.
+Electrical > Powerpoints > Plug Tops > Female Plug Tops id is 4001.
+Electrical > Powerpoints > Plug Tops > Male Plug Tops id is 4002.
+Electrical > Powerpoints > Powerpoint Cover Plates id is 4003.
+Electrical > Powerpoints > Specialty Outlets id is 4008.
+Electrical > Powerpoints > Suspension Outlets id is 4006.
+Electrical > Powerpoints > USB Chargers id is 4009.
+Electrical > Powerpoints > Weatherproof Enclosures id is 4007.
+Electrical > Powerpoints > Weatherproof Powerpoints id is 4004.
+Electrical > Switchboards > Enclosures > Circuit Breaker Enclosures id is 3720.
+Electrical > Switchboards > Temporary Switchboards id is 3713.
+Electrical > Switches > Switch Accessories id is 3678.
+Electrical > Switches > Weatherproof Switches id is 3679.
+Electrical > Switchgear > Circuit Breakers > Circuit Breakers A/C id is 4060.
+Electrical > Switchgear > Circuit Breakers > Circuit Breakers D/C id is 4061.
+Electrical > Switchgear > Isolating Switches > Main Switches id is 4072.
+Electrical > Switchgear > MCB/RCD RCBO Combos id is 4078.
+Electrical > Switchgear > Surge Protection id is 4065.
+Emergency Lighting > Emergency Floodlights id is 3891.
+Solar > Portable Power Solutions id is 3600.
+Data > Audio / Visual > TV Accessories & Mechs id is 4118.

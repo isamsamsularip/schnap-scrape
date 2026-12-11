@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Entries</title>
+    <script src="https://cdn.quilljs.com/1.3.6/quill.min.js"></script>
+    <link href="https://cdn.quilljs.com/1.3.6/quill.snow.css" rel="stylesheet">
+
+	<link media="all" rel="stylesheet" type="text/css" href="https://simditor.tower.im/assets/styles/app.css" />
+    <link media="all" rel="stylesheet" type="text/css" href="https://simditor.tower.im/assets/styles/simditor.css" />
+	
+    <script type="text/javascript" src="https://simditor.tower.im/assets/scripts/jquery.min.js"></script>
+
+	<style>
+		table { width: 100%; border-collapse: collapse; }
+		th, td { padding: 8px; text-align: left; border: 1px solid #ddd; }
+		th { background-color: #f4f4f4; }
+		
+		/* Modal Styles */
+		.modal { 
+			display: none;
+			position: fixed;
+			top: 0;
+			left: 0;
+			width: 100%;
+			height: 100%;
+			background-color: rgba(0, 0, 0, 0.7); /* Dark overlay */
+			z-index: 1000; /* Make sure it's on top of other content */
+			overflow: auto; /* Allow scrolling in modal */
+		}
+		.modal-content { 
+			background-color: #fff;
+			width: 98%;
+			height: 98%;
+			margin: 5px auto; 
+			padding: 20px;
+			overflow-y: auto; /* Make content scrollable if it's too long */
+			/* max-width: 1200px; */
+			border-radius: 8px;
+			box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+		}
+		.close { 
+			float: right; 
+			cursor: pointer; 
+			font-size: 30px;
+		}
+		textarea { width: 100%; height: 200px; }
+		.pagination { text-align: center; margin: 20px 0; }
+		.pagination a { margin: 0 5px; text-decoration: none; padding: 8px 16px; border: 1px solid #ddd; color: #000; }
+		.pagination a.active { background-color: #007BFF; color: #fff; border-color: #007BFF; }
+		.pagination a.disabled { pointer-events: none; color: #ccc; }
+	</style>
+</head>
+<body>
+	<h1>Entries</h1>
+
+	<table>
+		<thead>
+			<tr>
+				<th>ID</th>
+				<th>SKU</th>
+				<th>Source</th>
+				<th>Synced</th>
+				<th>Actions</th>
+			</tr>
+		</thead>
+		<tbody>
+			{{range .Entries}}
+			<tr>
+				<td>{{.ID}}</td>
+				<td>{{.SKU.String}}</td>
+				<td>{{.Source.String}}</td>
+				<td>{{if .Synced}}Yes{{else}}No{{end}}</td>
+				<td><button onclick="showModal('{{.ID}}')">View</button>
+					<form action="/curate" method="POST">
+						<input type="hidden" name="enrich" value="{{.ID}}">
+						<button type="submit">Enrich</button>
+					</form>
+				</td>
+			</tr>
+			<div id="modal-{{.ID}}" class="modal">
+				<div class="modal-content">
+					<span class="close" onclick="hideModal('{{.ID}}')">&times;</span>
+					<h2>Details for ID: {{.ID}}</h2>
+					<form method="POST" action="/curate">
+						<input type="hidden" name="id" value="{{.ID}}">
+
+						<label for="sku-{{.ID}}">SKU:</label>
+						<input type="text" id="sku-{{.ID}}" name="sku" value="{{.SKU.String}}"><br><br>
+
+						<label for="source-{{.ID}}">Source:</label>
+						<input type="text" id="source-{{.ID}}" name="source" value="{{.Source.String}}"><br><br>
+
+						<label for="title-{{.ID}}">Title:</label>
+						<input type="text" id="title-{{.ID}}" name="title" value="{{.Title.String}}"><br><br>
+
+						<label for="description-{{.ID}}">Description:</label>
+						<input type="hidden" id="tdescription-{{.ID}}" class="description" name="description" value="{{.Description.String}}">
+						<textarea id="description-{{.ID}}" name="description">{{.Description.String}}</textarea><br><br>
+
+						<label for="curated-title-{{.ID}}">Curated Title:</label>
+						<input type="text" id="curated-title-{{.ID}}" name="curated_title" value="{{.CuratedTitle.String}}"><br><br>
+
+						<label for="curated-html-description-{{.ID}}">Curated HTML Description:</label>
+						<textarea name="curated_html_description" id="editor-{{.ID}}">hello {{.CuratedHTMLDescription.String}}</textarea><br><br>
+
+						<label for="synced-{{.ID}}">Synced:</label>
+						<input type="checkbox" id="synced-{{.ID}}" name="synced" {{if .Synced}}checked{{end}}><br><br>
+
+						<button type="submit">Save Changes</button>
+					</form>
+				</div>
+			</div>
+			{{end}}
+		</tbody>
+	</table>
+
+	<div class="pagination">
+		{{if gt .Page 1}}
+		<a href="?page={{sub .Page 1}}&pageSize={{.PageSize}}">Previous</a>
+		{{else}}
+		<a class="disabled">Previous</a>
+		{{end}}
+
+		<span>Page {{.Page}} of {{.TotalPages}}</span>
+
+		{{if lt .Page .TotalPages}}
+		<a href="?page={{add .Page 1}}&pageSize={{.PageSize}}">Next</a>
+		{{else}}
+		<a class="disabled">Next</a>
+		{{end}}
+	</div>
+
+	<script>
+		function showModal(id) {
+			const quillConfig = {
+				theme: 'snow',
+				placeholder: 'Compose an epic...',
+				modules: {
+					toolbar: [
+						[{ 'header': '1' }, { 'header': '2' }, { 'font': [] }],
+						[{ 'list': 'ordered' }, { 'list': 'bullet' }],
+						['bold', 'italic', 'underline'],
+						['link'],
+						['image'],
+						[{ 'align': [] }]
+					]
+				}
+			};
+			const modal = document.getElementById('modal-' + id);
+
+			// const description = document.getElementById('description-' + id);
+			// if (description && !description.__quill) {
+			// 	const quill = new Quill('#description-' + id, quillConfig);
+			// 	description.__quill = quill;
+			// }
+
+
+			// const editorContainer = document.getElementById('editor-' + id);
+			// if (editorContainer && !editorContainer.__quill) {
+			// 	const quill = new Quill('#editor-' + id, quillConfig);
+			// 	editorContainer.__quill = quill;
+			// }
+
+			modal.style.display = 'block';
+		}
+
+		
+		function hideModal(id) {
+			const modal = document.getElementById('modal-' + id);
+			modal.style.display = 'none';
+
+			// Clear the editor content or leave as is
+			// const editorContainer = document.getElementById('editor-' + id);
+			// if (editorContainer && editorContainer.__quill) {
+			// 	editorContainer.__quill.root.innerHTML = ""; // Clear the content
+			// }
+
+			// const description = document.getElementById('description-' + id);
+			// if (description && description.__quill) {
+			// 	description.__quill.root.innerHTML = ""; // Clear the content
+			// }
+		}
+	</script>
+</body>
+</html>

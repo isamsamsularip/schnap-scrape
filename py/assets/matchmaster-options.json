@@ -1,0 +1,346 @@
+[
+    {
+        "category": "digital-tv-antennas",
+        "options": [
+            {
+                "id": 4115,
+                "name": "Data > Audio / Visual > TV Digital Antennas"
+            }
+        ]
+    },
+    {
+        "category": "coaxial-cable",
+        "options": [
+            {
+                "id": 3847,
+                "name": "Electrical > Cabling > Cable > Coaxial Cable"
+            }
+        ]
+    },
+    {
+        "category": "connectors-and-tools",
+        "options": [
+            {
+                "id": 4139,
+                "name": "Data > Communications > Voice Connectors & Plugs"
+            }
+        ]
+    },
+    {
+        "category": "amplifiers-and-modulators",
+        "options": [
+            {
+                "id": 4117,
+                "name": "Data > Audio / Visual > TV Amplifiers & Modulators"
+            }
+        ]
+    },
+    {
+        "category": "filters-and-diplexers",
+        "options": [
+            {
+                "id": 4117,
+                "name": "Data > Audio / Visual > TV Amplifiers & Modulators"
+            }
+        ]
+    },
+    {
+        "category": "splitters-and-taps",
+        "options": [
+            {
+                "id": 4120,
+                "name": "Data > Audio / Visual > TV Splitters & Taps"
+            }
+        ]
+    },
+    {
+        "category": "installation-hardware",
+        "options": [
+            {
+                "id": 4121,
+                "name": "Data > Audio / Visual > TV Installation Hardware"
+            }
+        ]
+    },
+    {
+        "category": "ladder-accessories",
+        "options": [
+            {
+                "id": 3615,
+                "name": "Safety > Safety Equipment > Safety Tools"
+            },
+            {
+                "id": 4121,
+                "name": "Data > Audio / Visual > TV Installation Hardware"
+            }
+        ]
+    },
+    {
+        "category": "roof-seals-and-penetrations",
+        "options": [
+            {
+                "id": 4121,
+                "name": "Data > Audio / Visual > TV Installation Hardware"
+            }
+        ]
+    },
+    {
+        "category": "cellular-and-2-way-radio",
+        "options": [
+            {
+                "id": 4146,
+                "name": "Data > Communications > Mobile Signal Booster Accessories"
+            },
+            {
+                "id": 4145,
+                "name": "Data > Communications > Mobile Signal Boosters"
+            }
+        ]
+    },
+    {
+        "category": "hdmi",
+        "options": [
+            {
+                "id": 4116,
+                "name": "Data > Audio / Visual > HDMI Leads"
+            }
+        ]
+    },
+    {
+        "category": "audio-video-cable-and-accessories",
+        "options": [
+            {
+                "id": 4121,
+                "name": "Data > Audio / Visual > TV Installation Hardware"
+            }
+        ]
+    },
+    {
+        "category": "speaker-cable",
+        "options": [
+            {
+                "id": 4192,
+                "name": "Data > Sound > Speaker Cable"
+            }
+        ]
+    },
+    {
+        "category": "ir",
+        "options": [
+            {
+                "id": 4118,
+                "name": "Data > Audio / Visual > TV Accessories & Mechs"
+            }
+        ]
+    },
+    {
+        "category": "flyleads",
+        "options": [
+            {
+                "id": 4116,
+                "name": "Data > Audio / Visual > HDMI Leads"
+            }
+        ]
+    },
+    {
+        "category": "wall-plates",
+        "options": [
+            {
+                "id": 4003,
+                "name": "Electrical > Powerpoints > Powerpoint Cover Plates"
+            },
+            {
+                "id": 4118,
+                "name": "Data > Audio / Visual > TV Accessories & Mechs"
+            }
+        ]
+    },
+    {
+        "category": "wall-plate-inserts",
+        "options": [
+            {
+                "id": 4118,
+                "name": "Data > Audio / Visual > TV Accessories & Mechs"
+            },
+            {
+                "id": 4125,
+                "name": "Data > Audio / Visual > HDMI Mechs"
+            }
+        ]
+    },
+    {
+        "category": "electrical",
+        "options": []
+    },
+    {
+        "category": "enclosures",
+        "options": [
+            {
+                "id": 3938,
+                "name": "Electrical > Accessories > Mounting Blocks"
+            }
+        ]
+    },
+    {
+        "category": "digihub",
+        "options": [
+            {
+                "name": "Data > *"
+            }
+        ]
+    },
+    {
+        "category": "tv-brackets",
+        "options": [
+            {
+                "id": 4123,
+                "name": "Data > Audio / Visual > TV Bracket"
+            }
+        ]
+    },
+    {
+        "category": "satellite",
+        "options": [
+            {
+                "id": 3817,
+                "name": "Electrical > Tools > Audio Visual Comms Tools > Digital Signal Finders"
+            }
+        ]
+    },
+    {
+        "category": "set-top-boxes",
+        "options": [
+            {
+                "id": 4119,
+                "name": "Data > Audio / Visual > TV Connectors & Tools"
+            }
+        ]
+    },
+    {
+        "category": "multiswitch-systems",
+        "options": [
+            {
+                "id": 4120,
+                "name": "Data > Audio / Visual > TV Splitters & Taps"
+            }
+        ]
+    },
+    {
+        "category": "power-supplies",
+        "options": [
+            {
+                "id": 4235,
+                "name": "Data > Security > Power Supply"
+            }
+        ]
+    },
+    {
+        "category": "test-equipment",
+        "options": [
+            {
+                "id": 3821,
+                "name": "Electrical > Tools > Audio Visual Comms Tools > Testing Tools"
+            }
+        ]
+    },
+    {
+        "category": "headend-equipment",
+        "options": [
+            {
+                "id": 4118,
+                "name": "Data > Audio / Visual > TV Accessories & Mechs"
+            }
+        ]
+    },
+    {
+        "category": "fibre-optics",
+        "options": [
+            {
+                "id": 4118,
+                "name": "Data > Audio / Visual > TV Accessories & Mechs"
+            }
+        ]
+    },
+    {
+        "category": "networking-and-data",
+        "options": [
+            {
+                "id": 4118,
+                "name": "Data > Audio / Visual > TV Accessories & Mechs"
+            }
+        ]
+    },
+    {
+        "category": "security",
+        "options": [
+            {
+                "id": 4234,
+                "name": "Data > Security > Access Control > Electric Strike"
+            },
+            {
+                "id": 4233,
+                "name": "Data > Security > Access Control > Exit Buttons"
+            },
+            {
+                "id": 4232,
+                "name": "Data > Security > Access Control > Keypad Access & Accessories"
+            },
+            {
+                "id": 4236,
+                "name": "Data > Security > Alarm Accessories"
+            },
+            {
+                "id": 4237,
+                "name": "Data > Security > Break Glass"
+            },
+            {
+                "id": 4222,
+                "name": "Data > Security > Cable"
+            },
+            {
+                "id": 4225,
+                "name": "Data > Security > CCTV Accessories"
+            },
+            {
+                "id": 4223,
+                "name": "Data > Security > CCTV Camera's"
+            },
+            {
+                "id": 4228,
+                "name": "Data > Security > CCTV HDD"
+            },
+            {
+                "id": 4226,
+                "name": "Data > Security > CCTV Kits"
+            },
+            {
+                "id": 4224,
+                "name": "Data > Security > CCTV Recorder's (NVR)"
+            },
+            {
+                "id": 4238,
+                "name": "Data > Security > CCTV Solar Kit"
+            },
+            {
+                "id": 4227,
+                "name": "Data > Security > Intercom Add On & Accessories"
+            },
+            {
+                "id": 4229,
+                "name": "Data > Security > Intercom Kits"
+            },
+            {
+                "id": 4235,
+                "name": "Data > Security > Power Supply"
+            },
+            {
+                "id": 4239,
+                "name": "Data > Security > Security Tools"
+            },
+            {
+                "id": 4230,
+                "name": "Data > Security > Wireless CCTV"
+            }
+        ]
+    }
+]

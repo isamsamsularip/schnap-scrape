@@ -1,0 +1,735 @@
+Category path,Category id
+Data,4113
+Data > Audio / Visual,4114
+Data > Audio / Visual > HDMI Extenders,4124
+Data > Audio / Visual > HDMI Leads,4116
+Data > Audio / Visual > HDMI Mechs,4125
+Data > Audio / Visual > TV Accessories & Mechs,4118
+Data > Audio / Visual > TV Amplifiers & Modulators,4117
+Data > Audio / Visual > TV Bracket,4123
+Data > Audio / Visual > TV Coaxial Cable,4122
+Data > Audio / Visual > TV Connectors & Tools,4119
+Data > Audio / Visual > TV Digital Antennas,4115
+Data > Audio / Visual > TV Installation Hardware,4121
+Data > Audio / Visual > TV Splitters & Taps,4120
+Data > Automation,4147
+Data > Automation > Automation Cable,4167
+Data > Automation > Automation Cable > C-Bus Cable,4168
+Data > Automation > Automation Cable > Dynalite Cable,4169
+Data > Automation > Automation Cable > KNX Cable,4170
+Data > Automation > Built Boards,4166
+Data > Automation > C-Bus,4148
+Data > Automation > C-Bus > BUS Couplers,4164
+Data > Automation > C-Bus > Controllers,4163
+Data > Automation > C-Bus > Dimmer Controllers,4162
+Data > Automation > C-Bus > Dongles,4161
+Data > Automation > C-Bus > Gateways,4160
+Data > Automation > C-Bus > Input Boards,4159
+Data > Automation > C-Bus > Keypads,4158
+Data > Automation > C-Bus > Mechs,4157
+Data > Automation > C-Bus > Network Bridge,4156
+Data > Automation > C-Bus > Network Interface,4155
+Data > Automation > C-Bus > Output Boards,4154
+Data > Automation > C-Bus > PC Interface,4153
+Data > Automation > C-Bus > Power Supply,4152
+Data > Automation > C-Bus > Relays,4151
+Data > Automation > C-Bus > Sensors,4150
+Data > Automation > C-Bus > Wall Box,4165
+Data > Automation > C-Bus > Wall Plates,4149
+Data > Cabinets,4214
+Data > Cabinets > Cabinet PDU's,4218
+Data > Cabinets > Data Cabinet Accessories,4216
+Data > Cabinets > Data Cabinets,4215
+Data > Cabinets > Home Wiring System,4220
+Data > Cabinets > IP Rated Cabinets,4219
+Data > Cabinets > Open Frame Wall Mount,4217
+Data > Communications,4137
+Data > Communications > Mobile Signal Booster Accessories,4146
+Data > Communications > Mobile Signal Boosters,4145
+Data > Communications > Voice Cable,4144
+Data > Communications > Voice Connectors & Plugs,4139
+Data > Communications > Voice Enclosures,4141
+Data > Communications > Voice Frames,4138
+Data > Communications > Voice Outlets,4140
+Data > Communications > Voice Patch Panels,4142
+Data > Copper,4126
+Data > Copper > Copper Tools,4135
+Data > Copper > Data Accessories,4131
+Data > Copper > Data Cable Management,4130
+Data > Copper > Data Cat6/6A Connector,4134
+Data > Copper > Data Enclosures,4129
+"Data > Copper > Data Jacks, Plugs & Crimps",4128
+Data > Copper > Data Patch Leads,4127
+Data > Copper > Data Patch Panels,4132
+Data > Copper > Data SM Modular Jack Box,4133
+Data > Copper > Underground Enclosure,4136
+Data > Data Cable,4196
+Data > Fibre,4171
+Data > Fibre > Cable,4173
+Data > Fibre > Cleerline,4184
+Data > Fibre > Cleerline > Cleerline Accessories,4187
+Data > Fibre > Cleerline > Cleerline Cable,4185
+Data > Fibre > Cleerline > Cleerline Tools,4186
+Data > Fibre > Fibre Accessories,4175
+Data > Fibre > Fibre Cleaners,4182
+Data > Fibre > Fibre Fobot,4174
+Data > Fibre > Fibre Fobot Complete Kit,4178
+Data > Fibre > Fibre Leads,4172
+Data > Fibre > Fibre Pigtails,4176
+Data > Fibre > Fibre Raceway,4188
+Data > Fibre > Fibre Splice Enclosure,4183
+Data > Fibre > Fibre Splice Tray,4180
+Data > Fibre > Fibre Through Connector,4177
+Data > Fibre > Fibre Tools,4181
+Data > Fibre > Media Converter,4179
+Data > Fixings,4240
+Data > Fixings > Catenary,4242
+Data > Fixings > Gripple,4241
+Data > Fixings > Hook And Loop,4243
+Data > NBN,4194
+Data > NBN > NBN Enclosures,4195
+Data > Network,4200
+Data > Network > Modem's,4204
+Data > Network > PoE Injectors,4203
+Data > Network > SFP Modules,4202
+Data > Network > Switches,4201
+Data > PowerBoard / Surge Protector,4244
+Data > Security,4221
+Data > Security > Access Control,4231
+Data > Security > Access Control > Electric Strike,4234
+Data > Security > Access Control > Exit Buttons,4233
+Data > Security > Access Control > Keypad Access & Accessories,4232
+Data > Security > Alarm Accessories,4236
+Data > Security > Break Glass,4237
+Data > Security > Cable,4222
+Data > Security > CCTV Accessories,4225
+Data > Security > CCTV Camera's,4223
+Data > Security > CCTV HDD,4228
+Data > Security > CCTV Kits,4226
+Data > Security > CCTV Recorder's (NVR),4224
+Data > Security > CCTV Solar Kit,4238
+Data > Security > Intercom Add On & Accessories,4227
+Data > Security > Intercom Kits,4229
+Data > Security > Power Supply,4235
+Data > Security > Security Tools,4239
+Data > Security > Wireless CCTV,4230
+Data > Sound,4189
+Data > Sound > Amplifiers,4193
+Data > Sound > Audio Accessories,4190
+Data > Sound > Speaker Cable,4192
+Data > Sound > Speakers,4191
+Data > Tools,4199
+Data > UPS,4197
+Data > UPS > Uninterruptible Power System,4198
+Data > WIFI,4205
+Data > WIFI > Access Point,4206
+Data > WIFI > Cameras,4210
+Data > WIFI > Cloud Key,4207
+Data > WIFI > Doorbell,4212
+Data > WIFI > Extender,4208
+Data > WIFI > Mesh Systems,4213
+Data > WIFI > Point to Point Link,4211
+Data > WIFI > Smart Outlets,4209
+Electrical,3670
+Electrical > Accessories,3899
+Electrical > Accessories > Adaptable Boxes,3951
+Electrical > Accessories > Adaptable Boxes > Accessories,3952
+Electrical > Accessories > Adaptable Boxes > Adaptable Boxes,3953
+Electrical > Accessories > Batteries,3909
+Electrical > Accessories > Batteries > Non Rechargeable,3910
+Electrical > Accessories > BP Connectors,3908
+Electrical > Accessories > Brackets,3936
+Electrical > Accessories > Bushes,3933
+Electrical > Accessories > Ceiling Roses,3943
+Electrical > Accessories > Crayons,3949
+Electrical > Accessories > Din Rails,3961
+Electrical > Accessories > Fuse Wire,3911
+Electrical > Accessories > Glands,3956
+Electrical > Accessories > Grommets,3960
+Electrical > Accessories > Junction Boxes,3900
+Electrical > Accessories > Leads & Powerboards,3944
+Electrical > Accessories > Leads & Powerboards > Extension Leads,3945
+Electrical > Accessories > Leads & Powerboards > Flex & Plugs,3947
+Electrical > Accessories > Leads & Powerboards > Powerboards,3946
+Electrical > Accessories > Line Taps,3948
+Electrical > Accessories > Locknuts,3954
+Electrical > Accessories > Log Books,3934
+Electrical > Accessories > Log Books > Appliance Test Log Book,3935
+Electrical > Accessories > Lugs & Associated Equipment,3912
+Electrical > Accessories > Lugs & Associated Equipment > Aluminium Lugs,3917
+Electrical > Accessories > Lugs & Associated Equipment > Bi-Metal Lugs,3932
+Electrical > Accessories > Lugs & Associated Equipment > Bootlace Pins,3914
+Electrical > Accessories > Lugs & Associated Equipment > Bootlace Terminals,3915
+Electrical > Accessories > Lugs & Associated Equipment > Bullet Terminals,3920
+Electrical > Accessories > Lugs & Associated Equipment > C Connectors,3931
+Electrical > Accessories > Lugs & Associated Equipment > Circuit Breaker Lugs,3913
+Electrical > Accessories > Lugs & Associated Equipment > Copper Lugs,3916
+Electrical > Accessories > Lugs & Associated Equipment > Crimp Links,3929
+Electrical > Accessories > Lugs & Associated Equipment > Forked Terminal,3921
+Electrical > Accessories > Lugs & Associated Equipment > In Line Splices,3918
+Electrical > Accessories > Lugs & Associated Equipment > Insulated Bell Terminals,3924
+Electrical > Accessories > Lugs & Associated Equipment > Insulated Pins,3927
+Electrical > Accessories > Lugs & Associated Equipment > Lug Terminals,3928
+Electrical > Accessories > Lugs & Associated Equipment > Non Insulated Tabs,3925
+Electrical > Accessories > Lugs & Associated Equipment > Piggy Back Terminals,3926
+Electrical > Accessories > Lugs & Associated Equipment > Quick Disconnects,3922
+Electrical > Accessories > Lugs & Associated Equipment > Stud Rings,3919
+Electrical > Accessories > Lugs & Associated Equipment > Terminal Lip Blades,3923
+Electrical > Accessories > Lugs & Associated Equipment > Waterproof Crimp Links,3930
+Electrical > Accessories > Misc Accessories,3957
+Electrical > Accessories > Mounting Blocks,3938
+"Electrical > Accessories > Pens, Pencils & Markers",3955
+Electrical > Accessories > Purlin Clips,3958
+Electrical > Accessories > Saddles,3937
+Electrical > Accessories > Scotchloks,3959
+Electrical > Accessories > Shrouds,3940
+Electrical > Accessories > Shrouds > Powerpoint Shrouds,3942
+Electrical > Accessories > Shrouds > Switch Shrouds,3941
+Electrical > Accessories > Solder,3950
+Electrical > Accessories > Tape,3901
+Electrical > Accessories > Tape > Construction Tape,3905
+Electrical > Accessories > Tape > Double Sided Tape,3907
+Electrical > Accessories > Tape > Duct Tape,3906
+Electrical > Accessories > Tape > Electrical Insulation Tape,3903
+Electrical > Accessories > Tape > Self Amalgamating Tape,3904
+Electrical > Accessories > Tape > Warning Tape,3902
+Electrical > Accessories > Wall Boxes,3939
+Electrical > Air Movement,3684
+Electrical > Air Movement > Air Movement Accessories,3687
+Electrical > Air Movement > Ceiling Fan Accessories,3702
+Electrical > Air Movement > Ceiling Fan Accessories > Ceiling Fan Lights,3704
+Electrical > Air Movement > Ceiling Fan Accessories > Ceiling Fan Remotes,3705
+Electrical > Air Movement > Ceiling Fan Accessories > Extension Rods,3703
+Electrical > Air Movement > Ceiling Fan Accessories > Light Fittings & Accessories,3706
+Electrical > Air Movement > Ceiling Sweep Fans,3685
+Electrical > Air Movement > Exhaust Fans,3692
+Electrical > Air Movement > Exhaust Fans > Exhaust Fan Accessories,3695
+Electrical > Air Movement > Exhaust Fans > Exhaust Fan Kits,3698
+Electrical > Air Movement > Exhaust Fans > External Exhaust fans,3696
+Electrical > Air Movement > Exhaust Fans > Fan Light Units,3697
+Electrical > Air Movement > Exhaust Fans > Heat Fan Light Units,3699
+Electrical > Air Movement > Exhaust Fans > Inline Exhaust Fans,3694
+Electrical > Air Movement > Exhaust Fans > Internal Exhaust Fans,3693
+Electrical > Air Movement > Exhaust Fans > MixFlow Exhaust Fans,3700
+Electrical > Air Movement > Flexible Ducts,3690
+Electrical > Air Movement > Hand Dryers,3689
+Electrical > Air Movement > Heat Transfer Units,3701
+Electrical > Air Movement > Louvres & Grilles,3691
+Electrical > Air Movement > Outdoor Heaters,3707
+Electrical > Air Movement > Pedestal Fans,3686
+Electrical > Air Movement > Wall Mounted Fans,3688
+Electrical > Cabling,3832
+Electrical > Cabling > Cable,3838
+Electrical > Cabling > Cable Covers,3836
+Electrical > Cabling > Cable Joining & Repairs,3833
+Electrical > Cabling > Cable Pulling Accessories,3837
+Electrical > Cabling > Cable Ties Clips & Strap,3834
+Electrical > Cabling > Cable > Aerial Bundle,3850
+Electrical > Cabling > Cable > Building Wire,3843
+Electrical > Cabling > Cable > Coaxial Cable,3847
+Electrical > Cabling > Cable > Control & Security Cable,3851
+Electrical > Cabling > Cable > Fire Rated Cable,3849
+Electrical > Cabling > Cable > Flat Cable,3852
+Electrical > Cabling > Cable > Flexible Cable,3844
+Electrical > Cabling > Cable > Low Voltage Cable / Garden Cable,3848
+Electrical > Cabling > Cable > Orange Circular Cable,3842
+Electrical > Cabling > Cable > Phone Cable,3846
+Electrical > Cabling > Cable > SDI Cable,3840
+Electrical > Cabling > Cable > Speaker Cable / Figure 8 Cable,3845
+Electrical > Cabling > Cable > Twin & Earth Cable,3839
+Electrical > Cabling > Cable > XLPE Cable,3841
+Electrical > Cabling > Heat Shrink,3835
+Electrical > Cabling > Pits Pillars & Accessories,3853
+Electrical > Conduit,3854
+Electrical > Conduit > Anaconda Pipe & Adaptors,3861
+Electrical > Conduit > Communications Conduit,3858
+Electrical > Conduit > Conduit Fittings,3862
+Electrical > Conduit > Corrugated Conduit,3860
+Electrical > Conduit > Heavy Duty Conduit,3855
+Electrical > Conduit > Medium Duty Conduit,3856
+Electrical > Conduit > NBN Conduit & Fittings,3859
+Electrical > Conduit > Rubber Hose / Flex Conduit,3857
+Electrical > Conduit > Split Conduit / Loom Tube,3863
+Electrical > Connection,4010
+Electrical > Connection > Active & Neutral Links,4018
+Electrical > Connection > Connection Brackets,4020
+Electrical > Connection > Connection Clamps & Hooks,4021
+Electrical > Connection > Connection Devices,4023
+Electrical > Connection > Connection Equipment,4024
+Electrical > Connection > Connection Tools,4022
+Electrical > Connection > Earthing,4012
+Electrical > Connection > Earthing > Earthing Clips / Clamps,4014
+Electrical > Connection > Earthing > Earthing Pits,4016
+Electrical > Connection > Earthing > Earthing Stakes,4013
+Electrical > Connection > Earthing > Earthing Tags,4015
+Electrical > Connection > Equipotential Bonding Solution,4030
+Electrical > Connection > Fuses & Enclosures,4019
+Electrical > Connection > Hooks & Bolts,4017
+Electrical > Connection > Mains Connection Boxes,4011
+Electrical > Connection > Metering,4029
+Electrical > Connection > Metering Accessories,4025
+Electrical > Connection > Metering Accessories > Current Transformers & Associated Equipment,4026
+Electrical > Connection > Metering Accessories > Metering Accessories,4027
+Electrical > Connection > Property Poles & Accesories,4028
+Electrical > Consumables,3962
+Electrical > Consumables > Catenary Wire & Accessories,3984
+Electrical > Consumables > Chemicals,3988
+Electrical > Consumables > Chemicals > Adhesives,3994
+Electrical > Consumables > Chemicals > Corrosion Inhibitors,3996
+Electrical > Consumables > Chemicals > Fire Seal,3993
+Electrical > Consumables > Chemicals > Foam,3995
+Electrical > Consumables > Chemicals > Glue,3991
+Electrical > Consumables > Chemicals > Paint,3992
+Electrical > Consumables > Chemicals > Silicone,3990
+Electrical > Consumables > Chemicals > Zinc Spray,3989
+Electrical > Consumables > Compliance Certificates,3997
+Electrical > Consumables > Fasteners,3963
+Electrical > Consumables > Fasteners > Nuts and Bolts,3970
+Electrical > Consumables > Fasteners > Nylon Nuts & Bolts,3976
+Electrical > Consumables > Fasteners > Rivets,3972
+Electrical > Consumables > Fasteners > Screws,3964
+Electrical > Consumables > Fasteners > Screws > Assorted Screw Packs,3966
+Electrical > Consumables > Fasteners > Screws > Bakerlite Screws,3965
+Electrical > Consumables > Fasteners > Screws > Masonry/Brick,3969
+Electrical > Consumables > Fasteners > Screws > Metal Screws,3968
+Electrical > Consumables > Fasteners > Screws > Wood Screws,3967
+Electrical > Consumables > Fasteners > Toggles,3975
+Electrical > Consumables > Fasteners > Wall Fixings,3974
+Electrical > Consumables > Fasteners > Wall Mates / Plaster Mates,3973
+Electrical > Consumables > Fasteners > Washers,3971
+Electrical > Consumables > Masonry,3977
+Electrical > Consumables > Masonry > Drop In Anchors,3979
+Electrical > Consumables > Masonry > Dyna Bolts / Sleeve Anchors,3978
+Electrical > Consumables > Masonry > Eye Bolts,3981
+Electrical > Consumables > Masonry > Nylon Nail In Anchors,3980
+Electrical > Consumables > Masonry > Screw Bolts,3983
+Electrical > Consumables > Masonry > Wall Plugs,3982
+Electrical > Consumables > Miscellaneous Hardware,3985
+Electrical > Consumables > Miscellaneous Hardware > Chain,3986
+Electrical > Consumables > Miscellaneous Hardware > D Shackles,3987
+Electrical > Detection,4100
+Electrical > Detection > Heat Detectors,4102
+Electrical > Detection > Smoke Alarms,4101
+Electrical > Detection > Smoke and Heat Detection Accessories,4103
+Electrical > Detection > Wireless Modules,4104
+Electrical > Duct,3680
+Electrical > Duct > Cable Duct,3683
+Electrical > Duct > Cable Duct Accessories,3682
+Electrical > Duct > Skirting Duct & Accessories,3681
+Electrical > Exit & Emergency,3883
+Electrical > Exit & Emergency > Emergency Accessories,3895
+Electrical > Exit & Emergency > Emergency Accessories > Emergency Test Kits,3896
+Electrical > Exit & Emergency > Emergency Accessories > Exit & Emergency Parts & Accessories,3898
+Electrical > Exit & Emergency > Emergency Accessories > Testing Log Books,3897
+Electrical > Exit & Emergency > Emergency Exit Lights,3884
+Electrical > Exit & Emergency > Emergency Exit Lights > Exit Parts and Accessories,3886
+Electrical > Exit & Emergency > Emergency Exit Lights > LED Exits,3885
+Electrical > Exit & Emergency > Emergency Lighting,3887
+Electrical > Exit & Emergency > Emergency Lighting > Emergency Battens,3888
+Electrical > Exit & Emergency > Emergency Lighting > Emergency Battens > LED Emergency Battens,3890
+Electrical > Exit & Emergency > Emergency Lighting > Emergency Battens > Weatherproof Emergency Battens,3889
+Electrical > Exit & Emergency > Emergency Lighting > Emergency Floodlights,3891
+Electrical > Exit & Emergency > Emergency Spitfires,3892
+Electrical > Exit & Emergency > Emergency Spitfires > Recessed Emergency Lighting,3893
+Electrical > Exit & Emergency > Emergency Spitfires > Surface Mounted Emergency Lighting,3894
+Electrical > Heat Pumps & Accessories,4112
+Electrical > Industrial,4031
+Electrical > Industrial > Industrial Accessories,4036
+Electrical > Industrial > Industrial Enclosures Body Only,4037
+Electrical > Industrial > Industrial Inlet Socket,4039
+Electrical > Industrial > Industrial Mounting Enclosures,4052
+Electrical > Industrial > Industrial Outlets,4038
+Electrical > Industrial > Isolators,4040
+Electrical > Industrial > Lights And Sirens,4032
+Electrical > Industrial > Lights And Sirens > Bells/Sirens/Screamers,4034
+Electrical > Industrial > Lights And Sirens > Pilot Lights,4033
+Electrical > Industrial > Lights And Sirens > Strobe Beacons,4035
+Electrical > Industrial > Plugs And Sockets,4049
+Electrical > Industrial > Plugs And Sockets > Industrial Plugs,4050
+Electrical > Industrial > Plugs And Sockets > Industrial Sockets,4051
+Electrical > Industrial > Switching And Control,4041
+Electrical > Industrial > Switching And Control > Emergency Stop Equipment,4043
+Electrical > Industrial > Switching And Control > Foot Switches,4045
+Electrical > Industrial > Switching And Control > Limit Switches,4047
+Electrical > Industrial > Switching And Control > Push Buttons And Selector Switches,4046
+Electrical > Industrial > Switching And Control > Sensors,4048
+Electrical > Industrial > Switching And Control > Starting Equipment,4042
+Electrical > Industrial > Switching And Control > Toggle Switches,4044
+Electrical > InHome,4098
+Electrical > InHome > Door Bells,4099
+Electrical > Lighting,3726
+Electrical > Lighting > Lamps,3749
+Electrical > Lighting > Light Fittings,3727
+Electrical > Lighting > Light Fittings > Batten Holders,3740
+Electrical > Lighting > Light Fittings > Battens,3742
+Electrical > Lighting > Light Fittings > Bollard Lights & Accessories,3729
+Electrical > Lighting > Light Fittings > Bunker Lights,3735
+Electrical > Lighting > Light Fittings > Cabinet Lights,3741
+Electrical > Lighting > Light Fittings > Deck Lights,3737
+Electrical > Lighting > Light Fittings > Downlights,3743
+Electrical > Lighting > Light Fittings > Floodlights,3731
+Electrical > Lighting > Light Fittings > Garden Lights,3745
+Electrical > Lighting > Light Fittings > Heat Light Units,3730
+Electrical > Lighting > Light Fittings > High Bays,3736
+Electrical > Lighting > Light Fittings > Oysters,3738
+Electrical > Lighting > Light Fittings > Panels And Troffers,3744
+Electrical > Lighting > Light Fittings > Shoplighters,3728
+Electrical > Lighting > Light Fittings > Spot Lights,3732
+Electrical > Lighting > Light Fittings > Step Lighting,3733
+Electrical > Lighting > Light Fittings > Street/Area Lights,3734
+Electrical > Lighting > Light Fittings > Strip Lighting,3746
+Electrical > Lighting > Light Fittings > Track Lighting,3747
+Electrical > Lighting > Light Fittings > Wall Lights,3739
+Electrical > Lighting > Lighting Accessories,3748
+Electrical > Parts,4080
+Electrical > Parts > Capacitors,4096
+Electrical > Parts > Float Switches,4093
+Electrical > Parts > Fluid Level Alarms,4094
+Electrical > Parts > Heating Elements,4091
+Electrical > Parts > Ignitors,4097
+Electrical > Parts > Magnetic Ballasts,4095
+Electrical > Parts > Miscellaneous Parts,4089
+Electrical > Parts > Miscellaneous Parts > Ripple Filter,4090
+Electrical > Parts > Thermostats,4092
+Electrical > Parts > Timers,4081
+Electrical > Parts > Timers > Analogue Timers,4084
+Electrical > Parts > Timers > Delay On/Off Timers,4082
+Electrical > Parts > Timers > Digital Timers,4087
+Electrical > Parts > Timers > Miscellaneous Timers,4088
+Electrical > Parts > Timers > Multi Function Timers,4086
+Electrical > Parts > Timers > Run On Timers,4083
+Electrical > Parts > Timers > Switch Timers,4085
+Electrical > Powerpoints,3998
+Electrical > Powerpoints > Internal Powerpoints,3999
+Electrical > Powerpoints > Plug Bases,4005
+Electrical > Powerpoints > Plug Tops,4000
+Electrical > Powerpoints > Plug Tops > Female Plug Tops,4001
+Electrical > Powerpoints > Plug Tops > Male Plug Tops,4002
+Electrical > Powerpoints > Powerpoint Cover Plates,4003
+Electrical > Powerpoints > Specialty Outlets,4008
+Electrical > Powerpoints > Suspension Outlets,4006
+Electrical > Powerpoints > USB Chargers,4009
+Electrical > Powerpoints > Weatherproof Enclosures,4007
+Electrical > Powerpoints > Weatherproof Powerpoints,4004
+Electrical > Smart Products,4105
+Electrical > Smart Products > Clipsal Wiser,4111
+Electrical > Smart Products > Smart Lighting,4108
+Electrical > Smart Products > Smart Lighting > Smart Lighting Accessories,4109
+Electrical > Smart Products > Smart Lighting > Smart Security Lighting,4110
+Electrical > Smart Products > Smart Security & Accessories,4107
+Electrical > Smart Products > Smart Switches,4106
+Electrical > Switchboards,3708
+Electrical > Switchboards > Active Neutral Earth Bars Links & Accessories,3715
+Electrical > Switchboards > Busbars,3712
+Electrical > Switchboards > Distribution Boards,3710
+Electrical > Switchboards > Enclosures,3717
+Electrical > Switchboards > Enclosures > Circuit Breaker Enclosures,3720
+Electrical > Switchboards > Enclosures > Enclosure Accessories,3719
+Electrical > Switchboards > Enclosures > Metal Enclosures,3718
+Electrical > Switchboards > Enclosures > NBN Enclosure,3722
+Electrical > Switchboards > Enclosures > Plastic Enclosures,3721
+Electrical > Switchboards > Extension Boxes,3711
+Electrical > Switchboards > Meter Boxes,3714
+Electrical > Switchboards > Switchboard Accessories,3709
+Electrical > Switchboards > Switchboards,3723
+Electrical > Switchboards > Switchboards > Flush Mounted Switchboards,3725
+Electrical > Switchboards > Switchboards > Surface Mounted Switchboards,3724
+Electrical > Switchboards > Temporary Switchboard Accessories,3716
+Electrical > Switchboards > Temporary Switchboards,3713
+Electrical > Switches,3671
+Electrical > Switches > Blank Cover Plates,3675
+Electrical > Switches > Grid Plates,3674
+Electrical > Switches > Internal Switches,3676
+Electrical > Switches > Specialty Switches,3677
+Electrical > Switches > Switch Accessories,3678
+Electrical > Switches > Switch Cover Plates,3673
+"Electrical > Switches > Switch Mechs, Dimmers & Fan Control",3672
+Electrical > Switches > Weatherproof Switches,3679
+Electrical > Switchgear,4053
+Electrical > Switchgear > Accessories,4066
+Electrical > Switchgear > Arc Fault Detection,4079
+Electrical > Switchgear > Circuit Breakers,4059
+Electrical > Switchgear > Circuit Breakers > Circuit Breakers A/C,4060
+Electrical > Switchgear > Circuit Breakers > Circuit Breakers D/C,4061
+Electrical > Switchgear > Circuit Breakers > MCCB Accessories,4064
+Electrical > Switchgear > Circuit Breakers > Moulded Case Circuit Breaker (MCCB),4063
+Electrical > Switchgear > Circuit Breakers > Plug In Circuit Breakers,4062
+Electrical > Switchgear > Contactors & Equipment,4054
+Electrical > Switchgear > Isolating Switches,4071
+Electrical > Switchgear > Isolating Switches > Change Over Switches,4073
+Electrical > Switchgear > Isolating Switches > Main Switches,4072
+Electrical > Switchgear > MCB/RCD RCBO Combos,4078
+Electrical > Switchgear > Metering,4074
+Electrical > Switchgear > Metering > Kilowatt Hour Accessories,4077
+Electrical > Switchgear > Metering > Kilowatt Hour Meters,4075
+Electrical > Switchgear > Metering > Run Time Meters,4076
+Electrical > Switchgear > Overloads,4068
+Electrical > Switchgear > Overloads > Electronic Overload,4070
+Electrical > Switchgear > Overloads > Thermal Overloads,4069
+Electrical > Switchgear > Relays,4055
+Electrical > Switchgear > Relays > Overload Relays,4056
+Electrical > Switchgear > Relays > Relay Bases,4057
+Electrical > Switchgear > Relays > Relays,4058
+Electrical > Switchgear > Residual Current Devices,4067
+Electrical > Switchgear > Surge Protection,4065
+Electrical > Tools,3750
+Electrical > Tools > Audio Visual Comms Tools,3815
+Electrical > Tools > Audio Visual Comms Tools > Cable Strippers,3819
+Electrical > Tools > Audio Visual Comms Tools > Digital Signal Finders,3817
+Electrical > Tools > Audio Visual Comms Tools > F Type Crimpers,3818
+Electrical > Tools > Audio Visual Comms Tools > Jack Termination Tool,3820
+Electrical > Tools > Audio Visual Comms Tools > Punch Down Tools,3816
+Electrical > Tools > Audio Visual Comms Tools > Testing Tools,3821
+Electrical > Tools > Hand Tools,3751
+Electrical > Tools > Hand Tools > Adjustable Wrenches,3758
+Electrical > Tools > Hand Tools > Allen Keys,3759
+Electrical > Tools > Hand Tools > Banding Tensioning Tool,3761
+Electrical > Tools > Hand Tools > Cable Tie Gun,3769
+Electrical > Tools > Hand Tools > Caulking Guns,3760
+Electrical > Tools > Hand Tools > Crimpers and Dies,3763
+Electrical > Tools > Hand Tools > Cutters,3755
+Electrical > Tools > Hand Tools > Hacksaw,3754
+Electrical > Tools > Hand Tools > Hammers,3757
+Electrical > Tools > Hand Tools > Knives,3762
+Electrical > Tools > Hand Tools > Levels,3764
+Electrical > Tools > Hand Tools > Pliers,3752
+Electrical > Tools > Hand Tools > Rivet Guns,3768
+Electrical > Tools > Hand Tools > Saws,3766
+Electrical > Tools > Hand Tools > Screwdrivers,3753
+Electrical > Tools > Hand Tools > Strippers,3765
+Electrical > Tools > Hand Tools > Tape Measures,3756
+Electrical > Tools > Hand Tools > Tin Snips,3767
+Electrical > Tools > Miscellaneous,3822
+Electrical > Tools > Miscellaneous > Bending Springs,3829
+Electrical > Tools > Miscellaneous > Cable Markers,3826
+Electrical > Tools > Miscellaneous > Corded Heat Gun,3824
+Electrical > Tools > Miscellaneous > Gas & Gas Torches,3823
+Electrical > Tools > Miscellaneous > Magnets,3830
+Electrical > Tools > Miscellaneous > Ropes & Tie downs,3827
+Electrical > Tools > Miscellaneous > Soldering Irons,3828
+Electrical > Tools > Miscellaneous > Torches and Work Lights,3825
+Electrical > Tools > Test Equipment,3770
+Electrical > Tools > Test Equipment > Appliance Testers,3783
+Electrical > Tools > Test Equipment > Butt Phones & Accessories,3776
+Electrical > Tools > Test Equipment > Circuit Tracers,3781
+Electrical > Tools > Test Equipment > Clamp Meters,3778
+Electrical > Tools > Test Equipment > Earthing Leads,3772
+Electrical > Tools > Test Equipment > Insulation Testers,3773
+Electrical > Tools > Test Equipment > Loop Impedance Testers,3780
+Electrical > Tools > Test Equipment > Lux Meters,3777
+Electrical > Tools > Test Equipment > Meter Load Tester,3785
+Electrical > Tools > Test Equipment > Multifunction Meters / Testers,3784
+Electrical > Tools > Test Equipment > Multimeters,3774
+Electrical > Tools > Test Equipment > Pair Testers,3779
+Electrical > Tools > Test Equipment > Phase Rotation Testers,3775
+Electrical > Tools > Test Equipment > RCD Testers,3782
+Electrical > Tools > Test Equipment > Test Equipment Accessories,3786
+Electrical > Tools > Test Equipment > Voltage Testers,3771
+Electrical > Tools > Tool Accessories,3787
+Electrical > Tools > Tool Accessories > Auger Bits,3790
+Electrical > Tools > Tool Accessories > Blades,3788
+Electrical > Tools > Tool Accessories > Cutting & Grinding Discs,3809
+Electrical > Tools > Tool Accessories > Cutting & Grinding Discs > Cut Off Discs,3810
+Electrical > Tools > Tool Accessories > Cutting & Grinding Discs > Flap Discs,3812
+Electrical > Tools > Tool Accessories > Cutting & Grinding Discs > Grinding Discs,3811
+Electrical > Tools > Tool Accessories > Drill Bits,3801
+Electrical > Tools > Tool Accessories > Drill Bits > Drill Bit Sets,3805
+Electrical > Tools > Tool Accessories > Drill Bits > Drill Bits Ceramic & Equipment,3804
+Electrical > Tools > Tool Accessories > Drill Bits > Drill Bits Glass And Tile,3808
+Electrical > Tools > Tool Accessories > Drill Bits > Drill Bits Long Series,3806
+Electrical > Tools > Tool Accessories > Drill Bits > Drill Bits Masonry,3803
+Electrical > Tools > Tool Accessories > Drill Bits > Drill Bits Metal & Wood,3802
+Electrical > Tools > Tool Accessories > Drill Bits > Multi Purpose Drill Bits,3807
+Electrical > Tools > Tool Accessories > Drivers/Adapter Bits,3800
+Electrical > Tools > Tool Accessories > Extension Bars,3796
+Electrical > Tools > Tool Accessories > Hacksaw Blades,3814
+Electrical > Tools > Tool Accessories > Hexagonal Driver Bits,3813
+Electrical > Tools > Tool Accessories > Holes Saws,3791
+Electrical > Tools > Tool Accessories > Holes Saws > Hole Saw Blades,3792
+Electrical > Tools > Tool Accessories > Holes Saws > Hole Saw Kits,3793
+Electrical > Tools > Tool Accessories > Holes Saws > Holesaw Accessories,3794
+Electrical > Tools > Tool Accessories > Misc Accessories,3799
+Electrical > Tools > Tool Accessories > Spade Bit Kits,3797
+Electrical > Tools > Tool Accessories > Spade Bits,3795
+Electrical > Tools > Tool Accessories > Step Drills,3789
+Electrical > Tools > Tool Accessories > Tool Bags & Carriers,3798
+Electrical > Tools > Tool Kits,3831
+Electrical > Tray,3864
+Electrical > Tray > Cable Ladder,3882
+Electrical > Tray > Cable Tray,3881
+Electrical > Tray > Cable Tray & Ladder Accessories,3865
+Electrical > Tray > Cable Tray & Ladder Accessories > Cable Bends,3866
+Electrical > Tray > Cable Tray & Ladder Accessories > Cable Bolts and Screws,3874
+Electrical > Tray > Cable Tray & Ladder Accessories > Cable Brackets,3868
+Electrical > Tray > Cable Tray & Ladder Accessories > Cable Clamps,3875
+Electrical > Tray > Cable Tray & Ladder Accessories > Cable Clips,3880
+Electrical > Tray > Cable Tray & Ladder Accessories > Cable Covers,3872
+Electrical > Tray > Cable Tray & Ladder Accessories > Cable Joiners,3870
+Electrical > Tray > Cable Tray & Ladder Accessories > Cable Nuts,3873
+Electrical > Tray > Cable Tray & Ladder Accessories > Cable Risers,3871
+Electrical > Tray > Cable Tray & Ladder Accessories > Cable Splices,3867
+Electrical > Tray > Cable Tray & Ladder Accessories > Cable Strut,3876
+Electrical > Tray > Cable Tray & Ladder Accessories > Cable Threaded Rod,3869
+Electrical > Tray > Cable Tray & Ladder Accessories > Cable Trapeze and Loop Ends,3879
+Electrical > Tray > Cable Tray & Ladder Accessories > Cable Washers,3877
+Electrical > Tray > Cable Tray & Ladder Accessories > Other,3878
+HVAC,3510
+HVAC > Ducted Air Conditioners,3512
+HVAC > HVAC Cleaning Accessories,3556
+HVAC > HVAC Ducted Components,3530
+HVAC > HVAC Ducted Components > AC Cable,3536
+HVAC > HVAC Ducted Components > Colorbond Trunking,3554
+HVAC > HVAC Ducted Components > Condensate Pumps,3534
+HVAC > HVAC Ducted Components > Dektites,3555
+HVAC > HVAC Ducted Components > Drip Trays & Drain Pipe,3550
+HVAC > HVAC Ducted Components > Duct Supporting Straps,3553
+HVAC > HVAC Ducted Components > Ducted Fittings,3538
+HVAC > HVAC Ducted Components > Ducted Fittings > Dampers,3543
+HVAC > HVAC Ducted Components > Ducted Fittings > Double BTOs,3541
+HVAC > HVAC Ducted Components > Ducted Fittings > Joiners & Reducers,3544
+HVAC > HVAC Ducted Components > Ducted Fittings > Metal Boot/Boxes,3548
+HVAC > HVAC Ducted Components > Ducted Fittings > Return Air Eggcrate Grilles,3545
+HVAC > HVAC Ducted Components > Ducted Fittings > Return Air Insulated Boxes,3546
+HVAC > HVAC Ducted Components > Ducted Fittings > Single BTOs,3540
+HVAC > HVAC Ducted Components > Ducted Fittings > Supply Air Grilles,3542
+HVAC > HVAC Ducted Components > Ducted Fittings > Supply Air V Box,3547
+HVAC > HVAC Ducted Components > Ducted Fittings > Y Branches,3539
+HVAC > HVAC Ducted Components > Flexible Duct,3549
+HVAC > HVAC Ducted Components > Mounts & Brackets,3533
+HVAC > HVAC Ducted Components > Pair Coil,3532
+HVAC > HVAC Ducted Components > Quick Connect Fittings,3537
+HVAC > HVAC Ducted Components > Rigid PVC Duct & Fittings,3531
+HVAC > HVAC Ducted Components > System Controllers & Wifi Modules,3535
+HVAC > HVAC Ducted Components > Tape & Accessories,3552
+HVAC > HVAC Ducted Components > Zone Controls,3551
+HVAC > HVAC Special Orders,3557
+HVAC > HVAC Tools,3513
+HVAC > HVAC Tools > Charging Scales,3517
+HVAC > HVAC Tools > Deburing Tools,3528
+HVAC > HVAC Tools > Digital Torque Wrench,3526
+HVAC > HVAC Tools > Expander Kits,3521
+HVAC > HVAC Tools > Flaring Tools,3522
+HVAC > HVAC Tools > HVAC Accessories,3523
+HVAC > HVAC Tools > Installation Support Tool,3524
+HVAC > HVAC Tools > Internal Tube Benders,3514
+HVAC > HVAC Tools > Leak Detectors,3518
+HVAC > HVAC Tools > Manifold Gauges,3519
+HVAC > HVAC Tools > Recovery Units,3516
+HVAC > HVAC Tools > Refrigerant Hoses,3529
+HVAC > HVAC Tools > Tube Benders,3527
+HVAC > HVAC Tools > Tube Cutters,3520
+HVAC > HVAC Tools > Vacuum Pumps,3515
+HVAC > HVAC Tools > Wireless Vacuum Gauge,3525
+HVAC > Ventilation,3558
+HVAC > Ventilation > Exhaust Fan,3562
+HVAC > Ventilation > Louvres & Grilles,3560
+HVAC > Ventilation > Uninsulated Duct,3561
+HVAC > Ventilation > Uninsulated Fittings,3563
+HVAC > Ventilation > Ventilation Accessories,3559
+HVAC > Wall Split System Air Conditioners,3511
+Safety,3602
+Safety > Clothing & Footwear,3604
+Safety > Clothing & Footwear > Footwear,3606
+Safety > Clothing & Footwear > Footwear Accessories,3607
+Safety > Clothing & Footwear > Safety Vests,3605
+Safety > Clothing & Footwear > Tradezone Merchandise,3608
+Safety > Eye & Face Protection,3630
+Safety > Eye & Face Protection > Cleaning Accessories,3633
+Safety > Eye & Face Protection > Faceshields & Welding Visors,3634
+Safety > Eye & Face Protection > Safety Glasses & Goggles,3631
+Safety > Eye & Face Protection > Visors Replacements & Accessories,3632
+Safety > Fall Protection,3652
+Safety > Fall Protection > Anchorages,3653
+Safety > Fall Protection > Body Harnesses,3655
+Safety > Fall Protection > Confined Space Entry Kits,3654
+Safety > Fall Protection > Fall Protection Accessories,3659
+Safety > Fall Protection > Fall Protection Kits,3657
+Safety > Fall Protection > Hooks & Karabiners,3656
+Safety > Fall Protection > Miners Belts and Harnesses,3660
+Safety > Fall Protection > Pole Straps,3661
+Safety > Fall Protection > Self Retracting Lanyards,3658
+Safety > Fall Protection > Shock Absorbing Lanyards,3662
+Safety > Fire Protection,3667
+Safety > Fire Protection > Fire Blankets & Pillows,3669
+Safety > Fire Protection > Fire Extinguishers,3668
+Safety > First Aid,3603
+Safety > Gas Detection,3640
+Safety > Gas Detection > Automated Calibration Stations,3646
+Safety > Gas Detection > Calibration Accessories,3647
+Safety > Gas Detection > Calibration Gas Cylinders,3643
+Safety > Gas Detection > Gas Detection Kits,3644
+Safety > Gas Detection > Gas Detector Accessories,3642
+Safety > Gas Detection > Gas Detectors,3641
+Safety > Gas Detection > Sample & Pump Probes,3645
+Safety > Hand Protection,3663
+Safety > Hand Protection > Glove Clips,3665
+Safety > Hand Protection > Gloves,3664
+Safety > Head Protection,3635
+Safety > Head Protection > Branded Hard Hats,3639
+Safety > Head Protection > Hard Hats,3636
+Safety > Head Protection > Hard Hats Accessories,3637
+Safety > Head Protection > Visors & Visor Holders,3638
+Safety > Hearing Protection,3648
+Safety > Hearing Protection > Earmuff Hygiene Kits,3650
+Safety > Hearing Protection > Earmuffs,3649
+Safety > Hearing Protection > Earplugs,3651
+Safety > Respiratory Protection,3619
+Safety > Respiratory Protection > Accessories,3621
+Safety > Respiratory Protection > Air Purifying Respirator Filters,3625
+Safety > Respiratory Protection > Complete SCBA Kits,3623
+Safety > Respiratory Protection > Cylinders & Valves,3622
+Safety > Respiratory Protection > Disposable Respirators,3626
+Safety > Respiratory Protection > Emergency Escape Apparatus,3627
+Safety > Respiratory Protection > PASS Personal Alert Safety System,3628
+Safety > Respiratory Protection > Respiratory Masks,3624
+Safety > Respiratory Protection > SCBA Facemasks,3629
+Safety > Respiratory Protection > SCBA Self Contained Breathing Apparatus,3620
+Safety > Safety Equipment,3609
+Safety > Safety Equipment > Asbestos Bags,3610
+Safety > Safety Equipment > Barrier Mesh,3613
+Safety > Safety Equipment > Bollards,3618
+Safety > Safety Equipment > Lockouts,3616
+Safety > Safety Equipment > Safety Tools,3615
+Safety > Safety Equipment > Star Pickets & Accessories,3612
+Safety > Safety Equipment > Test Tags,3611
+Safety > Safety Equipment > Voltage Safety Equipment,3614
+Safety > Safety Equipment > Warning Tags,3617
+Safety > Training,3666
+Solar,3564
+Solar > EV Chargers & Accessories,3599
+Solar > Inverters and Batteries,3570
+Solar > Inverters and Batteries > Solar All In One Hybrid & Battery,3578
+Solar > Inverters and Batteries > Solar Battery Accessories,3573
+Solar > Inverters and Batteries > Solar Battery Storage,3572
+Solar > Inverters and Batteries > Solar Hybrid Inverters,3575
+Solar > Inverters and Batteries > Solar Inverter Accessories,3574
+Solar > Inverters and Batteries > Solar Inverter Covers,3577
+Solar > Inverters and Batteries > Solar Inverters,3571
+Solar > Inverters and Batteries > Solar Micro Inverters & Accessories,3576
+Solar > Network Protection Boards,3601
+Solar > Off Grid,3598
+Solar > Portable Power Solutions,3600
+Solar > Solar Installation Accessories,3579
+Solar > Solar Installation Accessories > Combiner Boxes,3596
+Solar > Solar Installation Accessories > Edge Protection,3597
+Solar > Solar Installation Accessories > Solar Accessories,3580
+Solar > Solar Installation Accessories > Solar Accessories > BOS Kits,3588
+Solar > Solar Installation Accessories > Solar Accessories > Dektites,3581
+Solar > Solar Installation Accessories > Solar Accessories > Fuses And Disconnectors,3586
+Solar > Solar Installation Accessories > Solar Accessories > Labels,3585
+Solar > Solar Installation Accessories > Solar Accessories > MC4's,3583
+Solar > Solar Installation Accessories > Solar Accessories > Other,3587
+Solar > Solar Installation Accessories > Solar Accessories > Pre-Assembled MC4 Leads,3589
+Solar > Solar Installation Accessories > Solar Accessories > Solar Cable Ties,3584
+Solar > Solar Installation Accessories > Solar Accessories > Solar Glands,3582
+Solar > Solar Installation Accessories > Solar Breaker Enclosures,3592
+Solar > Solar Installation Accessories > Solar Cable,3594
+Solar > Solar Installation Accessories > Solar Conduit,3595
+Solar > Solar Installation Accessories > Solar DC Breakers,3591
+Solar > Solar Installation Accessories > Solar Isolators,3593
+Solar > Solar Installation Accessories > Solar Tools,3590
+Solar > Solar Panels,3565
+Solar > Solar Racking Systems,3566
+Solar > Solar Racking Systems > Ground Mounting Systems,3568
+Solar > Solar Racking Systems > Individual Components,3567
+Solar > Solar Racking Systems > Solar Racking Kits,3569

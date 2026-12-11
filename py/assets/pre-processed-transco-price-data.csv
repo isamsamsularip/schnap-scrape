@@ -1,0 +1,603 @@
+﻿Code,Item name,WEB SITE PRICE(TIER2),TIER 3(ELECTRICIAN),LIST PRICE (TIER3+35%)
+S1E,Switch 1 Gang 10 Amp Slim Elite,16.7475,16.17,21.8295
+S2E,Switch 2 Gang 10 Amp Slim Elite,28.71,27.72,37.422
+S3E,Switch 3 Gang 10 Amp Slim Elite,39.875,38.5,51.975
+S4E,Switch 4 Gang 10 Amp Slim Elite,51.04,49.28,66.528
+S5E,Switch 5 Gang 10 Amp Slim Elite,60.61,58.52,79.002
+S6E,Switch 6 Gang 10 Amp Slim Elite,71.775,69.3,93.555
+AS1E,Architrave Switch 1 Gang 10 Amp Slim Elite,18.3425,17.71,23.9085
+AS2E,Architrave Switch 2 Gang 10 Amp Slim Elite,27.115,26.18,35.343
+S1WC/SC,Switch 1 Gang Elite Silver Cover,3.828,3.696,4.9896
+S2WC/SC,Switch 2 Gang Elite Silver Cover,3.828,3.696,4.9896
+S3WC/SC,Switch 3 Gang Elite Silver Cover,3.828,3.696,4.9896
+S4WC/SC,Switch 4 Gang Elite Silver Cover,3.828,3.696,4.9896
+S5WC/SC,Switch 5 Gang Elite Silver Cover,3.828,3.696,4.9896
+S6WC/SC,Switch 6 Gang Elite Silver Cover,3.828,3.696,4.9896
+AS1WC/SC,Architrave Switch 1 Gang Elite Silver Cover,3.11025,3.003,4.05405
+AS2WC/SC,Architrave Switch 2 Gang Elite Silver Cover,3.11025,3.003,4.05405
+MB/ASW10W,Mounting Block Architrave Wafer 10mm White,1.914,1.848,2.4948
+MB/ASW20W,Mounting Block Architrave Wafer 20mm White,2.0735,2.002,2.7027
+MFW10,Mounting Flange 10mm Wafer,2.3925,2.31,3.1185
+MFW20,Mounting Flange 20mm Wafer,2.3925,2.31,3.1185
+MFW30,Mounting Flange 30mm Wafer,2.7115,2.618,3.5343
+MFW24B,Mounting Flange Wafer 24mm Black,3.19,3.08,4.158
+MFW30B,Mounting Flange 20mm Wafer Black,3.19,3.08,4.158
+FC3,Fan Controller 3 Speed Rotary 240V 75VA,15.95,15.4,20.79
+LD/PB,"Light Dimmer Push Button Max 350W, LED 150W",37.961,36.652,49.4802
+LD/RT,"Light Dimmer Rotary Max 350W, LED 150W",28.1358,27.1656,36.67356
+P1W,Power Point Single 10 Amp Slim Wafer,5.2954,5.1128,6.90228
+P2W,Power Point Double 10 Amp Slim Wafer,7.19345,6.9454,9.37629
+P2W/USB,Power Point Double 10 Amp With Dual USB Charger,32.6975,31.57,42.6195
+P1DW,Power Point Single Double Pole 10 Amp Wafer,7.975,7.7,10.395
+P2DW,Power Point Double 10 Amp Double Pole Wafer,11.72325,11.319,15.28065
+P1VW,Power Point Single 10 Amp Vertical Wafer,7.1775,6.93,9.3555
+P2VW,Power Point Double Vertical Wafer,9.57,9.24,12.474
+P1XW,Power Point Single Extra Switch Wafer,9.33075,9.009,12.16215
+P2XW,Power Point Double Extra Switch Wafer,12.36125,11.935,16.11225
+P1W15,Power Point Single 15 Amp Slim Wafer,8.37375,8.085,10.91475
+P2W15,Power Point Double 15 Amp Slim Wafer,13.5575,13.09,17.6715
+P1XXW,Power Point Single 2 Extra Switch Wafer,10.60675,10.241,13.82535
+S1W,Switch 1 Gang 10 Amp Slim Wafer,4.54575,4.389,5.92515
+S2W,Switch 2 Gang 10 Amp Slim Wafer,6.30025,6.083,8.21205
+S3W,Switch 3 Gang 10 Amp Slim Wafer,10.3675,10.01,13.5135
+S4W,Switch 4 Gang 10 Amp Wafer,12.52075,12.089,16.32015
+S5W,Switch 5 Gang 10 Amp Slim Wafer,15.26415,14.7378,19.89603
+S6W,Switch 6 Gang 10 Amp Slim Wafer,18.42225,17.787,24.01245
+AS1W,Architrave Switch 1 Gang Wafer,4.466,4.312,5.8212
+AS2W,Architrave Switch 2 Gang Wafer,6.77875,6.545,8.83575
+TVW,TV Coax Socket Wafer,4.785,4.62,6.237
+TVFW,Pay TV Wafer,4.785,4.62,6.237
+TVFPW,Pay TV F-Type Pal Wafer,4.785,4.62,6.237
+RJ1W,RJ45KT & Plate Wafer,7.57625,7.315,9.87525
+SMW,Switch Mech 10 Amp Wafer,3.01455,2.9106,3.92931
+SMW15,Switch Mech 15 Amp Wafer,5.5825,5.39,7.2765
+SMW20,Switch Mech 20 Amp Wafer,8.7725,8.47,11.4345
+SMW35,Switch Mech 35 Amp Wafer,11.9625,11.55,15.5925
+SMDW,Double Pole Switch 10 Amp Wafer,5.104,4.928,6.6528
+IMSW,Intermediate Switch 10 Amp Mec Wafer Range,7.1775,6.93,9.3555
+BBW,Blank Button Mech Wafer White,0.46255,0.4466,0.60291
+TVW/MEC,Free To Air TV Mec Wafer Range,3.9875,3.85,5.1975
+TVFW/MEC,Pay TV Mec Wafer Blue Barrel (Foxtel),3.9875,3.85,5.1975
+S1W/BC,Switch 1 Gang 10 Amp Slim Wafer Body Cover,3.2219,3.1108,4.19958
+S2W/BC,Switch 2 Gang 10 Amp Slim Wafer Body Cover,3.2219,3.1108,4.19958
+S3W/BC,Switch 3 Gang 10 Amp Slim Wafer Body Cover,3.2219,3.1108,4.19958
+S4W/BC,Switch 4 Gang 10 Amp Slim Wafer Body Cover,3.2219,3.1108,4.19958
+S5W/BC,Switch 5 Gang 10 Amp Slim Wafer Body Cover,3.2219,3.1108,4.19958
+S6W/BC,Switch 6 Gang 10 Amp Slim Wafer Body Cover,3.2219,3.1108,4.19958
+AS1W/BC,Architrave Switch 1 Gang Wafer Body Cover,3.2219,3.1108,4.19958
+AS2W/BC,Architrave Switch 3 Gang Wafer Body Cover,3.2219,3.1108,4.19958
+S1WC/B,Switch 1 Gang 10 Amp Slim Wafer Cover Black,2.3925,2.31,3.1185
+P1WC/SC,Power Point Single 10 Amp Powerclip Slim Wafer Cover,3.9875,3.85,5.1975
+P2WC/SC,Power Point Double 10 Amp Slim Wafer Cover,3.9875,3.85,5.1975
+AS1WC/SC,Architrave Switch 1 Gang Wafer Silver Cover,3.9875,3.85,5.1975
+AS2WC/SC,Architrave Switch 2 Gang Wafer Silver Cover,3.9875,3.85,5.1975
+FC3,Fan Controller 3 Speed Rotary 240V 75VA,15.95,15.4,20.79
+LD/PB,"Light Dimmer Push Button Max 350W, LED 150W",37.961,36.652,49.4802
+LD/RT,"Light Dimmer Rotary Max 350W, LED 150W",28.1358,27.1656,36.67356
+S1W/BC,Switch 1 Gang 10 Amp Slim Wafer Body Cover,3.2219,3.1108,4.19958
+S2W/BC,Switch 2 Gang 10 Amp Slim Wafer Body Cover,3.2219,3.1108,4.19958
+S3W/BC,Switch 3 Gang 10 Amp Slim Wafer Body Cover,3.2219,3.1108,4.19958
+S4W/BC,Switch 4 Gang 10 Amp Slim Wafer Body Cover,3.2219,3.1108,4.19958
+P1L,Power Point Single Large Dolly 10 Amp,11.9625,11.55,15.5925
+P2LL,Power Point Double Large Dolly 10 Amp,17.226,16.632,22.4532
+P1XLL,Power Point Single Extra Switch Large Dolly Format,13.5575,13.09,17.6715
+S1L,Large Dolly Switch 1 Gang,9.251,8.932,12.0582
+S2L,Large Dolly Switch 2 Gang,11.803,11.396,15.3846
+S1LL,Switch 1 Gang Large Dolly Large Format,11.484,11.088,14.9688
+S2LL,Switch 2 Gang Large Dolly Large Format,14.1955,13.706,18.5031
+S3LL,Switch 3 Gang Large Dolly Large Format,20.416,19.712,26.6112
+S4LL,Switch 4 Gang Large Dolly Large Format,24.563,23.716,32.0166
+RJ1L,RJ45 Socket With Large One Gang Plate,8.294,8.008,10.8108
+TVL,TV Coax Socket Large,8.294,8.008,10.8108
+TVLL,TV In Large Dolly Plate,10.846,10.472,14.1372
+TVFL,TV T-Type Socket Large,11.165,10.78,14.553
+TVFLL,TV T-Type Socket Large Plate,12.441,12.012,16.2162
+ADPL,Adaptor Clip For Switch Body Large,1.22815,1.1858,1.60083
+SML10,Switch Mech Large Dolly 10 Amp,5.742,5.544,7.4844
+SML32,Switch Mech Large Dolly 32 Amp,17.30575,16.709,22.55715
+SML/LIGHT,Switch Mech Large Dolly 10 Amp Light,9.49025,9.163,12.37005
+SML/HEAT,Switch Mech Large Dolly 10 Amp Heat,9.49025,9.163,12.37005
+SML/FAN,Switch Mech Large Dolly 10 Amp Fan,9.49025,9.163,12.37005
+SML/RANGE,Switch Mech Large Dolly 10 Amp Range,9.49025,9.163,12.37005
+SML32/COOK,Switch Mech Large Dolly 32 Amp Cook,22.09075,21.329,28.79415
+SML32/STOVE,Switch Mech Large Dolly 32 Amp Stove,22.09075,21.329,28.79415
+SML32/OVEN,Switch Mech Large Dolly 32 Amp Oven,22.09075,21.329,28.79415
+S1L/BC,Switch 1 Gang Large Body & Cover,5.742,5.544,7.4844
+S2L/BC,Switch 2 Gang Large Body & Cover,5.742,5.544,7.4844
+S1LL/BC,Switch 1 Gang Large Dolly Body & Cover,7.656,7.392,9.9792
+S2LL/BC,Switch 2 Gang Large Dolly Body & Cover,7.656,7.392,9.9792
+S3LL/BC,Switch 3 Gang Large Dolly Body & Cover,7.656,7.392,9.9792
+S4LL/BC,Switch 4 Gang Large Dolly Body & Cover,7.656,7.392,9.9792
+SBL,Stud Bracket For Large Dolly,4.466,4.312,5.8212
+PBL,Plaster Bracket For Large Dolly,3.828,3.696,4.9896
+FC3,Fan Controller 3 Speed Rotary 240V 75VA,15.95,15.4,20.79
+LD/PB,"Light Dimmer Push Button Max 350W, LED 150W",37.961,36.652,49.4802
+LD/RT,"Light Dimmer Rotary Max 350W, LED 150W",28.1358,27.1656,36.67356
+P2G,Glass Double GPO With Built-In LED Push Button Switch,51.04,49.28,66.528
+P2XG,Glass Double GPO With Built-In LED Push Button Switch With Extra Switch,71.775,69.3,93.555
+P2G/USB,Glass Double GPO With Built-In LED Push Button Switch With USB,78.155,75.46,101.871
+S1G,Glass Single Gang Switch With Built-In LED Push Button,35.8875,34.65,46.7775
+S2G,Glass Two Gang Switch With Built-In LED Push Button,47.85,46.2,62.37
+S3G,Glass Three Gang Switch With Built-In LED Push Button,60.61,58.52,79.002
+S4G        ,Glass Four Gang Switch With Built-In LED Push Button,67.7875,65.45,88.3575
+S5G,Glass Five Gang Switch With Built-In LED Push Button,76.56,73.92,99.792
+S6G,Glass Six Gang Switch With Built-In LED Push Button,87.725,84.7,114.345
+AS1G,Glass Single Gang Architrave Switch With Built-In LED Push Button,23.925,23.1,31.185
+TIG,Glass Single Gang Switch Body And Cover Only,23.925,23.1,31.185
+T2G,Glass Two Gang Switch Body And Cover Only,23.925,23.1,31.185
+T3G,Glass Three Gang Switch Body And Cover Only,23.925,23.1,31.185
+T4G,Glass Four Gang Switch Body And Cover Only,23.925,23.1,31.185
+TVG,Single TV Points With Plates,28.71,27.72,37.422
+RJ1G,Single Data Points With Plates,30.305,29.26,39.501
+TIG,Glass Single Gang Switch Body And Cover Only,23.925,23.1,31.185
+P2G/B             ,Glass Double GPO With Built-In LED Push Button Switch Black,51.04,49.28,66.528
+P2XG,Glass Double GPO With Built-In LED Push Button Switch With Extra Switch Black,71.775,69.3,93.555
+P2G/USB,Glass Double GPO With Built-In LED Push Button Switch With USB Black,78.155,75.46,101.871
+S1G/B              ,Glass Single Gang Switch With Built-In LED Push Button Black,35.8875,34.65,46.7775
+S2G/B                ,Glass Two Gang Switch With Built-In LED Push Button Black,47.85,46.2,62.37
+S3G/B              ,Glass Three Gang Switch With Built-In LED Push Button Black,60.61,58.52,79.002
+S4G/B        ,Glass Four Gang Switch With Built-In LED Push Button Black,67.7875,65.45,88.3575
+S5G/B,Glass Five Gang Switch With Built-In LED Push Button Black,76.56,73.92,99.792
+S6G/B,Glass Six Gang Switch With Built-In LED Push Button Black,87.725,84.7,114.345
+AS1G/B       ,Glass Single Gang Architrave Switch With Built-In LED Push Button Black,31.9,30.8,41.58
+TIG/B,Glass Single Gang Switch Body And Cover Only Black,23.925,23.1,31.185
+T2G/B,Glass Two Gang Switch Body And Cover Only Black,23.925,23.1,31.185
+T3G/B,Glass Three Gang Switch Body And Cover Only Black,23.925,23.1,31.185
+T4G/B,Glass Four Gang Switch Body And Cover Only Black,23.925,23.1,31.185
+FC3,Fan Controller 3 Speed Rotary 240V 75VA,15.95,15.4,20.79
+LD/PB,"Light Dimmer Push Button Max 350W, LED 150W",37.961,36.652,49.4802
+LD/RT,"Light Dimmer Rotary Max 350W, LED 150W",28.1358,27.1656,36.67356
+P1,Power Point Single 10 Amp Powerclip,4.785,4.62,6.237
+P2,Power Point Double 10 Amp Powerclip,5.5825,5.39,7.2765
+P1/15,Power Point Single 15 Amp Powerclip,10.3675,10.01,13.5135
+P1/20,Power Point Single 20 Amp,14.036,13.552,18.2952
+P2/15,Power Point Double 15 Amp Powerclip,11.9625,11.55,15.5925
+P1N,Power Point Single Narrow Powerclip,13.5575,13.09,17.6715
+P2N,Power Point Double Narrow Powerclip,18.3425,17.71,23.9085
+P1X,Power Point Single Extra Switch,9.17125,8.855,11.95425
+P1XX,Power Point Single 2 Extra Switch,12.36125,11.935,16.11225
+P2X,Power Point Double Extra Switch Powerclip,12.52075,12.089,16.32015
+P1V,Single Power Point Vertical,10.3675,10.01,13.5135
+P2V,Double Power Point Vertical,15.631,15.092,20.3742
+P1XV,Single Power Point Vertical With Extra Switch,13.63725,13.167,17.77545
+P2XV,Double Power Point Vertical With Extra Switch,20.416,19.712,26.6112
+P1D,Power Point Single Double Pole 10 Amp,9.251,8.932,12.0582
+P2D,Power Point Double 10 Amp Double Pole,10.527,10.164,13.7214
+P2D/USB,Power Point Double 10 Amp Double Pole With USB,37.4825,36.19,48.8565
+P2D/USB/AC,Power Point Double 10 Amp Double Pole With USB + Type C,42.2675,40.81,55.0935
+P1D15,Power Point Single Double Pole 15 Amp,16.7475,16.17,21.8295
+P2D15,Power Point Double 15 Amp Double Pole,25.201,24.332,32.8482
+P1DD,Single Power Point Double Pole Deep In White,15.1525,14.63,19.7505
+P2DD,Power Point Double 10 Amp Double Pole Deep,24.7225,23.87,32.2245
+P4D,Power Point Quad 10 Amp Double Pole,19.9375,19.25,25.9875
+S1,Switch 1 Gang 10 Amp,3.90775,3.773,5.09355
+S2,Switch 2 Gang 10 Amp,5.8377,5.6364,7.60914
+S3,Switch 3 Gang 10 Amp,9.17125,8.855,11.95425
+S4,Switch 4 Gang 10 Amp,12.04225,11.627,15.69645
+S5,Switch 5 Gang 10 Amp,14.78565,14.2758,19.27233
+S6,Switch 6 Gang 10 Amp,17.36955,16.7706,22.64031
+AS1,Architrave Switch 1 Gang,4.22675,4.081,5.50935
+AS2,Architrave Switch 2 Gang,6.49165,6.2678,8.46153
+AS3,Architrave Switch 3 Gang,9.96875,9.625,12.99375
+AS4,Architrave Switch 4 Gang,14.11575,13.629,18.39915
+S1N,Switch 1 Gang 10 Amp Narrow,4.22675,4.081,5.50935
+SM,Switch Mech 10 Amp,2.75935,2.6642,3.59667
+SM15,Switch Mech 15 Amp,5.31135,5.1282,6.92307
+SM20,Switch Mech 20 Amp,8.53325,8.239,11.12265
+SM35,Switch Mech 35 Amp,11.56375,11.165,15.07275
+SMD,Double Pole Switch 10 Amp,6.30025,6.083,8.21205
+SMD20,Double Pole Switch 20 Amp,11.9625,11.55,15.5925
+IMS,Intermediate Switch 10 Amp Mec,4.785,4.62,6.237
+IMS15,Intermediate Switch 15 Amp Mec,7.1775,6.93,9.3555
+IMS20,Intermediate Switch 20 Amp Mec,9.57,9.24,12.474
+S1BC,Switch 1 Gang Body Cover,3.01455,2.9106,3.92931
+S2BC,Switch 2 Gang Body Cover,3.01455,2.9106,3.92931
+S3BC,Switch 3 Gang Body Cover,3.01455,2.9106,3.92931
+S4BC,Switch 4 Gang Body Cover,3.01455,2.9106,3.92931
+S5BC,Switch 5 Gang Body Cover,3.01455,2.9106,3.92931
+S6BC,Switch 6 Gang Body Cover,3.01455,2.9106,3.92931
+AS1BC,Architrave Switch 1 Gang Body Cover,2.95075,2.849,3.84615
+AS2BC,Architrave Switch 2 Gang Body Cover,2.95075,2.849,3.84615
+AS3BC,Architrave Switch 3 Gang Body Cover,2.95075,2.849,3.84615
+AS4BC,Architrave Switch 4 Gang Body Cover,2.95075,2.849,3.84615
+S1C/B,Switch 1 Gang Cover Black,2.3925,2.31,3.1185
+AS1C/B,Architrave Switch 1 Gang Cover Black,2.3925,2.31,3.1185
+P1DC/SC,Power Point Single Double Pole Cover Satin Chrome,4.54575,4.389,5.92515
+P2DC/SC,Power Point Double Double Pole Cover Satin Chrome,4.54575,4.389,5.92515
+P1C/SC,Power Point Single Cover Silver,4.54575,4.389,5.92515
+P2C/B,Power Point Double Cover Black,2.3925,2.31,3.1185
+P4DC/SC,Quad Power Point Cover Silver,5.5825,5.39,7.2765
+FC3,Fan Controller 3 Speed Rotary 240V 75VA,15.95,15.4,20.79
+LD/PB,"Light Dimmer Push Button Max 350W, LED 150W",37.961,36.652,49.4802
+LD/RT,"Light Dimmer Rotary Max 350W, LED 150W",28.1358,27.1656,36.67356
+P1WP,Power Point Single 10 Amp Weatherproof,10.3675,10.01,13.5135
+P1WP/S,Power Point Single 10 Amp Weatherproof,9.889,9.548,12.8898
+P1WP/15,Power Point Single 15 Amp Weatherproof,13.2385,12.782,17.2557
+P2WP,Power Point Double Weatherproof 10 Amp,13.5575,13.09,17.6715
+P2WP/15,Power Point Double Weatherproof 15 Amp,15.87025,15.323,20.68605
+P2WS/15,Power Point Double Weatherproof 15 Amp Slim,47.0525,45.43,61.3305
+S1WP,Switch 1 Gang 10 Amp Weatherproof,10.92575,10.549,14.24115
+S2WP,Switch 2 Gang 10 Amp Weatherproof,14.27525,13.783,18.60705
+S4WP,Switch 4 Gang Weatherproof 10 Amp,23.36675,22.561,30.45735
+P2WS,IP65 Neon Indicated Double GPO With Lid,32.6975,31.57,42.6195
+P2DWS,IP65 Double Pole Neon Indicated Double GPO With Lid,40.6725,39.27,53.0145
+P2DWSO,IP65 Double Pole Neon Indicated Double GPO,39.0775,37.73,50.9355
+TSBWIRED,Temporary Switchboard 8 Outlet (No Stand),717.75,693,935.55
+TSB1,Temporary Switchboard With Stand 8 Outlet,877.25,847,1143.45
+TSB3,Temporary Switchboard With Stand Three Phase,1196.25,1155,1559.25
+TSB-STAND,Temporary Site Board Stand,231.275,223.3,301.455
+TSBBOX,Temporary Site Board Box,255.2,246.4,332.64
+TSBPANEL,Insulation Panel,63.8,61.6,83.16
+SSF1.5,Surface Socket Transfast Fast Wiring 1.5mm2,3.9875,3.85,5.1975
+SSF2.5,Surface Socket Transfast Fast Wiring 2.5mm2,3.9875,3.85,5.1975
+CT2.5,Transfast Cable Tap 2.5mm,3.9875,3.85,5.1975
+PPO10T,IP53 RCBO Portable Power Outlet 10 Amp 30mA Transco,95.7,92.4,124.74
+PPO15T,IP53 RCBO Portable Power Outlet 15 Amp 30mA Transco,111.65,107.8,145.53
+PPOPUSB,IP65/54 RCBO Portable Power Outlet 10 Amp 30mA With USB Charger Transco,114.84,110.88,149.688
+PPOPUSB15,IP65/54 RCBO Portable Power Outlet 15 Amp 30mA With USB Charger Transco,133.98,129.36,174.636
+AL7,Active Link 7 Hole,4.38625,4.235,5.71725
+AL10,Active Link 10 Hole,6.14075,5.929,8.00415
+AL11,Active Link 11 Hole 35mm 165 Amp,9.57,9.24,12.474
+AL14,Active Link 14 Hole,6.77875,6.545,8.83575
+AL18,Active Link 18 Hole,8.7725,8.47,11.4345
+NL7,Neutral Link 7 Hole,4.38625,4.235,5.71725
+NL10,Neutral Link 10 Hole,6.14075,5.929,8.00415
+NL11,Neutral Link 11 Hole 35mm 165 Amp,9.57,9.24,12.474
+NL14,Neutral Link 14 Hole,6.77875,6.545,8.83575
+NL18,Neutral Link 18 Hole,8.7725,8.47,11.4345
+ML165/13,Meter Link Active 165A 13 Hole 50mm Cable,14.75375,14.245,19.23075
+ML165/7,Meter Link Active 165A 7 Hole 50mm Cable,12.76,12.32,16.632
+ML350/13,Meter Link 350A Active 13 Hole 120mm Cable,18.3425,17.71,23.9085
+ML350/7,Meter Link 350A Active 7 Hole 120mm Cable,13.5575,13.09,17.6715
+SF/F80,Service Fuse Front Entry With Fuse 80A,8.932,8.624,11.6424
+SF/B80,Service Fuse Back Entry With Fuse 80A,8.932,8.624,11.6424
+SF/F,Service Fuse Front Entry With Fuse 100A,8.932,8.624,11.6424
+SF/B,Service Fuse Back Entry With Fuse 100A,8.932,8.624,11.6424
+FUSE80,Fuse Link 80A 500V,2.871,2.772,3.7422
+FUSE100,Fuse Link 100A 500V,2.871,2.772,3.7422
+RCD/NL3,RCD 3 Hole Neutral Link,4.22675,4.081,5.50935
+EC12,Earth Clip 12mm,1.4993,1.4476,1.95426
+EC20,Earth Clamp 20mm,2.2649,2.1868,2.95218
+EL03,Extension Lead 3m,5.69415,5.4978,7.42203
+EL05,Extension Lead 5m,8.11855,7.8386,10.58211
+EL10,Extension Lead 10m,14.3231,13.8292,18.66942
+ELH10/15A,Caravan 10m 15A Extension Lead,39.875,38.5,51.975
+FP2,Flex And Plug 2 Pin 2 Core 1m,2.639725,2.5487,3.440745
+FP2H,Flex And Plug 2 Pin 2 Core 2m Orange,5.18375,5.005,6.75675
+FP3,Flex And Plug 3 Pin 3 Core 1m,4.38625,4.235,5.71725
+FP3H,Flex And Plug 3 Pin 3 Core 2m Orange,5.66225,5.467,7.38045
+WL,Working Lead 3 Pin 2m,4.70525,4.543,6.13305
+PB4,Powerboard 4 Outlet,6.699,6.468,8.7318
+PB4SP,Powerboard 4 Outlet With Surge Protection,10.3675,10.01,13.5135
+PB6,Powerboard 6 Outlet,9.251,8.932,12.0582
+PB6SP,Powerboard 6 Outlet With Surge Protection,13.079,12.628,17.0478
+EP,Extension Plug 3 Pin 10A,3.01455,2.9106,3.92931
+EP15,Extension Plug 3 Pin 15A,3.90775,3.773,5.09355
+EP/R,Extension Plug 3 Pin 10A Round Earth,10.98955,10.6106,14.32431
+EPT,32V 2 Pin Polarised Plug,10.98955,10.6106,14.32431
+EP4,4 Pin 500V Extension Plug,12.7281,12.2892,16.59042
+SEP,Side Entry Plug White Clear,3.4771,3.3572,4.53222
+SEP/W,Side Entry Plug White,3.4771,3.3572,4.53222
+SEP/B,Side Entry Plug Black Clear,3.4771,3.3572,4.53222
+ES,Extension Socket 10A,3.5409,3.4188,4.61538
+ES15,Extension Socket 15A,4.38625,4.235,5.71725
+PS,Pendant Socket 10A,21.5325,20.79,28.0665
+PS15,Pendant Socket 15A,24.7225,23.87,32.2245
+SS,Surface Socket,1.35575,1.309,1.76715
+SS/R,Surface Socket Round Earth,4.86475,4.697,6.34095
+SSF,Surface Socket Flush,4.5617,4.4044,5.94594
+SSF/R,Surface Socket Flush Round Earth,7.25725,7.007,9.45945
+SSD,Surface Socket Double,4.466,4.312,5.8212
+SSP,Surface Socket Polarised,7.018,6.776,9.1476
+BH,BC Lamp Holder Socket With Skirt And Base Plate,2.7434,2.6488,3.57588
+BHL,Large BC Lamp Holder Socket With Skirt And Base Plate,3.58875,3.465,4.67775
+BHP,Batten Holder W/Plug,2.79125,2.695,3.63825
+CR,Ceiling Rose,3.42925,3.311,4.46985
+C1P6,Circuit Breaker 1 Pole 6A 10KA,3.26975,3.157,4.26195
+C1P10,Circuit Breaker 1 Pole 10A 10KA,3.26975,3.157,4.26195
+C1P16,Circuit Breaker 1 Pole 16A 10KA,3.26975,3.157,4.26195
+C1P20,Circuit Breaker 1 Pole 20A 10KA,3.26975,3.157,4.26195
+C1P25,Circuit Breaker 1 Pole 25A 10KA,3.26975,3.157,4.26195
+C1P32,Circuit Breaker 1 Pole 32A 10KA,3.26975,3.157,4.26195
+C1P40,Circuit Breaker 1 Pole 40A 10KA,3.26975,3.157,4.26195
+C1P50,Circuit Breaker 1 Pole 50A 10KA,3.26975,3.157,4.26195
+C1P63,Circuit Breaker 1 Pole 63A 10KA,3.26975,3.157,4.26195
+C2P10,Circuit Breaker 2 Pole 10A 10KA,8.7725,8.47,11.4345
+C2P16,Circuit Breaker 2 Pole 16A 10KA,8.7725,8.47,11.4345
+C2P20,Circuit Breaker 2 Pole 20A 10KA,8.7725,8.47,11.4345
+C2P25,Circuit Breaker 2 Pole 25A 10KA,8.7725,8.47,11.4345
+C2P32,Circuit Breaker 2 Pole 32A 10KA,8.7725,8.47,11.4345
+C2P40,Circuit Breaker 2 Pole 40A 10KA,8.7725,8.47,11.4345
+C2P50,Circuit Breaker 2 Pole 50A 10KA,8.7725,8.47,11.4345
+C2P63,Circuit Breaker 2 Pole 63A 10KA,8.7725,8.47,11.4345
+C3P10,Circuit Breaker 3 Pole 10A 10KA,15.1525,14.63,19.7505
+C3P16,Circuit Breaker 3 Pole 16A 10KA,15.1525,14.63,19.7505
+C3P20,Circuit Breaker 3 Pole 20A 10KA,15.1525,14.63,19.7505
+C3P25,Circuit Breaker 3 Pole 25A 10KA,15.1525,14.63,19.7505
+C3P32,Circuit Breaker 3 Pole 32A 10KA,15.1525,14.63,19.7505
+C3P40,Circuit Breaker 3 Pole 40A 10KA,15.1525,14.63,19.7505
+C3P50,Circuit Breaker 3 Pole 50A 10KA,15.1525,14.63,19.7505
+C3P63,Circuit Breaker 3 Pole 63A 10KA,15.1525,14.63,19.7505
+MS1P63SM,Main Switch 1 Pole 63A Surface Mount,14.355,13.86,18.711
+MS1P80SM,Main Switch 1 Pole 80A Surface Mount,14.355,13.86,18.711
+MS1P100SM,Main Switch 1 Pole 100A Surface Mount,19.9375,19.25,25.9875
+MS3P63SM,Main Switch 3 Pole 63A Surface Mount,39.0775,37.73,50.9355
+MS3P80SM,Main Switch 3 Pole 80A Surface Mount,39.0775,37.73,50.9355
+MS3P100SM,Main Switch 3 Pole 100A Surface Mount,43.8625,42.35,57.1725
+RCD2P40,RCD 2 Pole 40A 30mA,20.735,20.02,27.027
+RCD2P63,RCD 2 Pole 63A 30mA,22.33,21.56,29.106
+RCD4P40,RCD 4 Pole 40A 30mA,26.3175,25.41,34.3035
+RCD4P63,RCD 4 Pole 63A 30mA,28.71,27.72,37.422
+RCDMCB16E,RCD/MCB Combination 16A New,17.545,16.94,22.869
+RCDMCB10S,RCD/MCB Combination 10A 3KA Single Module,13.5575,13.09,17.6715
+RCDMCB16S,RCD/MCB Combination 16A 3KA Single Module,13.5575,13.09,17.6715
+RCDMCB20S,RCD/MCB Combination 20A 3KA Single Module,13.5575,13.09,17.6715
+RCBO10F,RCD/MCB Combination 10A 4.5KA Single Module,22.33,21.56,29.106
+RCBO16F,RCD/MCB Combination 16A 4.5KA Single Module,22.33,21.56,29.106
+RCBO20F,RCD/MCB Combination 20A 4.5KA Single Module,22.33,21.56,29.106
+RCBO25F,RCD/MCB Combination 25A 4.5KA Single Module,27.115,26.18,35.343
+RCBO32F,RCD/MCB Combination 32A 4.5KA Single Module,27.115,26.18,35.343
+SP275,Surge Protector,31.1025,30.03,40.5405
+CC16,Corrugated Conduit 16mm X 50m,25.52,24.64,33.264
+CC20,Corrugated Conduit 20mm X 50m,35.09,33.88,45.738
+CC20/25,Corrugated Conduit 20mm X 25m,17.545,16.94,22.869
+CC25,Corrugated Conduit 25mm X 50m,52.635,50.82,68.607
+CC25,Corrugated Conduit 25mm X 25m,27.115,26.18,35.343
+CC32,Corrugated Conduit 32mm X 30m,47.85,46.2,62.37
+CC40,Corrugated Conduit 40mm X 15m,35.09,33.88,45.738
+CC50,Corrugated Conduit 50mm X 10m,31.9,30.8,41.58
+CC20H,Corrugated Conduit 20mm X 50m Heavy Duty,47.85,46.2,62.37
+CC25H,Corrugated Conduit 25mm X 50m Heavy Duty,82.94,80.08,108.108
+CC32H,Corrugated Conduit 32mm X 30m Heavy Duty,70.18,67.76,91.476
+CC40H,Corrugated Conduit 40mm X 15m Heavy Duty,44.66,43.12,58.212
+CC50H,Corrugated Conduit 50mm X 10m Heavy Duty,41.47,40.04,54.054
+CP20,Coupling 20mm,0.27115,0.2618,0.35343
+CP25,Coupling 25mm,0.33495,0.3234,0.43659
+CP32,Coupling 32mm,0.62205,0.6006,0.81081
+CP40,Coupling 40mm,0.87725,0.847,1.14345
+CP50,Coupling 50mm,1.3079,1.2628,1.70478
+ADP20,Plain-Screwed Adaptor 20mm,0.33495,0.3234,0.43659
+ADP25,Plain-Screwed Adaptor 25mm,0.46255,0.4466,0.60291
+ADP32,Plain-Screwed Adaptor 32mm,0.65395,0.6314,0.85239
+ADP40,Plain-Screwed Adaptor 40mm,0.9889,0.9548,1.28898
+RD2016,Reducer 20-16mm,0.319,0.308,0.4158
+RD2520,Reducer 25-20mm,0.4785,0.462,0.6237
+RD3225,Reducer 32-25mm,0.71775,0.693,0.93555
+RD4032,Reducer 40-32mm,1.03675,1.001,1.35135
+RD5040,Reducer 50-40mm,1.35575,1.309,1.76715
+SG20,Straight Gland 20mm,0.52635,0.5082,0.68607
+SG25,Straight Gland 25mm,0.7656,0.7392,0.99792
+JB1-20,Junction Box 1 Way 20mm Deep,1.48335,1.4322,1.93347
+JB2-20,Junction Box 2 Way 20mm Deep,1.48335,1.4322,1.93347
+JB3-20,Junction Box 3 Way 20mm Deep,1.48335,1.4322,1.93347
+JB4-20,Junction Box 4 Way 20mm Deep,1.48335,1.4322,1.93347
+JB1-20S,Junction Box 1 Way 20mm Shallow,1.2441,1.2012,1.62162
+JB2-20S,Junction Box 2 Way 20mm Shallow,1.2441,1.2012,1.62162
+JB3-20S,Junction Box 3 Way 20mm Shallow,1.2441,1.2012,1.62162
+JB4-20S,Junction Box 4 Way 20mm Shallow,1.2441,1.2012,1.62162
+JB1-25,Junction Box 1 Way 25mm Deep,1.57905,1.5246,2.05821
+JB2-25,Junction Box 2 Way 25mm Deep,1.57905,1.5246,2.05821
+JB3-25,Junction Box 3 Way 25mm Deep,1.57905,1.5246,2.05821
+JB4-25,Junction Box 4 Way 25mm Deep,1.57905,1.5246,2.05821
+JB1-25S,Junction Box 1 Way 25mm Shallow,1.32385,1.2782,1.72557
+JB2-25S,Junction Box 2 Way 25mm Shallow,1.32385,1.2782,1.72557
+JB3-25S,Junction Box 3 Way 25mm Shallow,1.32385,1.2782,1.72557
+JB4-25S,Junction Box 4 Way 25mm Shallow,1.32385,1.2782,1.72557
+JBCUP,Junction Box Cup,0.39875,0.385,0.51975
+CL20,Conduit Locator 20mm,0.43065,0.4158,0.56133
+CL25,Conduit Locator 25mm,0.5104,0.4928,0.66528
+IT20,Inspection Tee 20mm,0.88044,0.85008,1.147608
+IT25,Inspection Tee 25mm,1.2122,1.1704,1.58004
+IT32,Inspection Tee 32mm,1.32066,1.27512,1.721412
+ELB20,Elbow 20mm,0.39875,0.385,0.51975
+ELB25,Elbow 25mm,0.59015,0.5698,0.76923
+IELB20,Inspection Elbow 20mm,0.55825,0.539,0.72765
+IELB25,Inspection Elbow 25mm,0.78155,0.7546,1.01871
+BEND20,Bend 20mm,0.52635,0.5082,0.68607
+BEND25,Bend 25mm,0.6699,0.6468,0.87318
+BEND32,Bend 32mm,1.5631,1.5092,2.03742
+BEND40,Bend 40mm,2.63175,2.541,3.43035
+BEND50,Bend 50mm,3.9875,3.85,5.1975
+SB20,Sweep Bend Grey 20mm,0.697015,0.67298,0.908523
+SB25,Sweep Bend Grey 25mm,2.3606,2.2792,3.07692
+SB32,Sweep Bend Grey 32mm,3.7961,3.6652,4.94802
+SB40,Sweep Bend Grey 40mm,6.6033,6.3756,8.60706
+SB50,Sweep Bend Grey 50mm,9.5381,9.2092,12.43242
+SB20H,Sweep Bend Orange Heavy Duty 20mm,1.4036,1.3552,1.82952
+SB25H,Sweep Bend Orange Heavy Duty 25mm,2.9667,2.8644,3.86694
+SB32H,Sweep Bend Orange Heavy Duty 32mm,5.50275,5.313,7.17255
+SB40H,Sweep Bend Orange Heavy Duty 40mm,7.89525,7.623,10.29105
+SB50H,Sweep Bend Orange Heavy Duty 50mm,12.0582,11.6424,15.71724
+SB63H,Sweep Bend Orange Heavy Duty 20mm,16.95485,16.3702,22.09977
+SB80H,Sweep Bend Orange Heavy Duty 20mm,32.6975,31.57,42.6195
+SB100H,Sweep Bend Orange Heavy Duty 20mm,47.0525,45.43,61.3305
+SB20COM,Sweep Bend Communication 20mm,1.35575,1.309,1.76715
+SB25COM,Sweep Bend Communication 20mm,2.15325,2.079,2.80665
+SB32COM,Sweep Bend Communication 20mm,5.66225,5.467,7.38045
+SB40COM,Sweep Bend Communication 20mm,7.57625,7.315,9.87525
+SB50COM,Sweep Bend Communication 20mm,10.44725,10.087,13.61745
+HS16,Half Saddle 16mm,1.4355,1.386,1.8711
+HS20,Half Saddle 20mm,0.1595,0.154,0.2079
+HS20SS,SUS304 Grade Half Saddle 20mm Stainless Steel,0.4785,0.462,0.6237
+HS25,Half Saddle 25mm,0.2233,0.2156,0.29106
+HS25SS,SUS304 Grade Half Saddle 25mm Stainless Steel,0.638,0.616,0.8316
+HS32,Half Saddle 32mm,0.4466,0.4312,0.58212
+HS40,Half Saddle 40mm,0.7018,0.6776,0.91476
+HS50,Half Saddle 50mm,0.87725,0.847,1.14345
+ER12,12mm Extension Ring,0.638,0.616,0.8316
+ER25,25mm Extension Ring,1.03675,1.001,1.35135
+ENC01,Enclosure 1 Way,1.83425,1.771,2.39085
+ENC02,Enclosure 2 Way,2.63175,2.541,3.43035
+ENC04,Enclosure 4 Way,4.54575,4.389,5.92515
+ENC06,Enclosure 6 Way,5.742,5.544,7.4844
+ENC08,Enclosure 8 Way,6.61925,6.391,8.62785
+ENC12,Enclosure 12 Pole,13.63725,13.167,17.77545
+ENC01H,Enclosure 1 Way Hager,3.90775,3.773,5.09355
+ENC02H,Enclosure 2 Way Hager,5.82175,5.621,7.58835
+ENC04H,Enclosure 4 Way Hager,7.41675,7.161,9.66735
+SB04,Switch Board 4 Pole,14.1955,13.706,18.5031
+SB06,Switch Board 6 Pole,15.312,14.784,19.9584
+SB08,Switch Board 8 Pole,19.778,19.096,25.7796
+SB10,Switch Board 10 Pole Neutral/Earth Link,24.882,24.024,32.4324
+SB12,Switch Board 12 Pole Neutral/Earth Link,29.667,28.644,38.6694
+SB18,Switch Board 18 Pole Neutral/Earth Link,47.531,45.892,61.9542
+SB24,Switch Board 24 Way Neutral/Earth Link,61.886,59.752,80.6652
+SB36,Switch Board 36 Pole Surface Mount,77.836,75.152,101.4552
+SB08F,Switch Board 8 Pole Flush,22.968,22.176,29.9376
+SB12F,Switch Board 12 Pole Flush,31.581,30.492,41.1642
+SB18F,Switch Board 18 Pole Flush,54.549,52.668,71.1018
+SB24F,Switch Board 24 Pole Flush,64.757,62.524,84.4074
+SB36F,Switch Board 36 Pole Flush,89.639,86.548,116.8398
+SB04WP,Switch Board 4 Pole Weatherproof IP55,20.097,19.404,26.1954
+SB06WP,Switch Board 6 Pole Weatherproof IP55,25.839,24.948,33.6798
+SB12WP,Weatherproof Sub Board 12 Pole IP55,37.642,36.344,49.0644
+SB04IP,Switch Board 4 Pole Weatherproof IP66 With Neon Indicator,20.097,19.404,26.1954
+SB08IP,Switch Board 8 Pole Weatherproof IP66 With Neon Indicator,27.434,26.488,35.7588
+CTR75,Cable Tray 2250x75,11.9625,11.55,15.5925
+CTR100,Cable Tray 2250x100,15.1525,14.63,19.7505
+CTR150,Cable Tray 2250x150,21.5325,20.79,28.0665
+CTR200,Cable Tray 2250x200,27.9125,26.95,36.3825
+CTR300,Cable Tray 2250x300,39.0775,37.73,50.9355
+CTR450,Cable Tray 2250x450,52.635,50.82,68.607
+CT160B,Cable Tie 160mm 100pc Black,2.53605,2.4486,3.30561
+CT200B,Cable Tie 200mm 100pc Black,3.42925,3.311,4.46985
+CT250B,Cable Tie 250mm 100pc Black,4.0513,3.9116,5.28066
+CT300B,Cable Tie 300mm 100pc Black,4.76905,4.6046,6.21621
+CT390B,Cable Tie 390mm 100pc Black,6.8585,6.622,8.9397
+CT540B,Cable Tie 540mm 100pc Black,13.63725,13.167,17.77545
+CT200B1K,Cable Tie 200mm 1000pc Black,32.6975,31.57,42.6195
+CT250B1K,Cable Tie 250mm 1000pc Black,39.0775,37.73,50.9355
+CT300B1K,Cable Tie 300mm 1000pc Black,43.8625,42.35,57.1725
+WP630/500,Wall Plug 630 Mm 500pc Red,25.52,24.64,33.264
+WP730/500,Wall Plug 730 Mm 500pc Green,18.821,18.172,24.5322
+ADP100,IP66 Single Adaptable Box 100x100x95mm,12.76,12.32,16.632
+ADP200,IP66 Double Adaptable Box 100x200x95mm,19.778,19.096,25.7796
+ADP77,IP44 Single Adaptable Box 77x77x54mm,4.13105,3.9886,5.38461
+ADP108,IP44 Single Adaptable Box 108x108x76mm,7.25725,7.007,9.45945
+ADP208,IP44 Single Adaptable Box 211x108x81mm,13.63725,13.167,17.77545
+JB,Junction Box Large With Connector,2.552,2.464,3.3264
+JBM,Junction Box Medium With Connector,2.233,2.156,2.9106
+JBS,Junction Box Small With 3 Way Terminal,1.4674,1.4168,1.91268
+CN1T,Single Screw Connector 100pc,16.7475,16.17,21.8295
+CN2T,Double Screw Connectors 50pc,13.5575,13.09,17.6715
+CN216,16mm Double Screw Connector,2.552,2.464,3.3264
+CN235,35mm Double Screw Connector,3.11025,3.003,4.05405
+TM350,Terminal Block 3 X 50A,19.9375,19.25,25.9875
+MB,Mounting Block Deep,1.83425,1.771,2.39085
+MB/AS,Mounting Block Architrave,1.914,1.848,2.4948
+MB/WP,Weatherproof Mounting Block,5.104,4.928,6.6528
+MF/P2DWS,Mounting Flange 13mm To Suit P2DWP,5.742,5.544,7.4844
+MF16,Mounting Flange 16mm,1.914,1.848,2.4948
+MF20,Mounting Flange 20mm,2.0735,2.002,2.7027
+MB/ASW10W,Mounting Block Architrave Wafer 10mm White,1.7545,1.694,2.2869
+MB/ASW20W,Mounting Block Architrave Wafer 20mm White,1.7545,1.694,2.2869
+MFW10,Mounting Flange 10mm Wafer,2.3925,2.31,3.1185
+MFW20,Mounting Flange 20mm Wafer,2.871,2.772,3.7422
+MFW30,Mounting Flange 30mm Wafer,3.19,3.08,4.158
+MFW24B,Mounting Flange Wafer 24mm Black,3.19,3.08,4.158
+MFW30B,Mounting Flange 20mm Wafer Black,3.19,3.08,4.158
+MF13C,Mounting Flange 13mm For Outlet/Inlet Caravan,5.104,4.928,6.6528
+MF20C,Mounting Flange 20mm For Outlet/Inlet,5.104,4.928,6.6528
+PB,Plaster Bracket Behind Plate,0.7018,0.6776,0.91476
+PC,Plaster Clip,0.27115,0.2618,0.35343
+SB,Stud Bracket,0.6699,0.6468,0.87318
+FB,Flat Mounting Bracket,0.7018,0.6776,0.91476
+SBL,Stud Bracket For Large Dolly,4.466,4.312,5.8212
+PBL,Plaster Bracket For Large Dolly,3.828,3.696,4.9896
+NBH,Nail Bracket Horizontal,0.7018,0.6776,0.91476
+NBV,Nail Bracket Vertical,0.7018,0.6776,0.91476
+WBP,Wall Box Plastic,1.35575,1.309,1.76715
+WBM,Wall Box Metal,2.63175,2.541,3.43035
+ISH,Insulting Shroud,1.10055,1.0626,1.43451
+WENC,Transco Weatherproof Enclosure And Clear Lid,9.49025,9.163,12.37005
+AVR,Anti Vibration Rubber Base For Air Conditioner,19.9375,19.25,25.9875
+SSS,Sunset Switch 15A,42.2675,40.81,55.0935
+TAPE/BK,Insulation Tape Black 10pcs,11.9625,11.55,15.5925
+TAPE/MIX,Insulation Tape Rainbow 10pcs,11.9625,11.55,15.5925
+ITOOL,RJ45 Itool,31.9,30.8,41.58
+RJ45SKT,RJ45 Cat5 Socket And Clip (Std),2.95075,2.849,3.84615
+RJ45SKTC6,RJ45 Socket & Clip For Cate 6,3.509,3.388,4.5738
+RJ45P,RJ45 Plug 8P8C,7.89525,7.623,10.29105
+RJ45PC6,RJ45 Plug For Cate 6,0.957,0.924,1.2474
+CNN1,Telephone Connectors 1 Pin,11.165,10.78,14.553
+CNN2,Telephone Connectors 2 Pin 100 Per/Bag,14.355,13.86,18.711
+CNN3,Telephone Connectors 3 Pin 100 Per/Bag,14.355,13.86,18.711
+RJ/ADP,Adaptor Clip For RJ45 Switch Body,0.2871,0.2772,0.37422
+RJ/ADPW,Adaptor Clip For RJ45 Switch Body Wafer,0.2871,0.2772,0.37422
+JF11,Jumperable Backmount Frame 11 Way,28.71,27.72,37.422
+JF11C,Jumperable Backmount Frame 11 Way Cover,44.66,43.12,58.212
+JF27,Jumperable Backmount Frame 27 Way,38.28,36.96,49.896
+JF27C,Jumperable Backmount Frame 27 Way Cover,47.85,46.2,62.37
+DB3,Distribution Box 3 Way,14.355,13.86,18.711
+DB5,Distribution Box 5 Way,22.33,21.56,29.106
+FDB100,"Flexible Duct Bare 4"" 100mm 6m",11.9625,11.55,15.5925
+FDB125,"Flexible Duct Bare 5"" 125mm 6m",14.1955,13.706,18.5031
+FDB150,"Flexible Duct Bare 6"" 150mm 6m",18.3425,17.71,23.9085
+FDB200,"Flexible Duct Bare 8"" 200mm 6m",23.1275,22.33,30.1455
+FDB250,"Flexible Duct Bare 8"" 250mm 6m",30.305,29.26,39.501
+IL10,Socket Inlet 10A,26.796,25.872,34.9272
+IL15,Inlet Socket 15A,23.1275,22.33,30.1455
+OL10,Socket Outlet 10A,23.1275,22.33,30.1455
+OL15,Socket Outlet 15A,29.5075,28.49,38.4615
+OLDC,Cigarette Lighter Socket 12V,8.7725,8.47,11.4345
+OLDC/USB,Dual USB Socket,23.925,23.1,31.185
+TVO,Coaxial TV Socket For Caravan,10.3675,10.01,13.5135
+TVFO,Coaxial TV Pal To F Socket For Caravan,10.3675,10.01,13.5135
+IL10/B,Socket Inlet 10A Black,26.796,25.872,34.9272
+IL15/B,Inlet Socket 15A Black,23.1275,22.33,30.1455
+OL10/B,Socket Outlet 10A Black,23.1275,22.33,30.1455
+OL15/B,Socket Outlet 15A Black,29.5075,28.49,38.4615
+OLDC/B,Cigarette Lighter Socket 12V Black,8.7725,8.47,11.4345
+OLDC/USB/B,Dual USB Socket Black,23.925,23.1,31.185
+TVO/B,Coaxial TV Socket For Caravan Black,10.3675,10.01,13.5135
+TVFO/B,Coaxial TV Pal To F Socket For Caravan Black,10.3675,10.01,13.5135
+66P310,IP66 Plug 3 Pin 10A,13.5575,13.09,17.6715
+66P315,IP66 Plug 3 Pin 15A,15.631,15.092,20.3742
+66P320,IP66 Plug 3 Pin 20A,19.9375,19.25,25.9875
+66P410,IP66 Plug 4 Pin 10A,20.735,20.02,27.027
+66P420,IP66 Plug 4 Pin 20A,23.925,23.1,31.185
+66P432,IP66 Plug 4 Pin 32A,28.71,27.72,37.422
+66P440,IP66 Plug 4 Pin 40 Amp,31.9,30.8,41.58
+66P450,IP66 Plug 4 Pin 50 Amp,35.09,33.88,45.738
+66P510,IP66 Plug 5 Pin 10A,22.40975,21.637,29.20995
+66P520,IP66 Plug 5 Pin 20A,24.96175,24.101,32.53635
+66P532,IP66 Plug 5 Pin 32A,29.74675,28.721,38.77335
+66P540,IP66 Plug 5 Pin 40A,33.9416,32.7712,44.24112
+66P550,IP66 Plug 5 Pin 50A,39.2689,37.9148,51.18498
+66S110,Isolation Switch 1 Pole 10A IP66,25.91875,25.025,33.78375
+66S115,Isolation Switch 1 Pole 15A IP66,27.83275,26.873,36.27855
+66S120,Isolation Switch 1 Pole 20A IP66,29.74675,28.721,38.77335
+66S135,Isolation Switch 1 Pole 35A IP66,32.6975,31.57,42.6195
+66S150,Isolation Switch 1 Pole 50A IP66,35.8875,34.65,46.7775
+66S310,Isolation Switch 3 Pole 10A IP66,31.9,30.8,41.58
+66S315,Isolation Switch 3 Pole 15A IP66,35.409,34.188,46.1538
+66S320,Isolation Switch 3 Pole 20A IP66,37.004,35.728,48.2328
+66S332,Isolation Switch 3 Pole 32A IP66,38.599,37.268,50.3118
+66S340,Isolation Switch 3 Pole 40A IP66,41.789,40.348,54.4698
+66S350,Isolation Switch 3 Pole 50A IP66,44.979,43.428,58.6278
+66SO310,Three Phase Outlet Socket 3 Pin 10A IP66,26.3175,25.41,34.3035
+66SO315,Three Phase Outlet Socket 3 Pin 15A IP66,27.9125,26.95,36.3825
+66SO320,Three Phase Outlet Socket 3 Pin 20A IP66,29.5075,28.49,38.4615
+66SO410,Three Phase Outlet Socket 4 Pin 10A IP66,29.5075,28.49,38.4615
+66SO420,Three Phase Outlet Socket 4 Pin 20A IP66,31.9,30.8,41.58
+66SO432,Three Phase Outlet Socket 4 Pin 32A IP66,35.09,33.88,45.738
+66SO440,Three Phase Outlet Socket 4 Pin 40A IP66,39.0775,37.73,50.9355
+66SO450,Three Phase Outlet Socket 4 Pin 50A IP66,40.6725,39.27,53.0145
+66SO510,Three Phase Outlet Socket 5 Pin 10A IP66,31.1025,30.03,40.5405
+66SO520,Three Phase Outlet Socket 5 Pin 20A IP66,35.8875,34.65,46.7775
+66SO532,Three Phase Outlet Socket 5 Pin 32A IP66,39.0775,37.73,50.9355
+66SO540,Three Phase Outlet Socket 5 Pin 40A IP66,42.2675,40.81,55.0935
+66SO550,Three Phase Outlet Socket 5 Pin 50A IP66,45.4575,43.89,59.2515
+66C310,Isolator 3 Pin Combination 10A IP66,44.66,43.12,58.212
+66C315,Isolator 3 Pin Combination 15A IP66,47.85,46.2,62.37
+66C320,Isolator 3 Pin Combination 20A IP66,51.04,49.28,66.528
+66C410,Isolator 4 Pin Combination 10A IP66,51.04,49.28,66.528
+66C420,Isolator 4 Pin Combination 20A IP66,54.23,52.36,70.686
+66C432,Isolator 4 Pin Combination 32A IP66,60.61,58.52,79.002
+66C440,Isolator 4 Pin Combination 40A IP66,63.8,61.6,83.16
+66C450,Isolator 4 Pin Combination 50A IP66,66.99,64.68,87.318
+66C510,Isolator 5 Pin Combination 10A IP66,66.99,64.68,87.318
+66C520,Isolator 5 Pin Combination 20A IP66,71.775,69.3,93.555
+66C532,Isolator 5 Pin Combination 32A IP66,79.75,77,103.95
+66C540,Isolator 5 Pin Combination 40A IP66,87.725,84.7,114.345
+66C550,Isolator 5 Pin Combination 50A IP66,92.51,89.32,120.582

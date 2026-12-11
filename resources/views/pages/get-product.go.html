@@ -1,0 +1,214 @@
+{{define "pages/get-product"}} {{template "layouts/base.start" .}}
+
+<div id="app" class="container-lg content" style="width: 90%; margin: auto;padding: 30px;overflow: hidden;">
+    <div>
+        <a class="float-left" style="float: left;" v-if="curation && curation.id > 1" :href="'/index/' + (curation?.id - 1)">&lt; Previous</a>
+        <a class="float-end" style="float: right;" v-if="curation && curation.id" :href="'/index/' + (curation?.id + 1)">Next &gt;</a>
+        <div style="clear: both;"></div>
+    </div>
+    <h3 class="mt-5">IMAGES</h3>
+    <hr/>
+    <div class="d-flex" style="display: flex;">
+        <div v-for="(image, index) in curation?.images" :key="image + index">
+            <img height="100" :src="image" alt="">
+        </div>
+    </div>
+    <h3 class="mt-5">Information</h3>
+    <hr>
+    <div class="container">
+        <div class="full-width">
+            <p><< curation?.title >>
+            <p><< curation?.description >></p>
+            <a :href="curation?.source" target="_blank">source</a>
+        </div>
+    </div>
+    <h3 class="mt-5">Category</h3>
+    <hr>
+    <div class="container">
+        <div class="full-width">
+            <table>
+                <tr v-for="category in curation?.category_score">
+                    <td style="padding: 15px;"><< category["id"] >></td>
+                    <td style="padding: 15px;"><< category["name"] >></td>
+                    <td style="padding: 15px;"><< (category["score"] * 100).toFixed(2) >>%</td>
+                </tr>
+            </table>
+        </div>
+    </div>
+    <h3 class="mt-5">META</h3>
+    <hr>
+    <div class="container">
+        <div class="full-width">
+        <p><strong>Title:</strong> << curation?.p_csc_request?.product >></p>
+        <p><strong>meta description:</strong> << curation?.p_csc_request?.meta_description >></p>
+        <p><strong>meta title:</strong> << curation?.p_csc_request?.page_title >></p>
+        <p><strong>meta og-image:</strong> << curation?.p_csc_request?.main_pair.detailed.image_path >></p>
+        </div>
+    </div>
+    <h3 class="mt-5">HTML DESCRIPTION</h3>
+    <hr/>
+    <div v-html="curation?.p_csc_request?.full_description"></div>
+    
+    <h3 class="mt-5">JSON REQUEST</h3>
+    <hr/>
+    <div class="container">
+        <div class="full-width">
+            <textarea id="text"><< curation?.csc_request >></textarea>
+            <input style="width: 100%; margin: 16px 0; padding: 16px;" type="button" @click="postCurationToLive" value="Post to Production!">
+            <input v-if="curation?.csc_id" style="width: 100%; margin: 16px 0; padding: 16px;" type="button" @click="putCurationToLive(curation?.csc_id)" value="Update to Production!">
+            <p>CSC_ID: << curation?.csc_id >></p>
+        </div>
+    </div>
+
+    <hr/>
+    <div>
+        <a class="float-left" style="float: left;" v-if="curation && curation.id > 1" :href="'/index/' + (curation?.id - 1)">&lt; Previous</a>
+        <a class="float-end" style="float: right;" v-if="curation && curation.id < 150" :href="'/index/' + (curation?.id + 1)">Next &gt;</a>
+        <div style="clear: both;"></div>
+    </div> 
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/vue@2.7.16/dist/vue.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+
+<script>
+    new Vue({
+        el: "#app",
+        delimiters: ["<<", ">>"],
+        data: {
+            curation:null,
+        },
+        mounted() {
+            this.getCurations();
+        },
+        methods: {
+            getCurations() {
+                axios
+                    .get("/api/products/{{.id}}")
+                    .then((resp) => {
+                        if (resp.data.data.images) {
+                            resp.data.data.images = resp.data.data.images.split(',').map((url) => url.trim());
+                        }
+                        this.curation = resp.data.data;
+                        this.curation.p_csc_request = JSON.parse(this.curation.csc_request)
+                    })
+                    .catch((error) => {
+                        console.log(error);
+                    });
+            },
+            updateCurations(val) {
+                axios
+                    .put("/api/products/{{.id}}", val)
+                    .then((resp) => {
+                        console.log(resp.data)
+                    })
+                    .catch((error) => {
+                        console.log(error);
+                    });
+            },
+            postCurationToLive(){
+                axios
+                    .post(
+                        "https://cors-anywhere.herokuapp.com/https://schnap.com.au/api/vendors/17233/products?_d=products",
+                        //"http://localhost/schnap-dev/api/vendors/17233/products?_d=products",
+                        document.querySelector("#text").value, 
+                        {
+                            headers: {
+                                "Authorization": "Basic "+btoa("newproducts@schnap.com.au:v05HV5UrT56yOT1irB3e38BI03V496T8"),
+                                "Content-Type": "application/json"
+                            }
+                        }
+                    )
+                    .then((resp) => {
+                        console.log(resp.data.product_id)
+                        this.updateCurations({csc_id:resp.data.product_id})
+                    })
+                    .catch((error) => {
+                        console.log(error);
+                    });
+            },
+            putCurationToLive(id){
+                axios
+                    .put(
+                        "https://cors-anywhere.herokuapp.com/https://schnap.com.au/api/products/"+id,
+                        //"http://localhost/schnap-dev/api/vendors/17233/products?_d=products",
+                        document.querySelector("#text").value, 
+                        {
+                            headers: {
+                                "Authorization": "Basic "+btoa("newproducts@schnap.com.au:v05HV5UrT56yOT1irB3e38BI03V496T8"),
+                                "Content-Type": "application/json"
+                            }
+                        }
+                    )
+                    .then((resp) => {
+                        console.log(resp.data.product_id)
+                        this.updateCurations({csc_id:resp.data.product_id})
+                    })
+                    .catch((error) => {
+                        console.log(error);
+                    });
+            }
+        },
+        filters: {
+        },
+    });
+</script>
+
+<!-- CSS for Green Box Layout -->
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        line-height: 1.8;
+    }
+    .container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 20px;
+    }
+    .column {
+        width: 48%;
+        padding: 15px;
+        box-sizing: border-box;
+    }
+    .full-width {
+        width: 100%;
+        padding: 15px;
+        box-sizing: border-box;
+    }
+    .section-title {
+        display: inline-block;
+        background-color: #d9fdd3;
+        padding: 12px 20px;
+        border-radius: 25px;
+        font-size: 1.1em;
+        font-weight: bold;
+        margin: 20px 0 10px;
+    }
+    .product-info {
+        font-size: 1.1em;
+        margin-bottom: 12px;
+    }
+    p, li {
+        font-size: 1.1em;
+    }
+    ul {
+        margin: 0;
+        padding-left: 18px;
+    }
+    @media (max-width: 768px) {
+        .column {
+            width: 100%;
+        }
+        .section-title {
+            font-size: 1em;
+        }
+    }
+    textarea {
+        width: 100%;
+        height: 500px;
+    }
+</style>
+{{template "layouts/base.mid" .}} {{template "layouts/base.end" .}} {{end}}
